@@ -1,0 +1,24 @@
+Dream Soldiers · Встроенный imagegen
+
+Основа для четырёх полей в формате 16 × 9 клеток
+Каждое поле собрано в разрешении 3840 × 2160. Размер клетки 240 × 240 пикселей. Строки в layouts.json идут сверху вниз, клетки в строке слева направо. Обозначения перечислены в legend.
+
+Исходные референсы в порядке передачи
+ss_1388f8ba1eadd9b4b859d00cc25bcc14e09dd0b8.1920x1080.jpg
+ss_d88d9d64537e601b95338aa95efc4821578ed238.1920x1080.jpg
+Без названия.jpeg
+
+source/sprites.png · 3 × 3 спрайта по 418 × 418 пикселей · прозрачный фон
+
+Use case: stylized-concept. A production-ready transparent PNG SPRITE SHEET of hand-painted terrain tiles for an original premium desktop 2D anime tactics game. Input images 1, 2 and 3 are ONLY references for camera angle, how forest groves and rocky mountains fit within individual square grid cells, and their playful graphic style. Do not copy the screenshot.
+Make a SQUARE 2048 × 2048 sheet, arranged in EXACTLY three rows and three columns, nine separate equally spaced sprites on a fully transparent background. Each sprite fits within the inner 80% of its invisible square. NO overlaps, separate silhouettes, centered in each cell. No tile bases or square backgrounds. Each asset is its own compact cluster with a roughly round footprint. Identical elevated three-quarter camera, seen from high above as on a top-down strategy map, light comes from upper left.
+ROW ONE, LEFT to RIGHT: forest of three leafy green round broadleaf trees, densely overlapping, one taller behind two small; clustered grove of four lush green broadleaf trees and tiny white flower accents; small forest of three bright leafy treetops and one fir tree.
+ROW TWO: forest of three dark jade conifer trees; compact mixed forest of green firs and one orange deciduous tree; cozy forest of three round golden-orange maple trees.
+ROW THREE: Group of three tall angular light warm grey rocks and a little grass; a dramatic pointed rocky crag with 2 smaller distinct boulders at its feet; a pile of wide angular chunky gray and umber boulders topped with a little moss. These are each heap-sized LARGE full-cell rocky outcrops.
+Beautiful professional 2D game illustration with crisp inky dark colored tapered outlines around the silhouettes, vivid sunlit yellow-green highlights, deep cool forest shadows, clean broad faceted cel shading, pleasing readable medium detail. No terrain elsewhere, no border around cells, no grid lines, no icons, no UI, no lettering, no units, no roads, no numbers, no buildings, no decorations between sprites, no detached objects.
+
+source/grass.png · текстура луга 1672 × 941
+
+Use case: stylized-concept. Create a landscape full-bleed illustration of a GRASS SURFACE TEXTURE ONLY for the background layer of an original premium 2D turn-based desktop anime tactics game. 16:9 horizontal wide, 3840 × 2160. Inputs 1-3 are reference screenshots ONLY for the scale of the grassy ground, top-down orthographic camera, clarity and fresh palette. Depict only the flat grassy meadow ground as a whole image without any game elements. Bird's-eye view straight down. A luminous spring green, warm yellow-green gently sunlit field, soft pastel painted grass texture throughout, charming small finely inked tufts of two or three short stylized grass blades scattered in tiny clusters at irregular intervals, a few specks of tiny buttercup flowers. Some broad, soft gently contrasting tonal patches of warm lime and cooler leafy sage. Lots of flat bright simple grass, restful and clean at a glance. High quality soft gouache painting with restrained anime cel-shaded graphic accents, readable underneath characters. Fine detail but very low contrast. Ground plane only, fills frame to all four edges. Even color and lighting. No perspective, no horizon, no scene, no dark vignette, no shadows from objects, no checkerboard, no grid, absolutely no trees, no bushes, no roads, no dirt paths, no water, no boulders, no buildings, no UI, no units or people, no text, no borders.
+
+Схемы полей, палитры, дороги, мосты, береговая линия, тени и вода созданы программно. Указанные в промптах размеры были пожеланиями для imagegen. Выше указаны фактические размеры исходников.

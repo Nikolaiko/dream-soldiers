@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dream Soldiers — анимации и поля боя</title>
+<style>
+  :root { color-scheme: dark; --gold: #f5bd66; --muted: #9db1ad; --bar: clamp(58px, 7.5vh, 86px) }
+  * { box-sizing: border-box }
+  [hidden] { display: none !important }
+  body {
+    margin: 0; height: 100dvh; display: grid; grid-template-rows: var(--bar) 1fr var(--bar);
+    background: #101f21; color: #f6f7ee; font: 500 clamp(14px, 1vw, 22px) system-ui, sans-serif;
+  }
+  button { color: inherit; font: inherit; border: 0; background: none; padding: 0; cursor: pointer }
+  button:hover, button[aria-pressed=true] { color: var(--gold) }
+  button:focus-visible { outline: 2px solid var(--gold); outline-offset: -3px }
+  svg { width: 1.3em; height: 1.3em; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linejoin: round }
+  kbd { font: 500 .85em system-ui; padding: .08em .45em; border: 1px solid #ffffff36; border-radius: 4px; color: #c6d5d0 }
+  .row, nav, footer, button { display: flex; align-items: center; justify-content: center; gap: .65em }
+  header, footer { padding: 0 3vw }
+  header { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; border-bottom: 1px solid #ffffff1a }
+  .brand { justify-self: start; font-size: .97em; font-weight: 850; letter-spacing: .12em }
+  .brand svg { width: 2.45em; height: 2.45em; color: var(--gold); stroke-width: 1.15 }
+  #teams { justify-self:start; gap:.25em; font-size:.86em }
+  #teams button { gap:.5em; padding:.58em .62em; border-radius:.45em; color:#ccdbd7 }
+  #teams button::before {
+    content:""; width:1em; aspect-ratio:1; border-radius:50%;
+    background:var(--swatch); box-shadow:inset 0 0 0 1px #ffffff50;
+  }
+  #teams button:hover { background:#ffffff0f }
+  #teams button[aria-pressed=true] { background:#ffffff1a; color:white; box-shadow:inset 0 0 0 1px #ffffff38 }
+  #teams button[aria-pressed=true]::before { outline:1.5px solid white; outline-offset:2px }
+  @media(max-width:1150px){ #teams span { display:none } #teams button { font-size:1.2em } }
+  @media(max-width:600px){
+    header:has(#teams:not([hidden])) { grid-template-columns:1fr auto auto; padding:0 2vw }
+    #teams { gap:0 } #teams button { padding:.45em; font-size:1em }
+    nav button { padding:0 .55em } #expand kbd { display:none }
+  }
+  #expand { justify-self: end; color: #ccd9d6; font-size: .92em; padding: .7em 0 }
+  #expand:hover { color: white }
+  nav, nav button { height: 100% }
+  nav button { font-weight: 650; color: var(--muted); padding: 0 1.15em }
+  nav button[aria-pressed=true] { box-shadow: inset 0 -3px currentColor }
+  main { min-height: 0; min-width: 0; position: relative; overflow: hidden }
+  #stage {
+    display: grid; grid-template: repeat(2, 1fr) / repeat(12, 1fr); height: 100%;
+    background: radial-gradient(ellipse at 50% 35%, #537971, #395b56 67%, #2d4d4a);
+  }
+  .clip {
+    position: relative; flex-direction: column; gap: 0; container-type: size; min-height: 0;
+    grid-column: span 3; border-top: 1px solid transparent;
+    background: radial-gradient(ellipse closest-side, #bbe1c627, transparent);
+  }
+  .clip:hover { background-color: #b7ffe00d }
+  .clip:nth-child(n+5) { grid-column: span 4; border-top-color: #ffffff1a }
+  .clip:not(:first-child, :nth-child(5)) { border-left: 1px solid #ffffff1a }
+  .clip .label { font-weight: 650; text-shadow: 0 1px 3px #16262077; height: 1.6em }
+  .sprite {
+    position: relative; width: min(23vw, calc(97cqh - 2em)); aspect-ratio: 1; flex: none;
+    background: url("infantry-goggles/atlas.png") no-repeat; background-size: var(--atlas-size);
+  }
+  #stage.solo { grid-template: 1fr / 1fr }
+  #stage.solo .clip { border: 0; grid-column: auto }
+  #stage.solo .label { font-size: 1.2em }
+  #stage.solo .sprite { width: min(var(--size, 100cqw), 95cqw, calc(96cqh - 2.5em)) }
+  #stage:is([data-team="blue"],[data-team="both"]) .sprite { background-image:url("infantry-goggles/blue/atlas.png") }
+  #stage[data-team="red"] .sprite { background-image:url("infantry-goggles/red/atlas.png") }
+  #stage[data-team="both"] .sprite { transform:translateX(-34%); max-width:60cqw }
+  #stage[data-team="both"]:not(.solo) .sprite { width:min(15vw, calc(97cqh - 2em)) }
+  #stage[data-team="both"] .sprite::after {
+    content:""; position:absolute; inset:0; transform:translateX(68%);
+    background:url("infantry-goggles/red/atlas.png") no-repeat;
+    background-position:inherit; background-size:inherit;
+  }
+  #field { display: block; width: 100%; height: 100%; object-fit: contain; background: #070e10; cursor: zoom-in }
+  footer { border-top: 1px solid #ffffff1a; gap: 1.25em; font-variant-numeric: tabular-nums }
+  footer button { min-height: 2.4em }
+  .hint { margin-left: auto; font-size: .93em; color: var(--muted) }
+  #play { border-radius: 50%; width: 2.5em; height: 2.5em; background: var(--gold); color: #162626 }
+  #play:hover { background: #ffda92 }
+  #play svg { fill: currentColor; stroke: none }
+  #timeline { flex: 1; gap: 1em }
+  #scrub { flex: 1; max-width: 38vw; min-width: 4em; height: 4px; accent-color: var(--gold); cursor: pointer }
+  #step { color: #cddcd7; min-width: 4.7em; text-align: center }
+  #scales { gap: .15em; border: 1px solid #ffffff26; border-radius: 7px; padding: 3px }
+  #scales button { padding: 0 .85em; font-size: .9em; border-radius: 5px; min-height: 2em }
+  #scales button[aria-pressed=true] { background: #f5bd6619 }
+  #fields { gap: 2vw }
+  #fields button { color: var(--muted) }
+  #fields button:hover { color: white }
+  #fields button[aria-pressed=true] { color: var(--gold) }
+  #fields b { font-size: .82em; opacity: .8 }
+  body.full { grid-template-rows: 1fr }
+  .full :is(header, footer, .label) { display: none !important }
+  .full #field { cursor: none; background: black }
+  @media (max-width: 1000px) {
+    .hint, #expand span, .brand span { display: none }
+    #controls { justify-content: space-between }
+    #fields { gap: 2.5vw }
+    #fields b { display: none }
+  }
+  @media (max-width: 680px) {
+    #stage[data-team="both"]:not(.solo) .sprite { width:min(30vw, calc(97cqh - 2em)) }
+    #stage { grid-template: repeat(4, 1fr) / repeat(2, 1fr) }
+    #stage .clip { border: 0; grid-column: auto }
+    #stage:not(.solo) .clip:last-child { grid-column: 1 / -1 }
+    .sprite { width: min(46vw, calc(97cqh - 2em)) }
+    #fields { display: grid; grid-template-columns: 1fr 1fr; gap: 0 }
+    #fields button { min-height: 2em; font-size: .93em }
+    #timeline, footer { gap: .4em }
+    #back span, #controls:has(#timeline:not([hidden])) kbd { display: none }
+    #scales button { padding: 0 .3em }
+  }
+</style>
+<header>
+  <div id="teams" class="row" role="group" aria-label="Цвет формы">
+    <button data-team="both" style="--swatch:linear-gradient(110deg,#42bfff 50%,#fc405b 50%)" title="Обе команды" aria-pressed="true"><span>Обе</span></button>
+    <button data-team="blue" style="--swatch:#42bfff" title="Голубая команда" aria-pressed="false"><span>Голубая</span></button>
+    <button data-team="red" style="--swatch:#fc405b" title="Красная команда" aria-pressed="false"><span>Красная</span></button>
+    <button data-team="original" style="--swatch:#d19b66" title="Исходная форма" aria-pressed="false"><span>Исходная</span></button>
+  </div>
+  <div class="brand row" id="brand" hidden>
+    <svg viewBox="0 0 40 40" aria-hidden="true">
+      <circle cx="20" cy="20" r="15"/>
+      <path d="M20 1 24 16 39 20 24 24 20 39 16 24 1 20 16 16Z" fill="currentColor"/>
+      <path d="M20 5V20H5L17 17ZM35 20H20V35L23 23Z" stroke="none" fill="#94613a"/>
+    </svg>
+    <span>DREAM SOLDIERS</span>
+  </div>
+  <nav aria-label="Разделы">
+    <button id="units" aria-pressed="true">Анимации</button>
+    <button id="maps" aria-pressed="false">Поля боя</button>
+  </nav>
+  <button id="expand" title="На весь экран (F)">
+    <svg viewBox="0 0 24 24"><path d="M3 9V3H9M15 3H21V9M21 15V21H15M9 21H3V15"/></svg>
+    <span>На весь экран</span><kbd>F</kbd>
+  </button>
+</header>
+<main>
+  <div id="stage" data-team="both"></div>
+  <img id="field" alt="" hidden>
+</main>
+<footer id="controls">
+  <button id="back" hidden title="Все анимации (Esc)">
+    <svg viewBox="0 0 24 24"><path d="M10 5 3 12 10 19M3 12H21"/></svg><span>Все анимации</span>
+  </button>
+  <div class="row"><button id="play"><svg viewBox="0 0 24 24"><path/></svg></button><kbd>Пробел</kbd></div>
+  <span class="hint" id="tip">Выберите анимацию для покадрового просмотра</span>
+  <div class="row" id="timeline" hidden>
+    <button id="prev" title="Предыдущий кадр (←)"><svg viewBox="0 0 24 24"><path d="M7 5V19M17 5 10 12 17 19"/></svg></button>
+    <input id="scrub" type="range" min="0" max="7" value="0" aria-label="Кадр">
+    <button id="next" title="Следующий кадр (→)"><svg viewBox="0 0 24 24"><path d="M17 5V19M7 5 14 12 7 19"/></svg></button>
+    <output id="step" for="scrub"></output>
+  </div>
+  <div class="row" id="scales" hidden>
+    <button data-size="144px" title="Full HD · клетка 120 px">1×</button>
+    <button data-size="288px" title="4K · клетка 240 px">2×</button>
+    <button data-size="" aria-pressed="true">Вписать</button>
+  </div>
+</footer>
+<footer id="fields" hidden>
+  <span class="hint"><kbd>←</kbd> <kbd>→</kbd> Сменить поле</span>
+</footer>
+<script src="infantry-goggles/animations.js"></script>
+<script>
+  const $ = id => document.getElementById(id);
+  const { columns, rows, clips: atlasClips } = window.infantry;
+  $('stage').style.setProperty('--atlas-size', columns * 100 + '% ' + rows * 100 + '%');
+  for (const button of $('teams').children) button.onclick = () => {
+    $('stage').dataset.team = button.dataset.team;
+    for (const item of $('teams').children) item.setAttribute('aria-pressed', item === button);
+  };
+  // The display order also sets the tab order. Only atlas coordinates use the source row.
+  const labels = {
+    move_left: 'Влево', move_right: 'Вправо', move_up: 'Вверх', move_down: 'Вниз',
+    attack: 'Атака', hit: 'Получение урона', death: 'Поражение'
+  };
+  const clips = Object.keys(labels).map(name => atlasClips.find(c => c.name === name)).filter(Boolean);
+  const repeatDelay = { attack: 650, hit: 800, death: 600 };
+  const maps = [
+    ['01-meadow', 'Луговой перекрёсток'], ['02-bridges', 'Два моста'],
+    ['03-pass', 'Сосновый перевал'], ['04-bay', 'Янтарная бухта']
+  ];
+  let solo = null, field = 0, playing = true, elapsed = 0, last = performance.now();
+
+  const sprites = clips.map(({name}, index) => {
+    const tile = document.createElement('button');
+    tile.className = 'clip';
+    tile.innerHTML = '<span class="sprite"></span><span class="label">' + labels[name] + '</span>';
+    tile.onclick = () => select(solo === null ? index : null);
+    $('stage').append(tile);
+    return tile.firstElementChild;
+  });
+  function select(index) {
+    const previous = solo;
+    solo = index;
+    $('stage').classList.toggle('solo', solo !== null);
+    $('tip').hidden = solo !== null;
+    $('timeline').hidden = $('back').hidden = $('scales').hidden = solo === null;
+    sprites.forEach((s, i) => s.parentElement.hidden = solo !== null && solo !== i);
+    if (solo !== null) {
+      $('scrub').max = clips[solo].frames.length - 1;
+      if (playing || sprites[solo].frame === -1) elapsed = 0;
+    } else if (previous !== null) {
+      sprites[previous].parentElement.focus();
+    }
+    render();
+  }
+  function togglePlay(value) {
+    playing = value;
+    $('play').title = playing ? 'Пауза' : 'Воспроизвести';
+    $('play').querySelector('path').setAttribute('d', playing ? 'M6 5H10V19H6ZM14 5H18V19H14Z' : 'M6 4V20L20 12Z');
+  }
+  function seek(index) {
+    togglePlay(false);
+    const { durations } = clips[solo];
+    const n = (index + durations.length) % durations.length;
+    elapsed = durations.slice(0, n).reduce((a,b) => a+b, 0);
+    render();
+  }
+  function render() {
+    for (const [index, {row, frames, durations, name}] of clips.entries()) {
+      if (solo !== null && index !== solo) continue;
+      const length = durations.reduce((a,b) => a+b, 0);
+      const rest = repeatDelay[name] ?? 0;
+      let t = elapsed % (length + rest);
+      const hidden = name === 'death' && t >= length;
+      if (t >= length && name !== 'hit') t = 0;
+      let i = 0;
+      while (i < frames.length - 1 && t >= durations[i]) t -= durations[i++];
+      const sprite = sprites[index];
+      const state = hidden ? -1 : i;
+      if (sprite.frame !== state) {
+        sprite.frame = state;
+        sprite.style.visibility = hidden ? 'hidden' : 'visible';
+        sprite.style.backgroundPosition = (frames[i] / (columns - 1) * 100) + '% ' + (row / (rows - 1) * 100) + '%';
+      }
+      if (solo !== null) {
+        const text = (hidden ? '–' : i + 1) + ' / ' + frames.length;
+        if ($('step').value !== text) {
+          $('scrub').value = i;
+          $('step').value = text;
+        }
+      }
+    }
+  }
+  function tick(now) {
+    if (playing && $('field').hidden) {
+      elapsed += Math.min(100, now - last);
+      render();
+    }
+    last = now;
+    requestAnimationFrame(tick);
+  }
+  $('play').onclick = () => togglePlay(!playing);
+  $('back').onclick = () => select(null);
+  $('scrub').oninput = e => seek(+e.target.value);
+  $('prev').onclick = () => seek(+$('scrub').value - 1);
+  $('next').onclick = () => seek(+$('scrub').value + 1);
+  for (const button of $('scales').children) button.onclick = () => {
+    $('stage').style.setProperty('--size', button.dataset.size);
+    for (const item of $('scales').children) item.setAttribute('aria-pressed', item === button);
+  };
+  const mapButtons = maps.map(([, title], i) => {
+    const button = document.createElement('button');
+    button.innerHTML = '<b>0' + (i + 1) + '</b>' + title;
+    button.onclick = () => showField(i);
+    $('fields').insertBefore(button, $('fields').lastElementChild);
+    return button;
+  });
+  function showField(index) {
+    field = (index + maps.length) % maps.length;
+    $('field').src = 'battlefields/' + maps[field][0] + '.png';
+    $('field').alt = maps[field][1];
+    mapButtons.forEach((b, i) => b.setAttribute('aria-pressed', i === field));
+  }
+  function switchView(showMaps) {
+    $('teams').hidden = showMaps;
+    $('brand').hidden = !showMaps;
+    $('maps').setAttribute('aria-pressed', showMaps);
+    $('units').setAttribute('aria-pressed', !showMaps);
+    $('stage').hidden = $('controls').hidden = showMaps;
+    $('field').hidden = $('fields').hidden = !showMaps;
+    if (showMaps) showField(field);
+  }
+  function fullscreen() {
+    if (document.fullscreenElement) return document.exitFullscreen();
+    if (document.body.classList.toggle('full')) {
+      document.documentElement.requestFullscreen?.().catch(() => {});
+    }
+  }
+  document.onfullscreenchange = () => document.body.classList.toggle('full', !!document.fullscreenElement);
+  $('units').onclick = () => switchView(false);
+  $('maps').onclick = () => switchView(true);
+  $('expand').onclick = $('field').ondblclick = fullscreen;
+  document.onkeydown = e => {
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    const delta = e.key === 'ArrowLeft' ? -1 : e.key === 'ArrowRight' ? 1 : 0;
+    if (e.code === 'KeyF' && !e.repeat) fullscreen();
+    else if (e.key === 'Escape' && document.body.classList.contains('full')) fullscreen();
+    else if (!$('field').hidden) {
+      if (delta) showField(field + delta);
+    } else if (e.code === 'Space') {
+      e.preventDefault();
+      if (!e.repeat) togglePlay(!playing);
+    } else if (solo !== null) {
+      if (e.key === 'Escape') select(null);
+      if (delta) { e.preventDefault(); seek(+$('scrub').value + delta) }
+    }
+  };
+  togglePlay(true);
+  requestAnimationFrame(tick);
+</script>
+</html>
