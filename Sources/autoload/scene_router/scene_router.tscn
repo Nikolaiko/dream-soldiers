@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://ithdnye4lpul"]
+
+[ext_resource type="Script" uid="uid://b1n3506ptf6hv" path="res://autoload/scene_router/scene_router.gd" id="1_router"]
+
+[node name="SceneRouter" type="Node"]
+process_mode = 3
+script = ExtResource("1_router")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+layer = 100
+
+[node name="FadeRect" type="ColorRect" parent="CanvasLayer"]
+unique_name_in_owner = true
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0)

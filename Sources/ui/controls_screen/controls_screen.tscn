@@ -1,0 +1,96 @@
+[gd_scene format=3 uid="uid://s4rhpxd6r75l"]
+
+[ext_resource type="Script" uid="uid://dlqtcdwkgauyp" path="res://ui/controls_screen/controls_screen.gd" id="1_controls"]
+[ext_resource type="Texture2D" uid="uid://codtawkfnxkll" path="res://assets/ui/menu_background.tres" id="2_background"]
+[ext_resource type="Theme" uid="uid://df3anf0prh4jr" path="res://assets/ui/menu_theme.tres" id="3_theme"]
+
+[node name="ControlsScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("3_theme")
+script = ExtResource("1_controls")
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_background")
+expand_mode = 1
+
+[node name="Content" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 64
+
+[node name="Title" type="Label" parent="Content"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 60
+text = "Управление"
+horizontal_alignment = 1
+
+[node name="Bindings" type="GridContainer" parent="Content"]
+layout_mode = 2
+theme_override_constants/h_separation = 56
+theme_override_constants/v_separation = 28
+columns = 2
+
+[node name="ControlsKey" type="Label" parent="Content/Bindings"]
+layout_mode = 2
+theme_type_variation = &"KeyLabel"
+text = "F1"
+horizontal_alignment = 2
+
+[node name="Controls" type="Label" parent="Content/Bindings"]
+layout_mode = 2
+text = "Открыть или закрыть подсказки"
+
+[node name="FullscreenKey" type="Label" parent="Content/Bindings"]
+layout_mode = 2
+theme_type_variation = &"KeyLabel"
+text = "F11"
+horizontal_alignment = 2
+
+[node name="Fullscreen" type="Label" parent="Content/Bindings"]
+layout_mode = 2
+text = "Переключить режим экрана"
+
+[node name="CancelKey" type="Label" parent="Content/Bindings"]
+layout_mode = 2
+theme_type_variation = &"KeyLabel"
+text = "Esc"
+horizontal_alignment = 2
+
+[node name="Cancel" type="Label" parent="Content/Bindings"]
+layout_mode = 2
+text = "Назад, на титульном экране — выход"
+
+[node name="Back" type="Button" parent="."]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(210, 64)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_top = -126.0
+offset_bottom = -62.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_default_cursor_shape = 2
+text = "Esc    Назад"
+flat = true

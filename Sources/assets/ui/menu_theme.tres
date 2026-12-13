@@ -1,0 +1,11 @@
+[gd_resource type="Theme" format=3 uid="uid://df3anf0prh4jr"]
+
+[resource]
+Button/colors/font_color = Color(0.762, 0.833, 0.817, 1)
+Button/colors/font_hover_color = Color(0.961, 0.741, 0.4, 1)
+Button/colors/font_focus_color = Color(0.961, 0.741, 0.4, 1)
+Button/font_sizes/font_size = 27
+Label/colors/font_color = Color(0.965, 0.969, 0.933, 1)
+Label/font_sizes/font_size = 32
+KeyLabel/base_type = &"Label"
+KeyLabel/colors/font_color = Color(0.961, 0.741, 0.4, 1)

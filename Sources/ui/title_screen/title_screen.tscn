@@ -1,0 +1,95 @@
+[gd_scene format=3 uid="uid://vvmk3r6vco3y"]
+
+[ext_resource type="Script" uid="uid://d07ycu0u4fjyk" path="res://ui/title_screen/title_screen.gd" id="1_title"]
+[ext_resource type="Texture2D" uid="uid://c6rmowfmef3k0" path="res://assets/ui/compass.svg" id="2_compass"]
+[ext_resource type="Texture2D" uid="uid://codtawkfnxkll" path="res://assets/ui/menu_background.tres" id="3_background"]
+[ext_resource type="Theme" uid="uid://df3anf0prh4jr" path="res://assets/ui/menu_theme.tres" id="4_theme"]
+
+[sub_resource type="FontVariation" id="FontVariation_title"]
+spacing_glyph = 12
+variation_embolden = 0.7
+
+[node name="TitleScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("4_theme")
+script = ExtResource("1_title")
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("3_background")
+expand_mode = 1
+
+[node name="Brand" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 32
+
+[node name="Compass" type="TextureRect" parent="Brand"]
+texture_filter = 4
+custom_minimum_size = Vector2(160, 160)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("2_compass")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Title" type="Label" parent="Brand"]
+layout_mode = 2
+theme_override_fonts/font = SubResource("FontVariation_title")
+theme_override_font_sizes/font_size = 84
+text = "DREAM SOLDIERS"
+horizontal_alignment = 1
+
+[node name="Actions" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_top = -126.0
+offset_bottom = -62.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 36
+
+[node name="Controls" type="Button" parent="Actions"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(296, 64)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+text = "F1    Управление"
+flat = true
+
+[node name="ToggleFullscreen" type="Button" parent="Actions"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(312, 64)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+text = "F11    Режим экрана"
+flat = true
+
+[node name="Quit" type="Button" parent="Actions"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(210, 64)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+text = "Esc    Выход"
+flat = true

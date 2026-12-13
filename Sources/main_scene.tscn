@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bkt3sduisw45g"]
+
+[ext_resource type="Script" uid="uid://bwwhi5wpnv3k6" path="res://main_scene.gd" id="1_main"]
+
+[node name="MainScene" type="Node"]
+script = ExtResource("1_main")
+
+[node name="SceneContainer" type="Node" parent="."]
+unique_name_in_owner = true
+process_mode = 1

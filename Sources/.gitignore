@@ -1,0 +1,4 @@
+# Godot's local cache, editor state and export credentials.
+/.godot/
+/export_credentials.cfg
+.DS_Store
