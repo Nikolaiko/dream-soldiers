@@ -1,18 +1,24 @@
 class_name TitleScreen
 extends Control
 
+signal start_requested
+signal continue_requested
 signal controls_requested
-signal fullscreen_requested
 signal quit_requested
 
-@onready var _controls_button: Button = %Controls
-@onready var _fullscreen_button: Button = %ToggleFullscreen
-@onready var _quit_button: Button = %Quit
+@export var backgrounds: Array[Texture2D] = []
+
+@onready var _background: TextureRect = %Background
+@onready var _start_button: TextureButton = %Start
+@onready var _continue_button: TextureButton = %Continue
+@onready var _quit_button: TextureButton = %Quit
 
 
 func _ready() -> void:
-	_controls_button.pressed.connect(controls_requested.emit)
-	_fullscreen_button.pressed.connect(fullscreen_requested.emit)
+	if not backgrounds.is_empty():
+		_background.texture = backgrounds.pick_random()
+	_start_button.pressed.connect(start_requested.emit)
+	_continue_button.pressed.connect(continue_requested.emit)
 	_quit_button.pressed.connect(quit_requested.emit)
 
 

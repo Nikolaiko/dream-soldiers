@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dream Soldiers — стартовый экран</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #101724;
+    color: #faf3e5;
+    font: 16px system-ui, sans-serif;
+  }
+  main { width: min(100%, 1600px); margin: auto; }
+  .screen {
+    position: relative;
+    isolation: isolate;
+    aspect-ratio: 1672 / 941;
+    container-type: inline-size;
+    overflow: hidden;
+    background: #182539;
+  }
+  #art, .screen::after {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+  #art { object-fit: cover; }
+  .screen::after {
+    content: "";
+    background: linear-gradient(90deg, transparent 55%, #101b30a8 73%, #0c1426e0);
+    z-index: 0;
+    pointer-events: none;
+  }
+  .menu {
+    position: absolute;
+    z-index: 1;
+    inset: 0 5% 0 auto;
+    width: 29%;
+    display: grid;
+    align-content: center;
+    gap: 3cqw;
+  }
+  h1 {
+    margin: 0;
+  }
+  h1 img { display: block; width: 100%; height: auto; }
+  .actions { display: grid; gap: .7cqw; }
+  button { font: inherit; }
+  .actions .start {
+    --normal: url("../../Sources/ui/title_screen/buttons/start_normal.png");
+    --hover: url("../../Sources/ui/title_screen/buttons/start_hover.png");
+    --pressed: url("../../Sources/ui/title_screen/buttons/start_pressed.png");
+    --disabled: url("../../Sources/ui/title_screen/buttons/start_disabled.png");
+  }
+  .actions .continue {
+    --normal: url("../../Sources/ui/title_screen/buttons/continue_normal.png");
+    --hover: url("../../Sources/ui/title_screen/buttons/continue_hover.png");
+    --pressed: url("../../Sources/ui/title_screen/buttons/continue_pressed.png");
+    --disabled: url("../../Sources/ui/title_screen/buttons/continue_disabled.png");
+  }
+  .actions .quit {
+    --normal: url("../../Sources/ui/title_screen/buttons/quit_normal.png");
+    --hover: url("../../Sources/ui/title_screen/buttons/quit_hover.png");
+    --pressed: url("../../Sources/ui/title_screen/buttons/quit_pressed.png");
+    --disabled: url("../../Sources/ui/title_screen/buttons/quit_disabled.png");
+  }
+  .actions button {
+    --state: var(--normal);
+    --focus: none;
+    width: 100%;
+    aspect-ratio: 960 / 156;
+    padding: 0;
+    border: 0;
+    background: var(--focus) center / 100% 100% no-repeat,
+                var(--state) center / 100% 100% no-repeat;
+    cursor: pointer;
+  }
+  .actions button:hover { --state: var(--hover); }
+  .actions button:active { --state: var(--pressed); }
+  .actions button:disabled { --state: var(--disabled); cursor: default; }
+  button:focus-visible { outline: 2px solid white; outline-offset: 3px; }
+  .actions button:focus-visible {
+    --focus: url("../../Sources/ui/title_screen/buttons/button_focused.png");
+    outline: none;
+  }
+  .variants { padding: 16px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .variants span { margin-right: 6px; color: #bdc8db; }
+  .variants button {
+    border: 1px solid #60708a;
+    border-radius: 6px;
+    padding: 8px 12px;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+  }
+  .variants [aria-pressed="true"] { border-color: #ffc66b; color: #ffc66b; }
+  output { display: block; padding: 0 16px 16px; color: #bdc8db; }
+  @media (max-width: 600px) {
+    .screen { aspect-ratio: 4 / 3; }
+    #art { object-position: left center; }
+    .screen::after { background: linear-gradient(90deg, transparent 38%, #101b30b8 68%, #0c1426ed); }
+    .menu { width: 43%; }
+    .actions button { min-height: 36px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <section class="screen" aria-label="Стартовый экран">
+    <img id="art" src="../../Sources/ui/title_screen/backgrounds/alpine_summer.png" alt="">
+    <div class="menu">
+      <h1><img src="../../Sources/ui/title_screen/dream_soldiers_title.png" alt="Dream Soldiers" width="960" height="340"></h1>
+      <div class="actions">
+        <button type="button" class="start" aria-label="Начать игру"></button>
+        <button type="button" class="continue" aria-label="Продолжить"></button>
+        <button type="button" class="quit" aria-label="Выход"></button>
+      </div>
+    </div>
+  </section>
+  <nav class="variants" aria-label="Варианты фона">
+    <span>Фон</span>
+    <button type="button" aria-pressed="true" data-file="../../Sources/ui/title_screen/backgrounds/alpine_summer.png">1 · Альпийское лето</button>
+    <button type="button" aria-pressed="false" data-file="../../Sources/ui/title_screen/backgrounds/coast.png">2 · Побережье</button>
+    <button type="button" aria-pressed="false" data-file="../../Sources/ui/title_screen/backgrounds/golden_steppe.png">3 · Золотая степь</button>
+    <button type="button" aria-pressed="false" data-file="../../Sources/ui/title_screen/backgrounds/lakeside_twilight.png">4 · Сумерки у озера</button>
+  </nav>
+  <output id="feedback" aria-live="polite"></output>
+</main>
+<script>
+  const artwork = document.querySelector('#art');
+  const feedback = document.querySelector('#feedback');
+  const variants = document.querySelectorAll('.variants button');
+
+  function showVariant(button) {
+    artwork.src = button.dataset.file;
+    variants.forEach((option) => option.setAttribute('aria-pressed', String(option === button)));
+    feedback.textContent = '';
+  }
+
+  variants.forEach((button, index) => {
+    button.addEventListener('click', () => {
+      showVariant(button);
+      history.replaceState(null, '', '#' + (index + 1));
+    });
+  });
+
+  const initialVariant = variants[Number(location.hash.slice(1)) - 1];
+  if (initialVariant) showVariant(initialVariant);
+
+  document.querySelectorAll('.actions button').forEach((button) => {
+    button.addEventListener('click', () => {
+      feedback.textContent = `«${button.getAttribute('aria-label')}» — предпросмотр кнопки.`;
+    });
+  });
+</script>
+</body>
+</html>

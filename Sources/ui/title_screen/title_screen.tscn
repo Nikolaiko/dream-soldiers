@@ -1,13 +1,33 @@
 [gd_scene format=3 uid="uid://vvmk3r6vco3y"]
 
 [ext_resource type="Script" uid="uid://d07ycu0u4fjyk" path="res://ui/title_screen/title_screen.gd" id="1_title"]
-[ext_resource type="Texture2D" uid="uid://c6rmowfmef3k0" path="res://assets/ui/compass.svg" id="2_compass"]
-[ext_resource type="Texture2D" uid="uid://codtawkfnxkll" path="res://assets/ui/menu_background.tres" id="3_background"]
-[ext_resource type="Theme" uid="uid://df3anf0prh4jr" path="res://assets/ui/menu_theme.tres" id="4_theme"]
+[ext_resource type="Texture2D" uid="uid://3bxp5l1q0f3y" path="res://ui/title_screen/backgrounds/alpine_summer.png" id="2_alpine"]
+[ext_resource type="Texture2D" uid="uid://dj2w1yrl7ssus" path="res://ui/title_screen/backgrounds/coast.png" id="3_coast"]
+[ext_resource type="Texture2D" uid="uid://copqg86j0u0lx" path="res://ui/title_screen/backgrounds/golden_steppe.png" id="4_steppe"]
+[ext_resource type="Texture2D" uid="uid://dj84q7xvlluuc" path="res://ui/title_screen/backgrounds/lakeside_twilight.png" id="5_lakeside"]
+[ext_resource type="Texture2D" uid="uid://bngd2g2k5rc6g" path="res://ui/title_screen/dream_soldiers_title.png" id="6_logo"]
+[ext_resource type="Texture2D" uid="uid://djo5vka8q3oig" path="res://ui/title_screen/buttons/start_normal.png" id="7_start"]
+[ext_resource type="Texture2D" uid="uid://04ie4v2iqsk8" path="res://ui/title_screen/buttons/start_hover.png" id="8_start_hover"]
+[ext_resource type="Texture2D" uid="uid://cdrlmhxjxf8al" path="res://ui/title_screen/buttons/start_pressed.png" id="9_start_pressed"]
+[ext_resource type="Texture2D" uid="uid://dbus50v0nbr5m" path="res://ui/title_screen/buttons/start_disabled.png" id="10_start_disabled"]
+[ext_resource type="Texture2D" uid="uid://d3ndhswthpwbi" path="res://ui/title_screen/buttons/continue_normal.png" id="11_continue"]
+[ext_resource type="Texture2D" uid="uid://ccthuuqmqnl15" path="res://ui/title_screen/buttons/continue_hover.png" id="12_continue_hover"]
+[ext_resource type="Texture2D" uid="uid://y3g3qm8r8ap7" path="res://ui/title_screen/buttons/continue_pressed.png" id="13_continue_pressed"]
+[ext_resource type="Texture2D" uid="uid://dmaf0g8gqngt5" path="res://ui/title_screen/buttons/continue_disabled.png" id="14_continue_disabled"]
+[ext_resource type="Texture2D" uid="uid://cbtewpjqll4re" path="res://ui/title_screen/buttons/button_focused.png" id="15_focus"]
+[ext_resource type="Texture2D" uid="uid://b5y5ajmkrn50b" path="res://ui/title_screen/buttons/quit_normal.png" id="16_quit"]
+[ext_resource type="Texture2D" uid="uid://dllmr4c4w1gxh" path="res://ui/title_screen/buttons/quit_hover.png" id="17_quit_hover"]
+[ext_resource type="Texture2D" uid="uid://cj5qrdotenrmx" path="res://ui/title_screen/buttons/quit_pressed.png" id="18_quit_pressed"]
+[ext_resource type="Texture2D" uid="uid://b25ggg7wx4rfc" path="res://ui/title_screen/buttons/quit_disabled.png" id="19_quit_disabled"]
 
-[sub_resource type="FontVariation" id="FontVariation_title"]
-spacing_glyph = 12
-variation_embolden = 0.7
+[sub_resource type="Gradient" id="Gradient_shade"]
+offsets = PackedFloat32Array(0.55, 0.73, 1)
+colors = PackedColorArray(0.063, 0.106, 0.188, 0, 0.063, 0.106, 0.188, 0.66, 0.047, 0.078, 0.149, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_shade"]
+gradient = SubResource("Gradient_shade")
+width = 1024
+height = 1
 
 [node name="TitleScreen" type="Control"]
 layout_mode = 3
@@ -16,10 +36,10 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme = ExtResource("4_theme")
 script = ExtResource("1_title")
+backgrounds = Array[Texture2D]([ExtResource("2_alpine"), ExtResource("3_coast"), ExtResource("4_steppe"), ExtResource("5_lakeside")])
 
-[node name="Background" type="TextureRect" parent="."]
+[node name="Backdrop" type="ColorRect" parent="."]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -27,69 +47,92 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-texture = ExtResource("3_background")
+color = Color(0.047, 0.078, 0.149, 1)
+
+[node name="Background" type="TextureRect" parent="Backdrop"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 9
+anchor_bottom = 1.0
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_alpine")
+expand_mode = 3
+
+[node name="Shade" type="TextureRect" parent="Backdrop/Background"]
+custom_maximum_size = Vector2(1920, -1)
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 1
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("GradientTexture2D_shade")
 expand_mode = 1
 
-[node name="Brand" type="VBoxContainer" parent="."]
+[node name="Menu" type="VBoxContainer" parent="."]
+texture_filter = 4
+custom_minimum_size = Vector2(557, 0)
 layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
+anchors_preset = -1
+anchor_left = 0.805
 anchor_top = 0.5
-anchor_right = 0.5
+anchor_right = 0.805
 anchor_bottom = 0.5
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_constants/separation = 32
+theme_override_constants/separation = 58
 
-[node name="Compass" type="TextureRect" parent="Brand"]
-texture_filter = 4
-custom_minimum_size = Vector2(160, 160)
+[node name="Title" type="TextureRect" parent="Menu"]
 layout_mode = 2
-size_flags_horizontal = 4
-texture = ExtResource("2_compass")
-expand_mode = 1
-stretch_mode = 5
+mouse_filter = 2
+accessibility_name = "Dream Soldiers"
+texture = ExtResource("6_logo")
+expand_mode = 5
 
-[node name="Title" type="Label" parent="Brand"]
+[node name="Actions" type="VBoxContainer" parent="Menu"]
 layout_mode = 2
-theme_override_fonts/font = SubResource("FontVariation_title")
-theme_override_font_sizes/font_size = 84
-text = "DREAM SOLDIERS"
-horizontal_alignment = 1
+theme_override_constants/separation = 13
 
-[node name="Actions" type="HBoxContainer" parent="."]
-layout_mode = 1
-anchors_preset = 7
-anchor_left = 0.5
-anchor_top = 1.0
-anchor_right = 0.5
-anchor_bottom = 1.0
-offset_top = -126.0
-offset_bottom = -62.0
-grow_horizontal = 2
-grow_vertical = 0
-theme_override_constants/separation = 36
-
-[node name="Controls" type="Button" parent="Actions"]
+[node name="Start" type="TextureButton" parent="Menu/Actions"]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(296, 64)
+custom_minimum_size = Vector2(0, 91)
 layout_mode = 2
 mouse_default_cursor_shape = 2
-text = "F1    Управление"
-flat = true
+accessibility_name = "Начать игру"
+texture_normal = ExtResource("7_start")
+texture_pressed = ExtResource("9_start_pressed")
+texture_hover = ExtResource("8_start_hover")
+texture_disabled = ExtResource("10_start_disabled")
+texture_focused = ExtResource("15_focus")
+ignore_texture_size = true
+stretch_mode = 0
 
-[node name="ToggleFullscreen" type="Button" parent="Actions"]
+[node name="Continue" type="TextureButton" parent="Menu/Actions"]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(312, 64)
+custom_minimum_size = Vector2(0, 91)
 layout_mode = 2
 mouse_default_cursor_shape = 2
-text = "F11    Режим экрана"
-flat = true
+accessibility_name = "Продолжить"
+texture_normal = ExtResource("11_continue")
+texture_pressed = ExtResource("13_continue_pressed")
+texture_hover = ExtResource("12_continue_hover")
+texture_disabled = ExtResource("14_continue_disabled")
+texture_focused = ExtResource("15_focus")
+ignore_texture_size = true
+stretch_mode = 0
 
-[node name="Quit" type="Button" parent="Actions"]
+[node name="Quit" type="TextureButton" parent="Menu/Actions"]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(210, 64)
+custom_minimum_size = Vector2(0, 91)
 layout_mode = 2
 mouse_default_cursor_shape = 2
-text = "Esc    Выход"
-flat = true
+accessibility_name = "Выход"
+texture_normal = ExtResource("16_quit")
+texture_pressed = ExtResource("18_quit_pressed")
+texture_hover = ExtResource("17_quit_hover")
+texture_disabled = ExtResource("19_quit_disabled")
+texture_focused = ExtResource("15_focus")
+ignore_texture_size = true
+stretch_mode = 0

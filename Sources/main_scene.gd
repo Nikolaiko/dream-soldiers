@@ -19,7 +19,6 @@ func _unhandled_input(event: InputEvent) -> void:
 func _on_scene_opened(scene: Node) -> void:
 	if scene is TitleScreen:
 		scene.controls_requested.connect(_open_controls)
-		scene.fullscreen_requested.connect(_toggle_fullscreen)
 		scene.quit_requested.connect(get_tree().quit)
 	elif scene is ControlsScreen:
 		scene.back_requested.connect(_open_title)
