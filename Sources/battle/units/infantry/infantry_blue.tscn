@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://ci6447m2iiv88"]
+
+[ext_resource type="SpriteFrames" uid="uid://2nsfcdbymj3e" path="res://battle/units/infantry/infantry_blue.tres" id="1_ouaow"]
+
+[node name="InfantryBlue" type="AnimatedSprite2D" unique_id=425878870]
+scale = Vector2(0.5625, 0.5625)
+sprite_frames = ExtResource("1_ouaow")
+animation = &"idle"

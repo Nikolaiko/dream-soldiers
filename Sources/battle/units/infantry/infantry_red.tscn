@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://43gahjnrrsm5"]
+
+[ext_resource type="SpriteFrames" uid="uid://3uiuo68rno7x" path="res://battle/units/infantry/infantry_red.tres" id="1_waxhi"]
+
+[node name="InfantryRed" type="AnimatedSprite2D" unique_id=611717371]
+scale = Vector2(0.5625, 0.5625)
+sprite_frames = ExtResource("1_waxhi")
+animation = &"idle"
