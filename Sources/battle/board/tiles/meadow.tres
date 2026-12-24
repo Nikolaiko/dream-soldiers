@@ -1,8 +1,8 @@
 [gd_resource type="TileSet" format=3 uid="uid://mxalk6ee66tx"]
 
-[ext_resource type="Texture2D" uid="uid://fgf7jhh6o55m" path="res://battle/board/tiles/meadow_grass.png" id="1_yh6fu"]
-[ext_resource type="Texture2D" uid="uid://c8eo1basilvvs" path="res://battle/board/tiles/meadow_roads.png" id="2_i3voc"]
-[ext_resource type="Texture2D" uid="uid://dql5s174jnyv1" path="res://battle/board/tiles/meadow_scenery.png" id="3_q7qnu"]
+[ext_resource type="Texture2D" uid="uid://fgf7jhh6o55m" path="res://assets/battle/tiles/meadow_grass.png" id="1_yh6fu"]
+[ext_resource type="Texture2D" uid="uid://c8eo1basilvvs" path="res://assets/battle/tiles/meadow_roads.png" id="2_i3voc"]
+[ext_resource type="Texture2D" uid="uid://dql5s174jnyv1" path="res://assets/battle/tiles/meadow_scenery.png" id="3_q7qnu"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1arjn"]
 resource_name = "Grass"

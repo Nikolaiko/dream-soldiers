@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://vwyyd4s21awa"]
+
+[ext_resource type="PackedScene" path="res://ui/dialog_scene/dialog_scene.tscn" id="1_scene"]
+[ext_resource type="Resource" uid="uid://bmfvbvlcgv6ri" path="res://data/dialogs/meadow_crossroads.dialogue" id="2_opening"]
+
+[node name="MeadowOpeningDialog" unique_id=679122615 instance=ExtResource("1_scene")]
+dialogue_resource = ExtResource("2_opening")

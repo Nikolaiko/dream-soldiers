@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="DialogVisuals" format=3]
+
+[ext_resource type="Script" path="res://ui/dialog_scene/dialog_visuals.gd" id="1_visuals"]
+[ext_resource type="Texture2D" uid="uid://34n7aulq65op" path="res://assets/figures/leona_cruz.png" id="2_leona"]
+[ext_resource type="Texture2D" uid="uid://bmb63ymk7qhc7" path="res://assets/figures/ines_duarte.png" id="3_ines"]
+
+[resource]
+script = ExtResource("1_visuals")
+figures = Dictionary[String, Texture2D]({
+"Инес Дуарте": ExtResource("3_ines"),
+"Леона Крус": ExtResource("2_leona")
+})
