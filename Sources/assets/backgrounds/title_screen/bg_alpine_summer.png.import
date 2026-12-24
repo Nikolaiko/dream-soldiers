@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dj2w1yrl7ssus"
-path="res://.godot/imported/coast.png-15b52afca40ee0d709d55d95687756f2.ctex"
+uid="uid://3bxp5l1q0f3y"
+path="res://.godot/imported/bg_alpine_summer.png-296009cba44ee5afa5b72580f807d67e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://ui/title_screen/backgrounds/coast.png"
-dest_files=["res://.godot/imported/coast.png-15b52afca40ee0d709d55d95687756f2.ctex"]
+source_file="res://assets/backgrounds/title_screen/bg_alpine_summer.png"
+dest_files=["res://.godot/imported/bg_alpine_summer.png-296009cba44ee5afa5b72580f807d67e.ctex"]
 
 [params]
 

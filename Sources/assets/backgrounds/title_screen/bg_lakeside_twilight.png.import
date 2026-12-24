@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://3bxp5l1q0f3y"
-path="res://.godot/imported/alpine_summer.png-85fc6517e2fb5cb5c6f5ad3f278a5622.ctex"
+uid="uid://dj84q7xvlluuc"
+path="res://.godot/imported/bg_lakeside_twilight.png-ef11f6bbdc9e4b108bcd520639147007.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://ui/title_screen/backgrounds/alpine_summer.png"
-dest_files=["res://.godot/imported/alpine_summer.png-85fc6517e2fb5cb5c6f5ad3f278a5622.ctex"]
+source_file="res://assets/backgrounds/title_screen/bg_lakeside_twilight.png"
+dest_files=["res://.godot/imported/bg_lakeside_twilight.png-ef11f6bbdc9e4b108bcd520639147007.ctex"]
 
 [params]
 

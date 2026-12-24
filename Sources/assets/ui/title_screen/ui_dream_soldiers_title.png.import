@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b5y5ajmkrn50b"
-path="res://.godot/imported/quit_normal.png-b9e258a18c3dd04240dedabc6a3ced3d.ctex"
+uid="uid://bngd2g2k5rc6g"
+path="res://.godot/imported/ui_dream_soldiers_title.png-6ded54fe5f250e7338f355bcfd8a182d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://ui/title_screen/buttons/quit_normal.png"
-dest_files=["res://.godot/imported/quit_normal.png-b9e258a18c3dd04240dedabc6a3ced3d.ctex"]
+source_file="res://assets/ui/title_screen/ui_dream_soldiers_title.png"
+dest_files=["res://.godot/imported/ui_dream_soldiers_title.png-6ded54fe5f250e7338f355bcfd8a182d.ctex"]
 
 [params]
 

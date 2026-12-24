@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://djo5vka8q3oig"
-path="res://.godot/imported/start_normal.png-af49f2dc7bce72efdadb3185ec849875.ctex"
+uid="uid://ccthuuqmqnl15"
+path="res://.godot/imported/ui_continue_hover.png-fa9502a1d196ea121dce6e5f11e594aa.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://ui/title_screen/buttons/start_normal.png"
-dest_files=["res://.godot/imported/start_normal.png-af49f2dc7bce72efdadb3185ec849875.ctex"]
+source_file="res://assets/ui/title_screen/ui_continue_hover.png"
+dest_files=["res://.godot/imported/ui_continue_hover.png-fa9502a1d196ea121dce6e5f11e594aa.ctex"]
 
 [params]
 

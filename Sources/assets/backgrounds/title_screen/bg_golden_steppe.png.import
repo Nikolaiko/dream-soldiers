@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dj84q7xvlluuc"
-path="res://.godot/imported/lakeside_twilight.png-e7500345fb864b9701f8944b21c3323e.ctex"
+uid="uid://copqg86j0u0lx"
+path="res://.godot/imported/bg_golden_steppe.png-9c5d5d3592a31819f511b8dba1d3f9c5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://ui/title_screen/backgrounds/lakeside_twilight.png"
-dest_files=["res://.godot/imported/lakeside_twilight.png-e7500345fb864b9701f8944b21c3323e.ctex"]
+source_file="res://assets/backgrounds/title_screen/bg_golden_steppe.png"
+dest_files=["res://.godot/imported/bg_golden_steppe.png-9c5d5d3592a31819f511b8dba1d3f9c5.ctex"]
 
 [params]
 

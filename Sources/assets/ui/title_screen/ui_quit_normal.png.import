@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://copqg86j0u0lx"
-path="res://.godot/imported/golden_steppe.png-d53b4af5ab08cb82952d83ac9a2330bb.ctex"
+uid="uid://b5y5ajmkrn50b"
+path="res://.godot/imported/ui_quit_normal.png-60c5c9bb58f277407bf40c14eb28f1ea.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://ui/title_screen/backgrounds/golden_steppe.png"
-dest_files=["res://.godot/imported/golden_steppe.png-d53b4af5ab08cb82952d83ac9a2330bb.ctex"]
+source_file="res://assets/ui/title_screen/ui_quit_normal.png"
+dest_files=["res://.godot/imported/ui_quit_normal.png-60c5c9bb58f277407bf40c14eb28f1ea.ctex"]
 
 [params]
 
@@ -23,7 +23,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

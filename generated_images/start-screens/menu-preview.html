@@ -50,22 +50,22 @@
   .actions { display: grid; gap: .7cqw; }
   button { font: inherit; }
   .actions .start {
-    --normal: url("../../Sources/ui/title_screen/buttons/start_normal.png");
-    --hover: url("../../Sources/ui/title_screen/buttons/start_hover.png");
-    --pressed: url("../../Sources/ui/title_screen/buttons/start_pressed.png");
-    --disabled: url("../../Sources/ui/title_screen/buttons/start_disabled.png");
+    --normal: url("../../Sources/assets/ui/title_screen/ui_start_normal.png");
+    --hover: url("../../Sources/assets/ui/title_screen/ui_start_hover.png");
+    --pressed: url("../../Sources/assets/ui/title_screen/ui_start_pressed.png");
+    --disabled: url("../../Sources/assets/ui/title_screen/ui_start_disabled.png");
   }
   .actions .continue {
-    --normal: url("../../Sources/ui/title_screen/buttons/continue_normal.png");
-    --hover: url("../../Sources/ui/title_screen/buttons/continue_hover.png");
-    --pressed: url("../../Sources/ui/title_screen/buttons/continue_pressed.png");
-    --disabled: url("../../Sources/ui/title_screen/buttons/continue_disabled.png");
+    --normal: url("../../Sources/assets/ui/title_screen/ui_continue_normal.png");
+    --hover: url("../../Sources/assets/ui/title_screen/ui_continue_hover.png");
+    --pressed: url("../../Sources/assets/ui/title_screen/ui_continue_pressed.png");
+    --disabled: url("../../Sources/assets/ui/title_screen/ui_continue_disabled.png");
   }
   .actions .quit {
-    --normal: url("../../Sources/ui/title_screen/buttons/quit_normal.png");
-    --hover: url("../../Sources/ui/title_screen/buttons/quit_hover.png");
-    --pressed: url("../../Sources/ui/title_screen/buttons/quit_pressed.png");
-    --disabled: url("../../Sources/ui/title_screen/buttons/quit_disabled.png");
+    --normal: url("../../Sources/assets/ui/title_screen/ui_quit_normal.png");
+    --hover: url("../../Sources/assets/ui/title_screen/ui_quit_hover.png");
+    --pressed: url("../../Sources/assets/ui/title_screen/ui_quit_pressed.png");
+    --disabled: url("../../Sources/assets/ui/title_screen/ui_quit_disabled.png");
   }
   .actions button {
     --state: var(--normal);
@@ -83,7 +83,7 @@
   .actions button:disabled { --state: var(--disabled); cursor: default; }
   button:focus-visible { outline: 2px solid white; outline-offset: 3px; }
   .actions button:focus-visible {
-    --focus: url("../../Sources/ui/title_screen/buttons/button_focused.png");
+    --focus: url("../../Sources/assets/ui/title_screen/ui_button_focused.png");
     outline: none;
   }
   .variants { padding: 16px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
@@ -110,9 +110,9 @@
 <body>
 <main>
   <section class="screen" aria-label="Стартовый экран">
-    <img id="art" src="../../Sources/ui/title_screen/backgrounds/alpine_summer.png" alt="">
+    <img id="art" src="../../Sources/assets/backgrounds/title_screen/bg_alpine_summer.png" alt="">
     <div class="menu">
-      <h1><img src="../../Sources/ui/title_screen/dream_soldiers_title.png" alt="Dream Soldiers" width="960" height="340"></h1>
+      <h1><img src="../../Sources/assets/ui/title_screen/ui_dream_soldiers_title.png" alt="Dream Soldiers" width="960" height="340"></h1>
       <div class="actions">
         <button type="button" class="start" aria-label="Начать игру"></button>
         <button type="button" class="continue" aria-label="Продолжить"></button>
@@ -122,10 +122,10 @@
   </section>
   <nav class="variants" aria-label="Варианты фона">
     <span>Фон</span>
-    <button type="button" aria-pressed="true" data-file="../../Sources/ui/title_screen/backgrounds/alpine_summer.png">1 · Альпийское лето</button>
-    <button type="button" aria-pressed="false" data-file="../../Sources/ui/title_screen/backgrounds/coast.png">2 · Побережье</button>
-    <button type="button" aria-pressed="false" data-file="../../Sources/ui/title_screen/backgrounds/golden_steppe.png">3 · Золотая степь</button>
-    <button type="button" aria-pressed="false" data-file="../../Sources/ui/title_screen/backgrounds/lakeside_twilight.png">4 · Сумерки у озера</button>
+    <button type="button" aria-pressed="true" data-file="../../Sources/assets/backgrounds/title_screen/bg_alpine_summer.png">1 · Альпийское лето</button>
+    <button type="button" aria-pressed="false" data-file="../../Sources/assets/backgrounds/title_screen/bg_coast.png">2 · Побережье</button>
+    <button type="button" aria-pressed="false" data-file="../../Sources/assets/backgrounds/title_screen/bg_golden_steppe.png">3 · Золотая степь</button>
+    <button type="button" aria-pressed="false" data-file="../../Sources/assets/backgrounds/title_screen/bg_lakeside_twilight.png">4 · Сумерки у озера</button>
   </nav>
   <output id="feedback" aria-live="polite"></output>
 </main>

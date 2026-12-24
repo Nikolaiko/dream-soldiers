@@ -15,17 +15,29 @@ dream-soldiers/
 │   ├── main_scene.tscn           Постоянная сцена с контейнером экранов
 │   ├── main_scene.gd             Маршруты и общие команды
 │   ├── autoload/scene_router/    Смена экранов и затемнение
-│   ├── assets/ui/                Иконка приложения, фон и тема подсказок
+│   ├── assets/
+│   │   ├── backgrounds/title_screen/  Фоны титульного экрана
+│   │   └── ui/
+│   │       └── title_screen/     Логотип и состояния кнопок
 │   ├── tests/                    Проверки, которые запускаются через Godot
 │   └── ui/
-│       ├── title_screen/         Титульный экран, логотип, фоны и кнопки
+│       ├── title_screen/         Сцена и скрипт титульного экрана
 │       └── controls_screen/      Подсказки по управлению
 ├── docs/                 Документация и референсы
 ├── generated_images/     Эскизы, варианты графики и превью
 └── OldSources/           Прежний проект на Unity
 ```
 
-Сцену, одноимённый скрипт и ресурсы, которые нужны только этой сцене, храним рядом. Например, в `ui/title_screen/backgrounds/` лежат варианты фона, а в `ui/title_screen/buttons/` — изображения для разных состояний кнопок. В `assets/` выносим общие материалы.
+Сцену и одноимённый скрипт храним рядом.
+
+## Графика
+
+Всю игровую графику храним в `Sources/assets/`, даже если она нужна только одному экрану.
+
+- Фоны кладём в `assets/backgrounds/`. Имена файлов начинаем с `bg_`, например `bg_alpine_summer.png`.
+- Графику интерфейса (кнопки, логотипы, иконки) кладём в `assets/ui/`. Имена файлов начинаем с `ui_`, например `ui_start_normal.png`.
+
+Внутри каждой категории можно создать подпапку с именем экрана. Например, фоны титульного экрана лежат в [assets/backgrounds/title_screen/](../Sources/assets/backgrounds/title_screen/), а логотип и кнопки — в [assets/ui/title_screen/](../Sources/assets/ui/title_screen/).
 
 ## Переходы между экранами
 
@@ -54,7 +66,7 @@ dream-soldiers/
 | `ui/components/` | Виджеты, общие для нескольких экранов | `ui/components/hero_card/hero_card.tscn` |
 | `battle/` | Поле, представление юнитов, правила хода и локальный интерфейс боя | `battle/board/board.tscn`, `battle/units/unit_view.gd` |
 | `data/` | Типы ресурсов и описания героинь, карт и других игровых объектов | `data/heroes/hero_data.gd`, `data/heroes/riley.tres` |
-| `assets/` | Общие изображения, шрифты, темы и звуки | `assets/ui/compass.svg`, `assets/heroes/riley/portrait.png` |
+| `assets/` | Вся [графика](#графика), шрифты, темы и звуки | `assets/ui/title_screen/ui_start_normal.png`, `assets/backgrounds/title_screen/bg_coast.png` |
 | `autoload/` | Сервисы, которым нужно переживать смену сцен | `autoload/scene_router/scene_router.tscn` |
 | `tests/` | Автоматические проверки | `tests/scene_router_test.gd` |
 | `addons/` | Сторонние плагины с исходной структурой каталогов | `addons/<plugin>/` |

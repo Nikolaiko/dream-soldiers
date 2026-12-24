@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dbus50v0nbr5m"
-path="res://.godot/imported/start_disabled.png-c13111c09b996e8dbb7a5ed00eb80c23.ctex"
+uid="uid://dj2w1yrl7ssus"
+path="res://.godot/imported/bg_coast.png-348bb641ff392964e6675d8f4763ad88.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://ui/title_screen/buttons/start_disabled.png"
-dest_files=["res://.godot/imported/start_disabled.png-c13111c09b996e8dbb7a5ed00eb80c23.ctex"]
+source_file="res://assets/backgrounds/title_screen/bg_coast.png"
+dest_files=["res://.godot/imported/bg_coast.png-348bb641ff392964e6675d8f4763ad88.ctex"]
 
 [params]
 
@@ -23,7 +23,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=true
+mipmaps/generate=false
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

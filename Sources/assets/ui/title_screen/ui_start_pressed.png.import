@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cbtewpjqll4re"
-path="res://.godot/imported/button_focused.png-d044977cc346b640292c004485a731b0.ctex"
+uid="uid://cdrlmhxjxf8al"
+path="res://.godot/imported/ui_start_pressed.png-fad469d7455c611b6dc3c9afadffc21c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://ui/title_screen/buttons/button_focused.png"
-dest_files=["res://.godot/imported/button_focused.png-d044977cc346b640292c004485a731b0.ctex"]
+source_file="res://assets/ui/title_screen/ui_start_pressed.png"
+dest_files=["res://.godot/imported/ui_start_pressed.png-fad469d7455c611b6dc3c9afadffc21c.ctex"]
 
 [params]
 
