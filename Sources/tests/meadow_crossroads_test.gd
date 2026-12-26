@@ -154,17 +154,22 @@ func _check_dialogue(viewport: SubViewport, field: MeadowCrossroads, ground: Til
 	var before := hint.text
 	_check(scene.visible and not bar.visible, "Диалог до первого хода")
 	_check(scene.find_children("*", "Button", true, false) == [skip_button], "Только пропуск")
-	_check(figure.texture != null and figure.position.x == 0, "Фигура слева")
-	_check(speaker.text == "Леона Крус" and message.is_typing, "Первая реплика")
+	_check(
+		figure.texture == preload("res://assets/figures/nika_vale_red.png"), "Ника в красной форме"
+	)
+	_check(figure.position.x == 0, "Фигура слева")
+	_check(speaker.text == "Ника Вейл" and message.is_typing, "Первая реплика")
 	var soldier := ground.to_global(ground.map_to_local(Vector2i(3, 3)))
 	_click(viewport, soldier)
 	_check(not message.is_typing and skip_button.visible, "Первый клик раскрывает реплику")
+	_check(message.get_parsed_text().begins_with("Далия,"), "Ника обращается к Далии")
 	_check(
 		message.get_global_rect().end.y <= skip_button.get_global_rect().position.y, "Отступ текста"
 	)
 	_click(viewport, message.get_global_rect().get_center())
-	_check(speaker.text == "Инес Дуарте" and message.is_typing, "Смена говорящего")
-	_check(figure.get_rect().end.x == field.size.x and figure.texture != null, "Фигура справа")
+	_check(speaker.text == "Далия Райес" and message.is_typing, "Смена говорящего")
+	_check(figure.texture == preload("res://assets/figures/dalia_reyes.png"), "Портрет Далии")
+	_check(figure.get_rect().end.x == field.size.x, "Фигура справа")
 	_press(viewport, &"ui_accept")
 	_check(not message.is_typing and scene.visible, "Последняя реплика раскрылась")
 	_click(viewport, message.get_global_rect().get_center())

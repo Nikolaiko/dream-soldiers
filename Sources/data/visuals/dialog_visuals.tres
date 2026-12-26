@@ -3,10 +3,14 @@
 [ext_resource type="Script" path="res://ui/dialog_scene/dialog_visuals.gd" id="1_visuals"]
 [ext_resource type="Texture2D" uid="uid://34n7aulq65op" path="res://assets/figures/leona_cruz.png" id="2_leona"]
 [ext_resource type="Texture2D" uid="uid://bmb63ymk7qhc7" path="res://assets/figures/ines_duarte.png" id="3_ines"]
+[ext_resource type="Texture2D" uid="uid://c7e17a013226x" path="res://assets/figures/nika_vale_red.png" id="4_nika"]
+[ext_resource type="Texture2D" uid="uid://tgbdsqupe5dq" path="res://assets/figures/dalia_reyes.png" id="5_dalia"]
 
 [resource]
 script = ExtResource("1_visuals")
 figures = Dictionary[String, Texture2D]({
+"Далия Райес": ExtResource("5_dalia"),
 "Инес Дуарте": ExtResource("3_ines"),
-"Леона Крус": ExtResource("2_leona")
+"Леона Крус": ExtResource("2_leona"),
+"Ника Вейл": ExtResource("4_nika")
 })
