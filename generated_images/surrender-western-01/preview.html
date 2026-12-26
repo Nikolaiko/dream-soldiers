@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Капитуляция · Dream Soldiers</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--gold:#ffcd83;--muted:#b3c5d0;--tile:#1c2a34;--bg:radial-gradient(ellipse at 48% 32%,#5f7580,#2c414e 75%,#24333c);background:#10171d;color:#faf4ea;font:16px/1.35 -apple-system,BlinkMacSystemFont,Arial,sans-serif}
+body{margin:0}body.light{--bg:#e0e5e7}
+main{width:min(96%,1660px);margin:auto;padding:28px 0}
+header,footer,.tools,nav,.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font-size:clamp(28px,3vw,46px);margin:7px 0 0;letter-spacing:-.04em;line-height:1.04}
+small,.tab b{font:700 12px/1.25 ui-monospace,Menlo,monospace;letter-spacing:1.4px;color:var(--gold)}
+small:before{content:'';display:inline-block;width:25px;height:9px;vertical-align:1px;background:repeating-linear-gradient(90deg,#eb624c 0 5px,transparent 5px 8px);transform:skew(-22deg);margin-right:8px}
+nav{justify-content:flex-start;padding:21px 0 18px}
+a{color:inherit;text-underline-offset:3px}
+button,.download{line-height:1.4;color:inherit;background:#1f2c35;border:1px solid #536470;border-radius:6px;padding:9px 13px;cursor:pointer;font-family:inherit;font-weight:600;font-size:14px}
+button[aria-pressed=true],.download{background:var(--gold);color:#18242c;border-color:var(--gold)}
+a:hover,button:hover,:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.tab b{color:inherit;opacity:.8;margin-left:6px}
+.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px 12px}
+.card{display:block;position:relative;background:var(--tile);border-radius:8px;overflow:hidden;padding:0;text-align:left;border:0}
+.card img{width:100%;aspect-ratio:2/3;height:auto;display:block;object-fit:contain;object-position:bottom;padding:4% 2% 0;background:var(--bg)}
+.card strong,.card span{display:block;padding:0 12px}
+.card strong{margin:11px 0 3px;font-size:clamp(16px,1.35vw,22px);line-height:1.16}
+.card span{color:var(--muted);font:400 clamp(12px,.95vw,15px)/1.3 system-ui,sans-serif;margin-bottom:13px}
+footer{padding-top:20px;font-size:14px;color:var(--muted)}
+dialog{background:var(--tile);color:white;border:1px solid #4d606c;border-radius:9px;padding:0;max-height:99dvh;max-width:98vw;margin:auto;overflow:auto}
+dialog::backdrop{background:#070a0eee}
+body:has(dialog[open]){overflow:hidden}
+.bar{padding:9px 12px;gap:8px}
+.bar strong{flex:1;text-align:center}
+.pair{display:flex;gap:2px}
+figure{margin:0;flex:1;min-width:0}
+figure img{width:min(48vw,52dvh);height:min(72vw,78dvh);padding:2% 1.5% 0;display:block;object-fit:contain;object-position:center bottom;background:var(--bg)}
+figcaption{font-size:14px;padding:6px;text-align:center;color:var(--muted)}
+figure:last-child figcaption{color:var(--gold)}
+.download{text-decoration:none}
+[hidden]{display:none!important}
+@media(max-width:1050px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:680px){
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 6px}
+  .card strong,.card span{padding:0 7px}.card strong{font-size:15px}
+  .card span{min-height:32px}.bar,nav,footer{gap:6px}.bar{padding:7px}
+  .tab{flex:1}.tab b{display:none}button,.download{padding:8px;font-size:13px}
+  .bar strong,figcaption{font-size:13px}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div><small>DREAM SOLDIERS &nbsp; / &nbsp; ЗАПАДНЫЙ СТИЛЬ</small><h1>Капитуляция</h1></div>
+  <div class="tools">
+    <button id="original" aria-pressed="false">Показать оригиналы</button>
+    <button id="background" aria-pressed="false">Светлый фон</button>
+  </div>
+</header>
+<nav aria-label="Подразделение"></nav>
+<div class="grid"></div>
+<footer><span>Нажмите на портрет, чтобы сравнить с оригиналом. Листайте стрелками ← →.</span><a href="imagegen-settings.json">Промпты и референсы</a></footer>
+</main>
+<dialog aria-labelledby="name">
+  <div class="bar">
+    <button id="back" aria-label="Назад">←</button>
+    <strong id="name" aria-live="polite"></strong>
+    <button id="forward" aria-label="Вперёд">→</button>
+    <button id="close" aria-label="Закрыть">✕</button>
+  </div>
+  <div class="pair">
+    <figure><img id="before" alt=""><figcaption>Оригинал</figcaption></figure>
+    <figure><img id="after" alt=""><figcaption>Капитуляция</figcaption></figure>
+  </div>
+  <div class="bar">
+    <button id="light" aria-pressed="false">Светлый фон</button>
+    <a class="download" target="_blank" rel="noopener">Открыть PNG ↗</a>
+  </div>
+</dialog>
+<script>
+const people = [
+  ["Хелена Брандт","Полковник · Командир полка","officers/helena-brandt.png","../officers-three-styles-01/western/helena-brandt.png"],
+  ["Камила Роша","Капитан · Воздушная разведка","officers/camila-rocha.png","../officers-three-styles-01/western/camila-rocha.png"],
+  ["Со Еджин","Майор · Радиосвязь","officers/seo-yejin.png","../officers-three-styles-01/western/seo-yejin.png"],
+  ["Ясмин Дарзи","Капитан · Полевая медицина","officers/yasmin-darzi.png","../officers-three-styles-01/western/yasmin-darzi.png"],
+  ["Талия Окойе","Подполковник · Бронетанковые войска","officers/talia-okoye.png","../officers-three-styles-01/western/talia-okoye.png"],
+  ["Айрис Каллахан","Лейтенант · Сапёрный взвод","officers/iris-callahan.png","../officers-three-styles-01/western/iris-callahan.png"],
+  ["Палома Вега","Капитан · Береговая охрана","officers/paloma-vega.png","../officers-three-styles-01/western/paloma-vega.png"],
+  ["Аника Рао","Майор · Артиллерия","officers/anika-rao.png","../officers-three-styles-01/western/anika-rao.png"],
+  ["Одетт Морель","Капитан · Горные стрелки","officers/odette-morel.png","../officers-three-styles-01/western/odette-morel.png"],
+  ["Рэйна Мацуда","Лейтенант · Военная разведка","officers/reina-matsuda.png","../officers-three-styles-01/western/reina-matsuda.png"],
+  ["Ливия Ферри","Сержант пехоты","infantry/livia-ferri.png","../infantry-and-tank-commanders-three-styles-01/western/livia-ferri.png"],
+  ["Ава Кейта","Сержант пехоты","infantry/awa-keita.png","../infantry-and-tank-commanders-three-styles-01/western/awa-keita.png"],
+  ["Нао Исида","Сержант пехоты","infantry/nao-ishida.png","../infantry-and-tank-commanders-three-styles-01/western/nao-ishida.png"],
+  ["Сольвейг Даль","Сержант пехоты","infantry/solveig-dahl.png","../infantry-and-tank-commanders-three-styles-01/western/solveig-dahl.png"],
+  ["Захра Нури","Сержант пехоты","infantry/zahra-nouri.png","../infantry-and-tank-commanders-three-styles-01/western/zahra-nouri.png"],
+  ["Катя Волна","Сержант пехоты","infantry/katia-volna.png","../infantry-and-tank-commanders-three-styles-01/western/katia-volna.png"],
+  ["Сиенна Пак","Сержант пехоты","infantry/sienna-park.png","../infantry-and-tank-commanders-three-styles-01/western/sienna-park.png"],
+  ["Лус Кальдерон","Сержант пехоты","infantry/luz-calderon.png","../infantry-and-tank-commanders-three-styles-01/western/luz-calderon.png"],
+  ["Шанис Блейк","Сержант пехоты","infantry/shanice-blake.png","../infantry-and-tank-commanders-three-styles-01/western/shanice-blake.png"],
+  ["Элиз Вотран","Сержант пехоты","infantry/elise-vautrin.png","../infantry-and-tank-commanders-three-styles-01/western/elise-vautrin.png"],
+  ["Марта Келлер","Командир танка","tank-commanders/marta-keller.png","../infantry-and-tank-commanders-three-styles-01/western/marta-keller.png"],
+  ["Дани Соуза","Командир танка","tank-commanders/dani-souza.png","../infantry-and-tank-commanders-three-styles-01/western/dani-souza.png"],
+  ["Мин Чивон","Командир танка","tank-commanders/min-jiwan.png","../infantry-and-tank-commanders-three-styles-01/western/min-jiwan.png"],
+  ["Роксан Пети","Командир танка","tank-commanders/roxane-petit.png","../infantry-and-tank-commanders-three-styles-01/western/roxane-petit.png"],
+  ["Сальма Абади","Командир танка","tank-commanders/salma-abadi.png","../infantry-and-tank-commanders-three-styles-01/western/salma-abadi.png"],
+  ["Кира Флинн","Командир танка","tank-commanders/keira-flynn.png","../infantry-and-tank-commanders-three-styles-01/western/keira-flynn.png"],
+  ["Надин Менса","Командир танка","tank-commanders/nadine-mensah.png","../infantry-and-tank-commanders-three-styles-01/western/nadine-mensah.png"],
+  ["Вика Орлова","Командир танка","tank-commanders/vika-orlova.png","../infantry-and-tank-commanders-three-styles-01/western/vika-orlova.png"],
+  ["Айла Демир","Командир танка","tank-commanders/ayla-demir.png","../infantry-and-tank-commanders-three-styles-01/western/ayla-demir.png"],
+  ["Маки Эндо","Командир танка","tank-commanders/maki-endo.png","../infantry-and-tank-commanders-three-styles-01/western/maki-endo.png"]
+];
+const groups = [['officers','Офицеры'],['tank-commanders','Командиры танков'],['infantry','Пехота']];
+const $ = selector => document.querySelector(selector);
+const dialog = $('dialog');
+let group, current, list, originals = false;
+function show(index) {
+  current = (index + list.length) % list.length;
+  const [name,role,surrender,original] = list[current];
+  $('#name').textContent = name;
+  $('#before').src = original;
+  $('#before').alt = name + ' · Оригинал';
+  $('#after').src = $('.download').href = surrender;
+  $('#after').alt = name + ' · Капитуляция';
+}
+function render(){
+  group = groups.find(([id])=>id===location.hash.slice(1)) || groups[0];
+  list = people.filter(p=>p[2].startsWith(group[0]+'/'));
+  document.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-pressed', b.dataset.group===group[0]));
+  $('.grid').replaceChildren();
+  list.forEach(([name,role,output,source],i)=>{
+    const b = document.createElement('button');
+    b.className = 'card';
+    const img = new Image();
+    img.src = originals ? source : output;
+    img.alt = '';
+    const strong = document.createElement('strong');
+    strong.textContent = name;
+    const desc = document.createElement('span');
+    desc.textContent = role;
+    b.append(img,strong,desc);
+    b.onclick = ()=>{ show(i); dialog.showModal(); };
+    $('.grid').append(b);
+  });
+}
+groups.forEach(([id,label])=>{
+  const b = document.createElement('button');
+  b.className='tab';
+  b.dataset.group=id;
+  b.innerHTML = label + '<b>10</b>';
+  b.onclick = ()=>{location.hash=id};
+  $('nav').append(b);
+});
+$('#original').onclick = () => {
+  originals = !originals;
+  $('#original').setAttribute('aria-pressed',originals);
+  $('#original').textContent = originals ? 'Показать капитуляцию' : 'Показать оригиналы';
+  render();
+};
+$('#background').onclick = $('#light').onclick = () => {
+  const active = document.body.classList.toggle('light');
+  for(const btn of [$('#background'),$('#light')]) btn.setAttribute('aria-pressed',active);
+};
+$('#back').onclick = ()=>show(current-1);
+$('#forward').onclick = ()=>show(current+1);
+$('#close').onclick = ()=>dialog.close();
+dialog.onkeydown = e=>{
+  if(e.key==='ArrowRight') show(current+1);
+  if(e.key==='ArrowLeft') show(current-1);
+};
+window.onhashchange = ()=>{ if(dialog.open) dialog.close(); render(); };
+render();
+</script>
+</body>
+</html>

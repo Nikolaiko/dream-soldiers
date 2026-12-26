@@ -1,0 +1,265 @@
+{
+  "tool": "ImageGen",
+  "images": [
+    {
+      "name": "Livia Ferri",
+      "ru": "Ливия Ферри",
+      "role": "Сержант пехоты",
+      "prompt": "Image 1 defines anime rendering alone. Image 2 for field uniform styling and framing only. Image 3 for the exact carbine design ONLY. New individual and face unlike references. Dream Soldiers strategy game dialogue, one original adult female regular infantry sergeant. Absolutely NO insignia, chevrons, stars or rank markings. Include exactly one standard small infantry carbine: sand-tan angular stock and receiver, dark graphite curved box magazine, stubby perforated black fore-end and short muzzle, no scope. Finger off trigger. Livia Ferri, age 26, olive complexion, hazel almond eyes, pronounced dimples, short windswept espresso pixie with a wide ivory forelock and a tilted red beret. wine-red field jacket, ivory tank, olive fatigues, small brown belt bag. Unfastened field jacket rolled sleeves over fitted opaque low scoop cropped tank with exposed abdomen, low rise long military trousers and utility belt. Right hand (viewer left) gives a playful military salute at the brow, straight aligned fingers, elbow out. Other hand supports carbine muzzle up beside torso. cheeky open smile and a wink, hip cocked left. Fine polished Japanese anime, luminous detailed eyes, small nose, elegant delicate ink contours, silky hair highlights, soft warm skin gradients under crisp cel shadows. Playfully flirtatious. Direct eye contact with her commander the viewer. Feminine curvy athletic adult proportions, confident allure. Precisely TWO arms naturally connected, five fingers per hand. Isolated single 2D game cutout, real transparent alpha PNG, vertical 2:3 1024x1536. Frame large just above head to middle thighs or above knees, legs continue out bottom, keep hair, headgear, elbows, hands, props completely inside frame with small clear margins. No text, lettering, UI, borders, extra people, background, ground or cast shadow.",
+      "transparent_background": true,
+      "output": "livia-ferri.png",
+      "referenced_image_paths": [
+        "../../pilot-dialogue-anime-glamour/riley.png",
+        "../../field-uniform-dialogue-experiment/dalia-reyes.png",
+        "../../infantry-sergeant-dialogue-anime-glamour-03/relaxed/soraya-haddad.png"
+      ]
+    },
+    {
+      "name": "Awa Keita",
+      "ru": "Ава Кейта",
+      "role": "Сержант пехоты",
+      "prompt": "Image 1 defines anime rendering alone. Image 2 for field uniform styling and framing only. Image 3 for the exact carbine design ONLY. New individual and face unlike references. Dream Soldiers strategy game dialogue, one original adult female regular infantry sergeant. Absolutely NO insignia, chevrons, stars or rank markings. Include exactly one standard small infantry carbine: sand-tan angular stock and receiver, dark graphite curved box magazine, stubby perforated black fore-end and short muzzle, no scope. Finger off trigger. Awa Keita, age 29, deep brown skin, powerful tall build, dark eyes, close-cropped platinum blonde natural curls, shaved sides, slim gold hoops, garnet neckerchief. sand field jacket, scarlet tank, tobacco cargos with tan webbing. Unfastened field jacket rolled sleeves over fitted opaque low scoop cropped tank with exposed abdomen, low rise long military trousers and utility belt. Right hand (viewer left) gives a playful military salute at the brow, straight aligned fingers, elbow out. Other hand supports carbine muzzle up beside torso. both eyes open, broad joyful laugh, shoulders square. Fine polished Japanese anime, luminous detailed eyes, small nose, elegant delicate ink contours, silky hair highlights, soft warm skin gradients under crisp cel shadows. Playfully flirtatious. Direct eye contact with her commander the viewer. Feminine curvy athletic adult proportions, confident allure. Precisely TWO arms naturally connected, five fingers per hand. Isolated single 2D game cutout, real transparent alpha PNG, vertical 2:3 1024x1536. Frame large just above head to middle thighs or above knees, legs continue out bottom, keep hair, headgear, elbows, hands, props completely inside frame with small clear margins. No text, lettering, UI, borders, extra people, background, ground or cast shadow.",
+      "transparent_background": true,
+      "output": "awa-keita.png",
+      "referenced_image_paths": [
+        "../../pilot-dialogue-anime-glamour/riley.png",
+        "../../field-uniform-dialogue-experiment/dalia-reyes.png",
+        "../../infantry-sergeant-dialogue-anime-glamour-03/relaxed/soraya-haddad.png"
+      ]
+    },
+    {
+      "name": "Nao Ishida",
+      "ru": "Нао Исида",
+      "role": "Сержант пехоты",
+      "prompt": "Image 1 defines anime rendering alone. Image 2 for field uniform styling and framing only. Image 3 for the exact carbine design ONLY. New individual and face unlike references. Dream Soldiers strategy game dialogue, one original adult female regular infantry sergeant. Absolutely NO insignia, chevrons, stars or rank markings. Include exactly one standard small infantry carbine: sand-tan angular stock and receiver, dark graphite curved box magazine, stubby perforated black fore-end and short muzzle, no scope. Finger off trigger. Nao Ishida, age 32, Japanese, pale skin, narrow black eyes, sculpted jaw, blue-black straight chin-length blunt bob, red single hair clip and round smoke goggles on crown. charcoal-grey jacket with red panels, dark red tank and graphite pants. Unfastened field jacket rolled sleeves over fitted opaque low scoop cropped tank with exposed abdomen, low rise long military trousers and utility belt. Right hand (viewer left) gives a playful military salute at the brow, straight aligned fingers, elbow out. Other hand supports carbine muzzle up beside torso. quiet confident closed-lip smile, chin slightly lowered, turned at the waist. Fine polished Japanese anime, luminous detailed eyes, small nose, elegant delicate ink contours, silky hair highlights, soft warm skin gradients under crisp cel shadows. Playfully flirtatious. Direct eye contact with her commander the viewer. Feminine curvy athletic adult proportions, confident allure. Precisely TWO arms naturally connected, five fingers per hand. Isolated single 2D game cutout, real transparent alpha PNG, vertical 2:3 1024x1536. Frame large just above head to middle thighs or above knees, legs continue out bottom, keep hair, headgear, elbows, hands, props completely inside frame with small clear margins. No text, lettering, UI, borders, extra people, background, ground or cast shadow.",
+      "transparent_background": true,
+      "output": "nao-ishida.png",
+      "referenced_image_paths": [
+        "../../pilot-dialogue-anime-glamour/riley.png",
+        "../../field-uniform-dialogue-experiment/dalia-reyes.png",
+        "../../infantry-sergeant-dialogue-anime-glamour-03/relaxed/soraya-haddad.png"
+      ]
+    },
+    {
+      "name": "Solveig Dahl",
+      "ru": "Сольвейг Даль",
+      "role": "Сержант пехоты",
+      "prompt": "Image 1 defines anime rendering alone. Image 2 for field uniform styling and framing only. Image 3 for the exact carbine design ONLY. New individual and face unlike references. Dream Soldiers strategy game dialogue, one original adult female regular infantry sergeant. Absolutely NO insignia, chevrons, stars or rank markings. Include exactly one standard small infantry carbine: sand-tan angular stock and receiver, dark graphite curved box magazine, stubby perforated black fore-end and short muzzle, no scope. Finger off trigger. Solveig Dahl, age 35, sun-freckled rosy skin, ice-blue eyes, strawberry blonde hair in a long messy fishtail braid over one shoulder, burgundy knit watch cap. moss canvas jacket, red ribbed tank, brown trousers, hiking pack. Unfastened field jacket rolled sleeves over fitted opaque low scoop cropped tank with exposed abdomen, low rise long military trousers and utility belt. Right hand (viewer left) gives a playful military salute at the brow, straight aligned fingers, elbow out. Other hand supports carbine muzzle up beside torso. soft warm grin, slightly raised chin. Fine polished Japanese anime, luminous detailed eyes, small nose, elegant delicate ink contours, silky hair highlights, soft warm skin gradients under crisp cel shadows. Playfully flirtatious. Direct eye contact with her commander the viewer. Feminine curvy athletic adult proportions, confident allure. Precisely TWO arms naturally connected, five fingers per hand. Isolated single 2D game cutout, real transparent alpha PNG, vertical 2:3 1024x1536. Frame large just above head to middle thighs or above knees, legs continue out bottom, keep hair, headgear, elbows, hands, props completely inside frame with small clear margins. No text, lettering, UI, borders, extra people, background, ground or cast shadow.",
+      "transparent_background": true,
+      "output": "solveig-dahl.png",
+      "referenced_image_paths": [
+        "../../pilot-dialogue-anime-glamour/riley.png",
+        "../../field-uniform-dialogue-experiment/dalia-reyes.png",
+        "../../infantry-sergeant-dialogue-anime-glamour-03/relaxed/soraya-haddad.png"
+      ]
+    },
+    {
+      "name": "Zahra Nouri",
+      "ru": "Захра Нури",
+      "role": "Сержант пехоты",
+      "prompt": "Image 1 defines anime rendering alone. Image 2 for field uniform styling and framing only. Image 3 for the exact carbine design ONLY. New individual and face unlike references. Dream Soldiers strategy game dialogue, one original adult female regular infantry sergeant. Absolutely NO insignia, chevrons, stars or rank markings. Include exactly one standard small infantry carbine: sand-tan angular stock and receiver, dark graphite curved box magazine, stubby perforated black fore-end and short muzzle, no scope. Finger off trigger. Zahra Nouri, age 27, Persian, bronze skin, green eyes, strong arched brows, long wavy midnight hair in a high wrapped ponytail, ochre bandanna across forehead, gold ear cuffs. brick-red field jacket, black tank, khaki pants, canvas bandolier belt. Unfastened field jacket rolled sleeves over fitted opaque low scoop cropped tank with exposed abdomen, low rise long military trousers and utility belt. Right hand (viewer left) gives a playful military salute at the brow, straight aligned fingers, elbow out. Other hand supports carbine muzzle up beside torso. confident side smile, winking, hip out. Fine polished Japanese anime, luminous detailed eyes, small nose, elegant delicate ink contours, silky hair highlights, soft warm skin gradients under crisp cel shadows. Playfully flirtatious. Direct eye contact with her commander the viewer. Feminine curvy athletic adult proportions, confident allure. Precisely TWO arms naturally connected, five fingers per hand. Isolated single 2D game cutout, real transparent alpha PNG, vertical 2:3 1024x1536. Frame large just above head to middle thighs or above knees, legs continue out bottom, keep hair, headgear, elbows, hands, props completely inside frame with small clear margins. No text, lettering, UI, borders, extra people, background, ground or cast shadow.",
+      "transparent_background": true,
+      "output": "zahra-nouri.png",
+      "referenced_image_paths": [
+        "../../pilot-dialogue-anime-glamour/riley.png",
+        "../../field-uniform-dialogue-experiment/dalia-reyes.png",
+        "../../infantry-sergeant-dialogue-anime-glamour-03/relaxed/soraya-haddad.png"
+      ]
+    },
+    {
+      "name": "Katia Volna",
+      "ru": "Катя Волна",
+      "role": "Сержант пехоты",
+      "prompt": "Image 1 defines anime rendering alone. Image 2 for field uniform styling and framing only. Image 3 for the exact carbine design ONLY. New individual and face unlike references. Dream Soldiers strategy game dialogue, one original adult female regular infantry sergeant. Absolutely NO insignia, chevrons, stars or rank markings. Include exactly one standard small infantry carbine: sand-tan angular stock and receiver, dark graphite curved box magazine, stubby perforated black fore-end and short muzzle, no scope. Finger off trigger. Katia Volna, age 30, light skin, wide grey eyes, cherry red shag haircut with a small braid framing her face, olive steel infantry helmet with red band. forest green field jacket, pale cream tank, olive cargos, red scarf. Unfastened field jacket rolled sleeves over fitted opaque low scoop cropped tank with exposed abdomen, low rise long military trousers and utility belt. Relaxed posture NO salute. rests the carbine horizontally across hips in both hands muzzle angled down, playful grin, head cocked. Fine polished Japanese anime, luminous detailed eyes, small nose, elegant delicate ink contours, silky hair highlights, soft warm skin gradients under crisp cel shadows. Playfully flirtatious. Direct eye contact with her commander the viewer. Feminine curvy athletic adult proportions, confident allure. Precisely TWO arms naturally connected, five fingers per hand. Isolated single 2D game cutout, real transparent alpha PNG, vertical 2:3 1024x1536. Frame large just above head to middle thighs or above knees, legs continue out bottom, keep hair, headgear, elbows, hands, props completely inside frame with small clear margins. No text, lettering, UI, borders, extra people, background, ground or cast shadow.",
+      "transparent_background": true,
+      "output": "katia-volna.png",
+      "referenced_image_paths": [
+        "../../pilot-dialogue-anime-glamour/riley.png",
+        "../../field-uniform-dialogue-experiment/dalia-reyes.png",
+        "../../infantry-sergeant-dialogue-anime-glamour-03/relaxed/soraya-haddad.png"
+      ]
+    },
+    {
+      "name": "Sienna Park",
+      "ru": "Сиенна Пак",
+      "role": "Сержант пехоты",
+      "prompt": "Image 1 defines anime rendering alone. Image 2 for field uniform styling and framing only. Image 3 for the exact carbine design ONLY. New individual and face unlike references. Dream Soldiers strategy game dialogue, one original adult female regular infantry sergeant. Absolutely NO insignia, chevrons, stars or rank markings. Include exactly one standard small infantry carbine: sand-tan angular stock and receiver, dark graphite curved box magazine, stubby perforated black fore-end and short muzzle, no scope. Finger off trigger. Sienna Park, age 33, Korean Australian, golden skin, sharp cat eyes, dark purple high messy bun with two loose locks, silver stud earrings, crimson tinted shooting glasses perched atop head. dark claret jacket, smoke grey tank, black cargos and tan backpack. Unfastened field jacket rolled sleeves over fitted opaque low scoop cropped tank with exposed abdomen, low rise long military trousers and utility belt. Relaxed posture NO salute. right hand grips her backpack strap, left hand supports the carbine muzzle up, one eyebrow raised slyly. Fine polished Japanese anime, luminous detailed eyes, small nose, elegant delicate ink contours, silky hair highlights, soft warm skin gradients under crisp cel shadows. Playfully flirtatious. Direct eye contact with her commander the viewer. Feminine curvy athletic adult proportions, confident allure. Precisely TWO arms naturally connected, five fingers per hand. Isolated single 2D game cutout, real transparent alpha PNG, vertical 2:3 1024x1536. Frame large just above head to middle thighs or above knees, legs continue out bottom, keep hair, headgear, elbows, hands, props completely inside frame with small clear margins. No text, lettering, UI, borders, extra people, background, ground or cast shadow.",
+      "transparent_background": true,
+      "output": "sienna-park.png",
+      "referenced_image_paths": [
+        "../../pilot-dialogue-anime-glamour/riley.png",
+        "../../field-uniform-dialogue-experiment/dalia-reyes.png",
+        "../../infantry-sergeant-dialogue-anime-glamour-03/relaxed/soraya-haddad.png"
+      ]
+    },
+    {
+      "name": "Luz Calderon",
+      "ru": "Лус Кальдерон",
+      "role": "Сержант пехоты",
+      "prompt": "Image 1 defines anime rendering alone. Image 2 for field uniform styling and framing only. Image 3 for the exact carbine design ONLY. New individual and face unlike references. Dream Soldiers strategy game dialogue, one original adult female regular infantry sergeant. Absolutely NO insignia, chevrons, stars or rank markings. Include exactly one standard small infantry carbine: sand-tan angular stock and receiver, dark graphite curved box magazine, stubby perforated black fore-end and short muzzle, no scope. Finger off trigger. Luz Calderon, age 36, Mexican, warm cinnamon skin, amber eyes, long thick loose copper curls, a white flower behind right ear, cherry red headband. light sand field shirt, red tank, chocolate brown trousers. Unfastened field jacket rolled sleeves over fitted opaque low scoop cropped tank with exposed abdomen, low rise long military trousers and utility belt. Relaxed posture NO salute. holding carbine low in two hands diagonal muzzle down, winks with a toothy smile and hip to right. Fine polished Japanese anime, luminous detailed eyes, small nose, elegant delicate ink contours, silky hair highlights, soft warm skin gradients under crisp cel shadows. Playfully flirtatious. Direct eye contact with her commander the viewer. Feminine curvy athletic adult proportions, confident allure. Precisely TWO arms naturally connected, five fingers per hand. Isolated single 2D game cutout, real transparent alpha PNG, vertical 2:3 1024x1536. Frame large just above head to middle thighs or above knees, legs continue out bottom, keep hair, headgear, elbows, hands, props completely inside frame with small clear margins. No text, lettering, UI, borders, extra people, background, ground or cast shadow.",
+      "transparent_background": true,
+      "output": "luz-calderon.png",
+      "referenced_image_paths": [
+        "../../pilot-dialogue-anime-glamour/riley.png",
+        "../../field-uniform-dialogue-experiment/dalia-reyes.png",
+        "../../infantry-sergeant-dialogue-anime-glamour-03/relaxed/soraya-haddad.png"
+      ]
+    },
+    {
+      "name": "Shanice Blake",
+      "ru": "Шанис Блейк",
+      "role": "Сержант пехоты",
+      "prompt": "Image 1 defines anime rendering alone. Image 2 for field uniform styling and framing only. Image 3 for the exact carbine design ONLY. New individual and face unlike references. Dream Soldiers strategy game dialogue, one original adult female regular infantry sergeant. Absolutely NO insignia, chevrons, stars or rank markings. Include exactly one standard small infantry carbine: sand-tan angular stock and receiver, dark graphite curved box magazine, stubby perforated black fore-end and short muzzle, no scope. Finger off trigger. Shanice Blake, age 28, African Caribbean, rich dark brown skin, honey brown eyes, long black locs tied in a dramatic high ponytail with copper rings, slim amber sports goggles on her forehead. faded scarlet jacket, black tank, dark olive cargos and tan web belt. Unfastened field jacket rolled sleeves over fitted opaque low scoop cropped tank with exposed abdomen, low rise long military trousers and utility belt. Relaxed posture NO salute. right thumb raised in a thumbs-up, left supports carbine upright close to side, beaming smile. Fine polished Japanese anime, luminous detailed eyes, small nose, elegant delicate ink contours, silky hair highlights, soft warm skin gradients under crisp cel shadows. Playfully flirtatious. Direct eye contact with her commander the viewer. Feminine curvy athletic adult proportions, confident allure. Precisely TWO arms naturally connected, five fingers per hand. Isolated single 2D game cutout, real transparent alpha PNG, vertical 2:3 1024x1536. Frame large just above head to middle thighs or above knees, legs continue out bottom, keep hair, headgear, elbows, hands, props completely inside frame with small clear margins. No text, lettering, UI, borders, extra people, background, ground or cast shadow.",
+      "transparent_background": true,
+      "output": "shanice-blake.png",
+      "referenced_image_paths": [
+        "../../pilot-dialogue-anime-glamour/riley.png",
+        "../../field-uniform-dialogue-experiment/dalia-reyes.png",
+        "../../infantry-sergeant-dialogue-anime-glamour-03/relaxed/soraya-haddad.png"
+      ]
+    },
+    {
+      "name": "Elise Vautrin",
+      "ru": "Элиз Вотран",
+      "role": "Сержант пехоты",
+      "prompt": "Image 1 defines anime rendering alone. Image 2 for field uniform styling and framing only. Image 3 for the exact carbine design ONLY. New individual and face unlike references. Dream Soldiers strategy game dialogue, one original adult female regular infantry sergeant. Absolutely NO insignia, chevrons, stars or rank markings. Include exactly one standard small infantry carbine: sand-tan angular stock and receiver, dark graphite curved box magazine, stubby perforated black fore-end and short muzzle, no scope. Finger off trigger. Elise Vautrin, age 31, fair skin, heart-shaped adult face with beauty mark, sea green eyes, shoulder-length honey blonde retro waves, scarlet side cap set diagonally. dark russet jacket, olive tank, sand cargos, rust-red gloves. Unfastened field jacket rolled sleeves over fitted opaque low scoop cropped tank with exposed abdomen, low rise long military trousers and utility belt. Relaxed posture NO salute. one gloved hand resting on hip, other carrying carbine muzzle up, smiling through half-lidded eyes. Fine polished Japanese anime, luminous detailed eyes, small nose, elegant delicate ink contours, silky hair highlights, soft warm skin gradients under crisp cel shadows. Playfully flirtatious. Direct eye contact with her commander the viewer. Feminine curvy athletic adult proportions, confident allure. Precisely TWO arms naturally connected, five fingers per hand. Isolated single 2D game cutout, real transparent alpha PNG, vertical 2:3 1024x1536. Frame large just above head to middle thighs or above knees, legs continue out bottom, keep hair, headgear, elbows, hands, props completely inside frame with small clear margins. No text, lettering, UI, borders, extra people, background, ground or cast shadow.",
+      "transparent_background": true,
+      "output": "elise-vautrin.png",
+      "referenced_image_paths": [
+        "../../pilot-dialogue-anime-glamour/riley.png",
+        "../../field-uniform-dialogue-experiment/dalia-reyes.png",
+        "../../infantry-sergeant-dialogue-anime-glamour-03/relaxed/soraya-haddad.png"
+      ]
+    },
+    {
+      "name": "Marta Keller",
+      "ru": "Марта Келлер",
+      "role": "Командир танка",
+      "prompt": "Image 1 defines anime rendering alone. Image 2 for field uniform styling and framing only. Image 3 for tank headset and mic design ONLY. New individual and face unlike references. Dream Soldiers strategy game dialogue, one original adult female tank commander, integrated earphones with a single short boom microphone. No gun. Marta Keller, age 34, pale skin, high cheekbones, icy grey eyes, tousled shoulder-length ash blonde wolf cut, padded black tanker helmet with raised orange goggles. red leather tanker jacket, black tank, graphite coverall pants, brass belt, small gold collar bars. Unfastened field jacket rolled sleeves over fitted opaque low scoop cropped tank with exposed abdomen, low rise long military trousers and utility belt. Right hand (viewer left) gives a playful military salute at the brow, straight aligned fingers, elbow out. winking with an easy grin, free hand holds compact binoculars by hip. Fine polished Japanese anime, luminous detailed eyes, small nose, elegant delicate ink contours, silky hair highlights, soft warm skin gradients under crisp cel shadows. Playfully flirtatious. Direct eye contact with her commander the viewer. Feminine curvy athletic adult proportions, confident allure. Precisely TWO arms naturally connected, five fingers per hand. Isolated single 2D game cutout, real transparent alpha PNG, vertical 2:3 1024x1536. Frame large just above head to middle thighs or above knees, legs continue out bottom, keep hair, headgear, elbows, hands, props completely inside frame with small clear margins. No text, lettering, UI, borders, extra people, background, ground or cast shadow.",
+      "transparent_background": true,
+      "output": "marta-keller.png",
+      "referenced_image_paths": [
+        "../../pilot-dialogue-anime-glamour/riley.png",
+        "../../field-uniform-dialogue-experiment/nika-vale.png",
+        "../../tank-commander-dialogue-anime-glamour/relaxed/mina-tran.png"
+      ]
+    },
+    {
+      "name": "Dani Souza",
+      "ru": "Дани Соуза",
+      "role": "Командир танка",
+      "prompt": "Image 1 defines anime rendering alone. Image 2 for field uniform styling and framing only. Image 3 for tank headset and mic design ONLY. New individual and face unlike references. Dream Soldiers strategy game dialogue, one original adult female tank commander, integrated earphones with a single short boom microphone. No gun. Dani Souza, age 26, rich caramel skin, hazel eyes, expressive round cheeks, tight dark curls with gold tips in a pineapple puff, big olive radio headphones, golden hoops. olive green cropped tanker jacket with red shoulder tabs, white tank, army green trousers, belt radio. Unfastened field jacket rolled sleeves over fitted opaque low scoop cropped tank with exposed abdomen, low rise long military trousers and utility belt. Right hand (viewer left) gives a playful military salute at the brow, straight aligned fingers, elbow out. bright laugh and open eyes, free hand on waist. Fine polished Japanese anime, luminous detailed eyes, small nose, elegant delicate ink contours, silky hair highlights, soft warm skin gradients under crisp cel shadows. Playfully flirtatious. Direct eye contact with her commander the viewer. Feminine curvy athletic adult proportions, confident allure. Precisely TWO arms naturally connected, five fingers per hand. Isolated single 2D game cutout, real transparent alpha PNG, vertical 2:3 1024x1536. Frame large just above head to middle thighs or above knees, legs continue out bottom, keep hair, headgear, elbows, hands, props completely inside frame with small clear margins. No text, lettering, UI, borders, extra people, background, ground or cast shadow.",
+      "transparent_background": true,
+      "output": "dani-souza.png",
+      "referenced_image_paths": [
+        "../../pilot-dialogue-anime-glamour/riley.png",
+        "../../field-uniform-dialogue-experiment/nika-vale.png",
+        "../../tank-commander-dialogue-anime-glamour/relaxed/mina-tran.png"
+      ]
+    },
+    {
+      "name": "Min Jiwan",
+      "ru": "Мин Чивон",
+      "role": "Командир танка",
+      "prompt": "Image 1 defines anime rendering alone. Image 2 for field uniform styling and framing only. Image 3 for tank headset and mic design ONLY. New individual and face unlike references. Dream Soldiers strategy game dialogue, one original adult female tank commander, integrated earphones with a single short boom microphone. No gun. Min Jiwan, age 29, Korean, light cool skin, sleek jaw-length steel blue hair with side part, almond brown eyes, quilted wine-red crew helmet with earcups, steel rimmed spectacles. dark blue wrap tanker jacket with red piping, red tank, navy uniform trousers, cross-body map case. Unfastened field jacket rolled sleeves over fitted opaque low scoop cropped tank with exposed abdomen, low rise long military trousers and utility belt. Right hand (viewer left) gives a playful military salute at the brow, straight aligned fingers, elbow out. subtle smile and arched eyebrow, free arm hugs a folded paper map against her side. Fine polished Japanese anime, luminous detailed eyes, small nose, elegant delicate ink contours, silky hair highlights, soft warm skin gradients under crisp cel shadows. Playfully flirtatious. Direct eye contact with her commander the viewer. Feminine curvy athletic adult proportions, confident allure. Precisely TWO arms naturally connected, five fingers per hand. Isolated single 2D game cutout, real transparent alpha PNG, vertical 2:3 1024x1536. Frame large just above head to middle thighs or above knees, legs continue out bottom, keep hair, headgear, elbows, hands, props completely inside frame with small clear margins. No text, lettering, UI, borders, extra people, background, ground or cast shadow.",
+      "transparent_background": true,
+      "output": "min-jiwan.png",
+      "referenced_image_paths": [
+        "../../pilot-dialogue-anime-glamour/riley.png",
+        "../../field-uniform-dialogue-experiment/nika-vale.png",
+        "../../tank-commander-dialogue-anime-glamour/relaxed/mina-tran.png"
+      ]
+    },
+    {
+      "name": "Roxane Petit",
+      "ru": "Роксан Пети",
+      "role": "Командир танка",
+      "prompt": "Image 1 defines anime rendering alone. Image 2 for field uniform styling and framing only. Image 3 for tank headset and mic design ONLY. New individual and face unlike references. Dream Soldiers strategy game dialogue, one original adult female tank commander, integrated earphones with a single short boom microphone. No gun. Roxane Petit, age 32, peach freckled skin, light green doe eyes, bright ginger hair in twin low thick braids, tan padded tank helmet with dark teardrop goggles pushed up. umber jacket with red epaulets, coral tank, tobacco overalls trousers, leather radio belt. Unfastened field jacket rolled sleeves over fitted opaque low scoop cropped tank with exposed abdomen, low rise long military trousers and utility belt. Right hand (viewer left) gives a playful military salute at the brow, straight aligned fingers, elbow out. crooked cheeky smirk, free hand holding a blue enamel cup low at her waist. Fine polished Japanese anime, luminous detailed eyes, small nose, elegant delicate ink contours, silky hair highlights, soft warm skin gradients under crisp cel shadows. Playfully flirtatious. Direct eye contact with her commander the viewer. Feminine curvy athletic adult proportions, confident allure. Precisely TWO arms naturally connected, five fingers per hand. Isolated single 2D game cutout, real transparent alpha PNG, vertical 2:3 1024x1536. Frame large just above head to middle thighs or above knees, legs continue out bottom, keep hair, headgear, elbows, hands, props completely inside frame with small clear margins. No text, lettering, UI, borders, extra people, background, ground or cast shadow.",
+      "transparent_background": true,
+      "output": "roxane-petit.png",
+      "referenced_image_paths": [
+        "../../pilot-dialogue-anime-glamour/riley.png",
+        "../../field-uniform-dialogue-experiment/nika-vale.png",
+        "../../tank-commander-dialogue-anime-glamour/relaxed/mina-tran.png"
+      ]
+    },
+    {
+      "name": "Salma Abadi",
+      "ru": "Сальма Абади",
+      "role": "Командир танка",
+      "prompt": "Image 1 defines anime rendering alone. Image 2 for field uniform styling and framing only. Image 3 for tank headset and mic design ONLY. New individual and face unlike references. Dream Soldiers strategy game dialogue, one original adult female tank commander, integrated earphones with a single short boom microphone. No gun. Salma Abadi, age 35, Egyptian, tawny brown skin, strong straight nose, amber eyes with winged eyeliner, long flowing raven waves under a scarlet sidecap and black radio headset, small gold crescent earrings. black tanker jacket, crimson tank, slate trousers with long red side stripe, officer collar pins, belt radio. Unfastened field jacket rolled sleeves over fitted opaque low scoop cropped tank with exposed abdomen, low rise long military trousers and utility belt. Right hand (viewer left) gives a playful military salute at the brow, straight aligned fingers, elbow out. chin high, inviting half smile, one hand holding rangefinder binoculars low. Fine polished Japanese anime, luminous detailed eyes, small nose, elegant delicate ink contours, silky hair highlights, soft warm skin gradients under crisp cel shadows. Playfully flirtatious. Direct eye contact with her commander the viewer. Feminine curvy athletic adult proportions, confident allure. Precisely TWO arms naturally connected, five fingers per hand. Isolated single 2D game cutout, real transparent alpha PNG, vertical 2:3 1024x1536. Frame large just above head to middle thighs or above knees, legs continue out bottom, keep hair, headgear, elbows, hands, props completely inside frame with small clear margins. No text, lettering, UI, borders, extra people, background, ground or cast shadow.",
+      "transparent_background": true,
+      "output": "salma-abadi.png",
+      "referenced_image_paths": [
+        "../../pilot-dialogue-anime-glamour/riley.png",
+        "../../field-uniform-dialogue-experiment/nika-vale.png",
+        "../../tank-commander-dialogue-anime-glamour/relaxed/mina-tran.png"
+      ]
+    },
+    {
+      "name": "Keira Flynn",
+      "ru": "Кира Флинн",
+      "role": "Командир танка",
+      "prompt": "Image 1 defines anime rendering alone. Image 2 for field uniform styling and framing only. Image 3 for tank headset and mic design ONLY. New individual and face unlike references. Dream Soldiers strategy game dialogue, one original adult female tank commander, integrated earphones with a single short boom microphone. No gun. Keira Flynn, age 27, fair skin, freckles, blue eyes, messy ginger pixie with dark roots, black ribbed tank helmet sporting a single red stripe, goggles with emerald lenses pushed up. olive drab tanker jacket with rust red shoulder patches, orange red shirt, khaki belted cargo trousers, fingerless gloves. Unfastened field jacket rolled sleeves over fitted opaque low scoop cropped tank with exposed abdomen, low rise long military trousers and utility belt. Relaxed posture NO salute. touches right earphone with index finger, left hand on belt, leans in laughing with a wink. Fine polished Japanese anime, luminous detailed eyes, small nose, elegant delicate ink contours, silky hair highlights, soft warm skin gradients under crisp cel shadows. Playfully flirtatious. Direct eye contact with her commander the viewer. Feminine curvy athletic adult proportions, confident allure. Precisely TWO arms naturally connected, five fingers per hand. Isolated single 2D game cutout, real transparent alpha PNG, vertical 2:3 1024x1536. Frame large just above head to middle thighs or above knees, legs continue out bottom, keep hair, headgear, elbows, hands, props completely inside frame with small clear margins. No text, lettering, UI, borders, extra people, background, ground or cast shadow.",
+      "transparent_background": true,
+      "output": "keira-flynn.png",
+      "referenced_image_paths": [
+        "../../pilot-dialogue-anime-glamour/riley.png",
+        "../../field-uniform-dialogue-experiment/nika-vale.png",
+        "../../tank-commander-dialogue-anime-glamour/relaxed/mina-tran.png"
+      ]
+    },
+    {
+      "name": "Nadine Mensah",
+      "ru": "Надин Менса",
+      "role": "Командир танка",
+      "prompt": "Image 1 defines anime rendering alone. Image 2 for field uniform styling and framing only. Image 3 for tank headset and mic design ONLY. New individual and face unlike references. Dream Soldiers strategy game dialogue, one original adult female tank commander, integrated earphones with a single short boom microphone. No gun. Nadine Mensah, age 30, dark mahogany skin, dark eyes, high cheekbones, long silver box braids gathered low over one shoulder, deep burgundy beret and large dark green radio headset. burgundy cropped tanker jacket with gold collar pins, cream tank, charcoal coverall pants, radio pouch belt. Unfastened field jacket rolled sleeves over fitted opaque low scoop cropped tank with exposed abdomen, low rise long military trousers and utility belt. Relaxed posture NO salute. rests one forearm on small olive hatch at bottom left and cradles a folded chart in other hand, relaxed self-assured smile. Fine polished Japanese anime, luminous detailed eyes, small nose, elegant delicate ink contours, silky hair highlights, soft warm skin gradients under crisp cel shadows. Playfully flirtatious. Direct eye contact with her commander the viewer. Feminine curvy athletic adult proportions, confident allure. Precisely TWO arms naturally connected, five fingers per hand. Isolated single 2D game cutout, real transparent alpha PNG, vertical 2:3 1024x1536. Frame large just above head to middle thighs or above knees, legs continue out bottom, keep hair, headgear, elbows, hands, props completely inside frame with small clear margins. No text, lettering, UI, borders, extra people, background, ground or cast shadow.",
+      "transparent_background": true,
+      "output": "nadine-mensah.png",
+      "referenced_image_paths": [
+        "../../pilot-dialogue-anime-glamour/riley.png",
+        "../../field-uniform-dialogue-experiment/nika-vale.png",
+        "../../tank-commander-dialogue-anime-glamour/relaxed/mina-tran.png"
+      ]
+    },
+    {
+      "name": "Vika Orlova",
+      "ru": "Вика Орлова",
+      "role": "Командир танка",
+      "prompt": "Image 1 defines anime rendering alone. Image 2 for field uniform styling and framing only. Image 3 for tank headset and mic design ONLY. New individual and face unlike references. Dream Soldiers strategy game dialogue, one original adult female tank commander, integrated earphones with a single short boom microphone. No gun. Vika Orlova, age 33, fair skin with blush, angular cheeks, violet eyes, short thick wavy silver hair, black padded tanker helmet with crimson leather goggles on crown. charcoal-grey tanker jacket, red scoop tank, graphite trousers with large pockets, maroon gloves. Unfastened field jacket rolled sleeves over fitted opaque low scoop cropped tank with exposed abdomen, low rise long military trousers and utility belt. Relaxed posture NO salute. cradles compact black binoculars at her waist with both hands, one eyebrow raised, tight playful smile. Fine polished Japanese anime, luminous detailed eyes, small nose, elegant delicate ink contours, silky hair highlights, soft warm skin gradients under crisp cel shadows. Playfully flirtatious. Direct eye contact with her commander the viewer. Feminine curvy athletic adult proportions, confident allure. Precisely TWO arms naturally connected, five fingers per hand. Isolated single 2D game cutout, real transparent alpha PNG, vertical 2:3 1024x1536. Frame large just above head to middle thighs or above knees, legs continue out bottom, keep hair, headgear, elbows, hands, props completely inside frame with small clear margins. No text, lettering, UI, borders, extra people, background, ground or cast shadow.",
+      "transparent_background": true,
+      "output": "vika-orlova.png",
+      "referenced_image_paths": [
+        "../../pilot-dialogue-anime-glamour/riley.png",
+        "../../field-uniform-dialogue-experiment/nika-vale.png",
+        "../../tank-commander-dialogue-anime-glamour/relaxed/mina-tran.png"
+      ]
+    },
+    {
+      "name": "Ayla Demir",
+      "ru": "Айла Демир",
+      "role": "Командир танка",
+      "prompt": "Image 1 defines anime rendering alone. Image 2 for field uniform styling and framing only. Image 3 for tank headset and mic design ONLY. New individual and face unlike references. Dream Soldiers strategy game dialogue, one original adult female tank commander, integrated earphones with a single short boom microphone. No gun. Ayla Demir, age 36, warm olive skin, turquoise eyes, long thick chestnut hair in a loose sculpted bun with trailing wisps, red scarf tied as a headband, black communications headset with copper accents. sandy khaki tanker jacket with officer collar tabs, black shirt, camel cargo trousers, red belt and leather gloves. Unfastened field jacket rolled sleeves over fitted opaque low scoop cropped tank with exposed abdomen, low rise long military trousers and utility belt. Relaxed posture NO salute. one gloved hand rests on hip, the other holds a steel spanner pointing down, big smile and wink. Fine polished Japanese anime, luminous detailed eyes, small nose, elegant delicate ink contours, silky hair highlights, soft warm skin gradients under crisp cel shadows. Playfully flirtatious. Direct eye contact with her commander the viewer. Feminine curvy athletic adult proportions, confident allure. Precisely TWO arms naturally connected, five fingers per hand. Isolated single 2D game cutout, real transparent alpha PNG, vertical 2:3 1024x1536. Frame large just above head to middle thighs or above knees, legs continue out bottom, keep hair, headgear, elbows, hands, props completely inside frame with small clear margins. No text, lettering, UI, borders, extra people, background, ground or cast shadow.",
+      "transparent_background": true,
+      "output": "ayla-demir.png",
+      "referenced_image_paths": [
+        "../../pilot-dialogue-anime-glamour/riley.png",
+        "../../field-uniform-dialogue-experiment/nika-vale.png",
+        "../../tank-commander-dialogue-anime-glamour/relaxed/mina-tran.png"
+      ]
+    },
+    {
+      "name": "Maki Endo",
+      "ru": "Маки Эндо",
+      "role": "Командир танка",
+      "prompt": "Image 1 defines anime rendering alone. Image 2 for field uniform styling and framing only. Image 3 for tank headset and mic design ONLY. New individual and face unlike references. Dream Soldiers strategy game dialogue, one original adult female tank commander, integrated earphones with a single short boom microphone. No gun. Maki Endo, age 28, Japanese, light tan skin, brown eyes, vivid black cherry long ponytail with an ivory streak in side fringe, open top black padded tanker headset with raised amber goggles. wine red tanker jacket with black reinforcements, pearl grey tank, black tanker trousers, waist radio. Unfastened field jacket rolled sleeves over fitted opaque low scoop cropped tank with exposed abdomen, low rise long military trousers and utility belt. Relaxed posture NO salute. holds small olive enamel mug in one hand, rests other hand on her belt, tilted head and gentle sly smile. Fine polished Japanese anime, luminous detailed eyes, small nose, elegant delicate ink contours, silky hair highlights, soft warm skin gradients under crisp cel shadows. Playfully flirtatious. Direct eye contact with her commander the viewer. Feminine curvy athletic adult proportions, confident allure. Precisely TWO arms naturally connected, five fingers per hand. Isolated single 2D game cutout, real transparent alpha PNG, vertical 2:3 1024x1536. Frame large just above head to middle thighs or above knees, legs continue out bottom, keep hair, headgear, elbows, hands, props completely inside frame with small clear margins. No text, lettering, UI, borders, extra people, background, ground or cast shadow.",
+      "transparent_background": true,
+      "output": "maki-endo.png",
+      "referenced_image_paths": [
+        "../../pilot-dialogue-anime-glamour/riley.png",
+        "../../field-uniform-dialogue-experiment/nika-vale.png",
+        "../../tank-commander-dialogue-anime-glamour/relaxed/mina-tran.png"
+      ]
+    }
+  ]
+}

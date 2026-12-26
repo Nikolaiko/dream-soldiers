@@ -1,0 +1,159 @@
+{
+  "tool": "ImageGen",
+  "images": [
+    {
+      "name": "Helena Brandt",
+      "ru": "Хелена Брандт",
+      "rank": "Полковник",
+      "role": "Командир полка",
+      "prompt": "Fully redraw in the bold early western comic pin-up art style of image 1 and image 2, using their inking, mature face stylization, colour, rank and tailoring details. Image 3 for relaxed playful body language. Image 4 is ONLY the identity of the officer to portray, match her recognizable facial features, complexion, hair, headgear and gear. Completely change pose and rendering from image 4. Dream Soldiers. ONE isolated large adult female commissioned officer for a strategy game dialogue addressing her commander the viewer. Helena Brandt, regimental colonel, age 39. Tall, strong hourglass figure, pale cool skin, chiselled cheekbones, ice blue eyes, a small diagonal scar through her left brow. Striking chin-length white silver blunt bob with an asymmetric side fringe. Black officer peaked cap with narrow red band and gold oak leaves, tiny red gemstone studs. Oxblood, black and antique gold. Single gold aiguillette at her left shoulder and a slim black leather dispatch folio with a brass clasp. Western glamour pin-up: maximize the adult woman's sex appeal, bold confident sensual flirtation with the commander, a voluptuous athletic silhouette and daring revealing body-hugging opaque costume highlighting cleavage, waist and hips. Burgundy fitted plunging halter waistcoat with deep side cutaways, tiny black fitted shorts and garter-style thigh straps. Lean forward slightly with both gloved hands resting on the upright closed dispatch folder held at hip height, chin tucked, amused arched brow and a seductive smirk. Relaxed pose NO military salute. Keep officer details. Strong varied dark ink, sharp bold shapes of shade, saturated colours, brilliant specular highlights, thick expressive brows, glossy lips, high-contrast American comic illustration. A single polished 2D game illustration. Natural adult anatomy, exactly two arms, correctly articulated fingers. No other people, letters, text, frame, interface, scenery, background colour, ground plane, border, outer glow or cast shadow. True transparent alpha PNG, tall 2:3 1024 x 1536. Frame close from just above hair or hat to mid thighs with legs extending beyond bottom. Keep hat, hair, hands, elbows and props inside sides and top with narrow safety margin.",
+      "transparent_background": true,
+      "output": "helena-brandt.png",
+      "referenced_image_paths": [
+        "../../officer-dialogue-anime-glamour/leona-cruz.png",
+        "../../officer-dialogue-anime-glamour/noor-haddad.png",
+        "../../infantry-sergeant-dialogue-anime-glamour-02/relaxed/nadia-mirza.png",
+        "../main/helena-brandt.png"
+      ]
+    },
+    {
+      "name": "Camila Rocha",
+      "ru": "Камила Роша",
+      "rank": "Капитан",
+      "role": "Воздушная разведка",
+      "prompt": "Fully redraw in the bold early western comic pin-up art style of image 1 and image 2, using their inking, mature face stylization, colour, rank and tailoring details. Image 3 for relaxed playful body language. Image 4 is ONLY the identity of the officer to portray, match her recognizable facial features, complexion, hair, headgear and gear. Completely change pose and rendering from image 4. Dream Soldiers. ONE isolated large adult female commissioned officer for a strategy game dialogue addressing her commander the viewer. Camila Rocha, aerial reconnaissance captain, 31. Brazilian woman, sun-kissed caramel skin, hazel almond eyes, round cheeks, dimples, short mass of honey-copper curls piled high with a crimson headband. Bright turquoise drop earrings, white silk flying scarf swept out to viewer right. Scarlet, ivory and cocoa. A compact vintage silver reconnaissance camera on a short strap. Western glamour pin-up: maximize the adult woman's sex appeal, bold confident sensual flirtation with the commander, a voluptuous athletic silhouette and daring revealing body-hugging opaque costume highlighting cleavage, waist and hips. High cut red and ivory plunge-neck flight bodysuit with a zipper, open sides and wide belt. A playful seated sideways pose on the corner of a metal flight case, front knee lifted, raising the camera beside her face with one hand, laughing wink. Relaxed pose NO military salute. Keep officer details. Strong varied dark ink, sharp bold shapes of shade, saturated colours, brilliant specular highlights, thick expressive brows, glossy lips, high-contrast American comic illustration. A single polished 2D game illustration. Natural adult anatomy, exactly two arms, correctly articulated fingers. No other people, letters, text, frame, interface, scenery, background colour, ground plane, border, outer glow or cast shadow. True transparent alpha PNG, tall 2:3 1024 x 1536. Frame close from just above hair or hat to mid thighs with legs extending beyond bottom. Keep hat, hair, hands, elbows and props inside sides and top with narrow safety margin.",
+      "transparent_background": true,
+      "revision": {
+        "prompt": "Precise anatomical correction to this exact adult aviator illustration, transparent PNG. Erase the stray third arm below her bent elbow. The offending area is at the lower LEFT edge: a skin-toned forearm dropping straight down from underneath the white rolled sleeve to an extra glove resting on the case. Completely remove this vertical dangling forearm, its wrist, glove, hand and fingers touching the case. Make empty space transparent between her hip and the left edge, restore the edge of the metal case where that glove was. KEEP the correct arm bent UP holding the camera, with its white rolled cuff. Keep the opposite arm behind her upraised knee on the right, with that hand out of sight. Exactly two arms in total and only the camera hand visible. Preserve this exact same face, pose, body proportions, clothing, composition, vibrant comic rendering, camera, leg and travel case. No extra limbs. Same 1024 x 1536 portrait with real transparent alpha.",
+        "transparent_background": true
+      },
+      "output": "camila-rocha.png",
+      "referenced_image_paths": [
+        "../../officer-dialogue-anime-glamour/leona-cruz.png",
+        "../../officer-dialogue-anime-glamour/noor-haddad.png",
+        "../../infantry-sergeant-dialogue-anime-glamour-02/relaxed/vera-costa.png",
+        "../main/camila-rocha.png"
+      ]
+    },
+    {
+      "name": "Seo Yejin",
+      "ru": "Со Еджин",
+      "rank": "Майор",
+      "role": "Радиосвязь",
+      "prompt": "Fully redraw in the bold early western comic pin-up art style of image 1 and image 2, using their inking, mature face stylization, colour, rank and tailoring details. Image 3 for relaxed playful body language. Image 4 is ONLY the identity of the officer to portray, match her recognizable facial features, complexion, hair, headgear and gear. Completely change pose and rendering from image 4. Dream Soldiers. ONE isolated large adult female commissioned officer for a strategy game dialogue addressing her commander the viewer. Seo Yejin, signals major, 34. Korean woman, elegant long face with defined cheekbones, pale peach complexion, beauty mark beside the lips, vivid dark brown eyes, very long straight blue-black hair in a sleek high looped ponytail with a scarlet hairpin, neat blunt bangs. A single modern red ear receiver with thin black boom microphone and a pack radio with aerial at belt. Midnight navy, bright red, satin silver. Western glamour pin-up: maximize the adult woman's sex appeal, bold confident sensual flirtation with the commander, a voluptuous athletic silhouette and daring revealing body-hugging opaque costume highlighting cleavage, waist and hips. Midnight blue deep V tactical catsuit with high hip cutouts, red racing insets, red gloves. Leaning her weight to viewer right, one fingertip to her ear receiver and the other hand at her waist, a sultry sidelong grin at the viewer. Relaxed pose NO military salute. Keep officer details. Strong varied dark ink, sharp bold shapes of shade, saturated colours, brilliant specular highlights, thick expressive brows, glossy lips, high-contrast American comic illustration. A single polished 2D game illustration. Natural adult anatomy, exactly two arms, correctly articulated fingers. No other people, letters, text, frame, interface, scenery, background colour, ground plane, border, outer glow or cast shadow. True transparent alpha PNG, tall 2:3 1024 x 1536. Frame close from just above hair or hat to mid thighs with legs extending beyond bottom. Keep hat, hair, hands, elbows and props inside sides and top with narrow safety margin.",
+      "transparent_background": true,
+      "output": "seo-yejin.png",
+      "referenced_image_paths": [
+        "../../officer-dialogue-anime-glamour/leona-cruz.png",
+        "../../officer-dialogue-anime-glamour/noor-haddad.png",
+        "../../tank-commander-dialogue-anime-glamour/relaxed/mina-tran.png",
+        "../main/seo-yejin.png"
+      ]
+    },
+    {
+      "name": "Yasmin Darzi",
+      "ru": "Ясмин Дарзи",
+      "rank": "Капитан",
+      "role": "Полевая медицина",
+      "prompt": "Fully redraw in the bold early western comic pin-up art style of image 1 and image 2, using their inking, mature face stylization, colour, rank and tailoring details. Image 3 for relaxed playful body language. Image 4 is ONLY the identity of the officer to portray, match her recognizable facial features, complexion, hair, headgear and gear. Completely change pose and rendering from image 4. Dream Soldiers. ONE isolated large adult female commissioned officer for a strategy game dialogue addressing her commander the viewer. Yasmin Darzi, medical corps captain, 32. Persian, light olive skin, kind green eyes, strong nose, full dark brows, very dark auburn hair in a soft messy low bun with curled temple strands, fine gold round glasses, a little cream side cap with crimson piping. Ivory, scarlet and sage green, small cream medical satchel with a green heart and pulse emblem at the hip. Western glamour pin-up: maximize the adult woman's sex appeal, bold confident sensual flirtation with the commander, a voluptuous athletic silhouette and daring revealing body-hugging opaque costume highlighting cleavage, waist and hips. Fitted low-cut cream tie-front cropped blouse with rolled short sleeves, short olive hotpants, red leather belt. Shifts a hip forward, inclines her head, one hand lowers her glasses a fraction by the rim, smiling over the lenses with parted lips, other hand on the satchel. Relaxed pose NO military salute. Keep officer details. Strong varied dark ink, sharp bold shapes of shade, saturated colours, brilliant specular highlights, thick expressive brows, glossy lips, high-contrast American comic illustration. A single polished 2D game illustration. Natural adult anatomy, exactly two arms, correctly articulated fingers. No other people, letters, text, frame, interface, scenery, background colour, ground plane, border, outer glow or cast shadow. True transparent alpha PNG, tall 2:3 1024 x 1536. Frame close from just above hair or hat to mid thighs with legs extending beyond bottom. Keep hat, hair, hands, elbows and props inside sides and top with narrow safety margin.",
+      "transparent_background": true,
+      "output": "yasmin-darzi.png",
+      "referenced_image_paths": [
+        "../../officer-dialogue-anime-glamour/leona-cruz.png",
+        "../../officer-dialogue-anime-glamour/noor-haddad.png",
+        "../../infantry-sergeant-dialogue-anime-glamour-02/relaxed/nadia-mirza.png",
+        "../main/yasmin-darzi.png"
+      ]
+    },
+    {
+      "name": "Talia Okoye",
+      "ru": "Талия Окойе",
+      "rank": "Подполковник",
+      "role": "Бронетанковые войска",
+      "prompt": "Fully redraw in the bold early western comic pin-up art style of image 1 and image 2, using their inking, mature face stylization, colour, rank and tailoring details. Image 3 for relaxed playful body language. Image 4 is ONLY the identity of the officer to portray, match her recognizable facial features, complexion, hair, headgear and gear. Completely change pose and rendering from image 4. Dream Soldiers. ONE isolated large adult female commissioned officer for a strategy game dialogue addressing her commander the viewer. Talia Okoye, armoured battalion commander, 36. Very dark brown skin, powerful athletic build, broad nose, full lips, amber eyes, sculpted cheekbones. Platinum blonde buzzcut with a dark shaved line at the temple, scarlet padded tanker headset with black round earcups pushed back on crown, gold ear cuffs, heavy black field binoculars at her waist. Scarlet, graphite and brass. Western glamour pin-up: maximize the adult woman's sex appeal, bold confident sensual flirtation with the commander, a voluptuous athletic silhouette and daring revealing body-hugging opaque costume highlighting cleavage, waist and hips. Backless skintight scarlet tanker suit with crossed black straps, daring side cutouts and low waist. Turned three quarters away, looking back over shoulder with an impish grin, binoculars hanging from one hand. Face clearly visible. Relaxed pose NO military salute. Keep officer details. Strong varied dark ink, sharp bold shapes of shade, saturated colours, brilliant specular highlights, thick expressive brows, glossy lips, high-contrast American comic illustration. A single polished 2D game illustration. Natural adult anatomy, exactly two arms, correctly articulated fingers. No other people, letters, text, frame, interface, scenery, background colour, ground plane, border, outer glow or cast shadow. True transparent alpha PNG, tall 2:3 1024 x 1536. Frame close from just above hair or hat to mid thighs with legs extending beyond bottom. Keep hat, hair, hands, elbows and props inside sides and top with narrow safety margin.",
+      "transparent_background": true,
+      "output": "talia-okoye.png",
+      "referenced_image_paths": [
+        "../../officer-dialogue-anime-glamour/leona-cruz.png",
+        "../../officer-dialogue-anime-glamour/noor-haddad.png",
+        "../../tank-commander-dialogue-anime-glamour/relaxed/jade-mercer.png",
+        "../main/talia-okoye.png"
+      ]
+    },
+    {
+      "name": "Iris Callahan",
+      "ru": "Айрис Каллахан",
+      "rank": "Лейтенант",
+      "role": "Сапёрный взвод",
+      "prompt": "Fully redraw in the bold early western comic pin-up art style of image 1 and image 2, using their inking, mature face stylization, colour, rank and tailoring details. Image 3 for relaxed playful body language. Image 4 is ONLY the identity of the officer to portray, match her recognizable facial features, complexion, hair, headgear and gear. Completely change pose and rendering from image 4. Dream Soldiers. ONE isolated large adult female commissioned officer for a strategy game dialogue addressing her commander the viewer. Iris Callahan, combat engineer lieutenant, 29. Fair skin, many cinnamon freckles, brilliant green eyes, square chin, vivid copper hair in a shaggy wavy shoulder-length wolf cut. Crimson beret at a jaunty angle, leather tool pouch with yellow handles, short rolled cream blueprint. Rust red, dark khaki and ochre. Western glamour pin-up: maximize the adult woman's sex appeal, bold confident sensual flirtation with the commander, a voluptuous athletic silhouette and daring revealing body-hugging opaque costume highlighting cleavage, waist and hips. Tight ochre cropped tank with a very low scoop, tiny red cutoff utility shorts, leather tool belt. Lounging on a reinforced equipment trunk, elbow resting on a raised knee, broad flirty wink, free hand holds the rolled drawing. Relaxed pose NO military salute. Keep officer details. Strong varied dark ink, sharp bold shapes of shade, saturated colours, brilliant specular highlights, thick expressive brows, glossy lips, high-contrast American comic illustration. A single polished 2D game illustration. Natural adult anatomy, exactly two arms, correctly articulated fingers. No other people, letters, text, frame, interface, scenery, background colour, ground plane, border, outer glow or cast shadow. True transparent alpha PNG, tall 2:3 1024 x 1536. Frame close from just above hair or hat to mid thighs with legs extending beyond bottom. Keep hat, hair, hands, elbows and props inside sides and top with narrow safety margin.",
+      "transparent_background": true,
+      "output": "iris-callahan.png",
+      "referenced_image_paths": [
+        "../../officer-dialogue-anime-glamour/leona-cruz.png",
+        "../../officer-dialogue-anime-glamour/noor-haddad.png",
+        "../../anti-tank-sergeant-dialogue-anime-glamour/relaxed/dara-kane.png",
+        "../main/iris-callahan.png"
+      ]
+    },
+    {
+      "name": "Paloma Vega",
+      "ru": "Палома Вега",
+      "rank": "Капитан",
+      "role": "Береговая охрана",
+      "prompt": "Fully redraw in the bold early western comic pin-up art style of image 1 and image 2, using their inking, mature face stylization, colour, rank and tailoring details. Image 3 for relaxed playful body language. Image 4 is ONLY the identity of the officer to portray, match her recognizable facial features, complexion, hair, headgear and gear. Completely change pose and rendering from image 4. Dream Soldiers. ONE isolated large adult female commissioned officer for a strategy game dialogue addressing her commander the viewer. Paloma Vega, coastal patrol captain, 35. Warm brown skin, deep ocean grey eyes, expressive long lashes and a dimple on one cheek. Long glossy black waves falling over one shoulder with a single silver streak. White naval peaked cap with dark visor and gold anchor, small scarlet knotted silk scarf, polished brass spyglass in hand. Navy, white, scarlet and brass. Western glamour pin-up: maximize the adult woman's sex appeal, bold confident sensual flirtation with the commander, a voluptuous athletic silhouette and daring revealing body-hugging opaque costume highlighting cleavage, waist and hips. White halter sailor crop top with a deep split neckline, ultra-short navy sailor shorts and gold side buttons. Leaning sideways with a coy smile, her left hand lightly tips her hat by the visor, right hand holding spyglass against thigh, relaxed elbow low. Relaxed pose NO military salute. Keep officer details. Strong varied dark ink, sharp bold shapes of shade, saturated colours, brilliant specular highlights, thick expressive brows, glossy lips, high-contrast American comic illustration. A single polished 2D game illustration. Natural adult anatomy, exactly two arms, correctly articulated fingers. No other people, letters, text, frame, interface, scenery, background colour, ground plane, border, outer glow or cast shadow. True transparent alpha PNG, tall 2:3 1024 x 1536. Frame close from just above hair or hat to mid thighs with legs extending beyond bottom. Keep hat, hair, hands, elbows and props inside sides and top with narrow safety margin.",
+      "transparent_background": true,
+      "output": "paloma-vega.png",
+      "referenced_image_paths": [
+        "../../officer-dialogue-anime-glamour/leona-cruz.png",
+        "../../officer-dialogue-anime-glamour/noor-haddad.png",
+        "../../infantry-sergeant-dialogue-anime-glamour-02/relaxed/nadia-mirza.png",
+        "../main/paloma-vega.png"
+      ]
+    },
+    {
+      "name": "Anika Rao",
+      "ru": "Аника Рао",
+      "rank": "Майор",
+      "role": "Артиллерия",
+      "prompt": "Fully redraw in the bold early western comic pin-up art style of image 1 and image 2, using their inking, mature face stylization, colour, rank and tailoring details. Image 3 for relaxed playful body language. Image 4 is ONLY the identity of the officer to portray, match her recognizable facial features, complexion, hair, headgear and gear. Completely change pose and rendering from image 4. Dream Soldiers. ONE isolated large adult female commissioned officer for a strategy game dialogue addressing her commander the viewer. Anika Rao, artillery major, 37. South Indian woman with rich brown skin, amber brown eyes, aquiline nose, an elegant thin gold nose hoop, long thick black fishtail braid over her left shoulder woven with scarlet cord. Compact black ear defenders around neck, brass stopwatch on a chain. Deep red, gunmetal and gold. Western glamour pin-up: maximize the adult woman's sex appeal, bold confident sensual flirtation with the commander, a voluptuous athletic silhouette and daring revealing body-hugging opaque costume highlighting cleavage, waist and hips. Tight blazing scarlet asymmetric one-shoulder top with a sweeping cutout below the bust, black leather short shorts, thigh holster for small tools. Weight on one hip, one gloved hand dangles the stopwatch on a short chain beside her chest, other at her waist, laughs with half-closed eyes. Relaxed pose NO military salute. Keep officer details. Strong varied dark ink, sharp bold shapes of shade, saturated colours, brilliant specular highlights, thick expressive brows, glossy lips, high-contrast American comic illustration. A single polished 2D game illustration. Natural adult anatomy, exactly two arms, correctly articulated fingers. No other people, letters, text, frame, interface, scenery, background colour, ground plane, border, outer glow or cast shadow. True transparent alpha PNG, tall 2:3 1024 x 1536. Frame close from just above hair or hat to mid thighs with legs extending beyond bottom. Keep hat, hair, hands, elbows and props inside sides and top with narrow safety margin.",
+      "transparent_background": true,
+      "output": "anika-rao.png",
+      "referenced_image_paths": [
+        "../../officer-dialogue-anime-glamour/leona-cruz.png",
+        "../../officer-dialogue-anime-glamour/noor-haddad.png",
+        "../../infantry-sergeant-dialogue-anime-glamour-02/relaxed/vera-costa.png",
+        "../main/anika-rao.png"
+      ]
+    },
+    {
+      "name": "Odette Morel",
+      "ru": "Одетт Морель",
+      "rank": "Капитан",
+      "role": "Горные стрелки",
+      "prompt": "Fully redraw in the bold early western comic pin-up art style of image 1 and image 2, using their inking, mature face stylization, colour, rank and tailoring details. Image 3 for relaxed playful body language. Image 4 is ONLY the identity of the officer to portray, match her recognizable facial features, complexion, hair, headgear and gear. Completely change pose and rendering from image 4. Dream Soldiers. ONE isolated large adult female commissioned officer for a strategy game dialogue addressing her commander the viewer. Odette Morel, mountain infantry captain, 33. Pale rosy skin and grey blue eyes, pronounced cupid's bow, short tousled ash-blonde pixie with dark roots. Wine-red alpine side cap with one short white feather. Small coil of climbing rope and silver carabiner attached at belt. Ivory, glacier blue and burgundy. Western glamour pin-up: maximize the adult woman's sex appeal, bold confident sensual flirtation with the commander, a voluptuous athletic silhouette and daring revealing body-hugging opaque costume highlighting cleavage, waist and hips. Ice-blue plunge-neck fitted alpine leotard with deep waist cutouts, tiny open burgundy bolero and climbing harness belt. Hip tilted left, leaning in with a playful smile, holds a steaming red camping mug near her chin with both hands, fully visible eyes. Relaxed pose NO military salute. Keep officer details. Strong varied dark ink, sharp bold shapes of shade, saturated colours, brilliant specular highlights, thick expressive brows, glossy lips, high-contrast American comic illustration. A single polished 2D game illustration. Natural adult anatomy, exactly two arms, correctly articulated fingers. No other people, letters, text, frame, interface, scenery, background colour, ground plane, border, outer glow or cast shadow. True transparent alpha PNG, tall 2:3 1024 x 1536. Frame close from just above hair or hat to mid thighs with legs extending beyond bottom. Keep hat, hair, hands, elbows and props inside sides and top with narrow safety margin.",
+      "transparent_background": true,
+      "output": "odette-morel.png",
+      "referenced_image_paths": [
+        "../../officer-dialogue-anime-glamour/leona-cruz.png",
+        "../../officer-dialogue-anime-glamour/noor-haddad.png",
+        "../../infantry-sergeant-dialogue-anime-glamour-02/relaxed/nadia-mirza.png",
+        "../main/odette-morel.png"
+      ]
+    },
+    {
+      "name": "Reina Matsuda",
+      "ru": "Рэйна Мацуда",
+      "rank": "Лейтенант",
+      "role": "Военная разведка",
+      "prompt": "Fully redraw in the bold early western comic pin-up art style of image 1 and image 2, using their inking, mature face stylization, colour, rank and tailoring details. Image 3 for relaxed playful body language. Image 4 is ONLY the identity of the officer to portray, match her recognizable facial features, complexion, hair, headgear and gear. Completely change pose and rendering from image 4. Dream Soldiers. ONE isolated large adult female commissioned officer for a strategy game dialogue addressing her commander the viewer. Reina Matsuda, intelligence lieutenant, 30. Japanese woman, light golden skin, sharp catlike dark violet eyes, short sculptural plum bob with longer angled bangs, crimson tips, gold hair comb at the temple. Single black teardrop earring, wine-red gloves and a slim black document wallet with a red wax seal. Black cherry, scarlet and pale gold. Western glamour pin-up: maximize the adult woman's sex appeal, bold confident sensual flirtation with the commander, a voluptuous athletic silhouette and daring revealing body-hugging opaque costume highlighting cleavage, waist and hips. Deep cut black cherry halter bustier and tiny scarlet asymmetrical split mini skirt, long satin gloves. Pivoting toward viewer, hand blowing a kiss from just below her lips with a wink, the other hand has the wallet tucked against her hip. Relaxed pose NO military salute. Keep officer details. Strong varied dark ink, sharp bold shapes of shade, saturated colours, brilliant specular highlights, thick expressive brows, glossy lips, high-contrast American comic illustration. A single polished 2D game illustration. Natural adult anatomy, exactly two arms, correctly articulated fingers. No other people, letters, text, frame, interface, scenery, background colour, ground plane, border, outer glow or cast shadow. True transparent alpha PNG, tall 2:3 1024 x 1536. Frame close from just above hair or hat to mid thighs with legs extending beyond bottom. Keep hat, hair, hands, elbows and props inside sides and top with narrow safety margin.",
+      "transparent_background": true,
+      "output": "reina-matsuda.png",
+      "referenced_image_paths": [
+        "../../officer-dialogue-anime-glamour/leona-cruz.png",
+        "../../officer-dialogue-anime-glamour/noor-haddad.png",
+        "../../infantry-sergeant-dialogue-anime-glamour-03/relaxed/zola-njeri.png",
+        "../main/reina-matsuda.png"
+      ]
+    }
+  ]
+}

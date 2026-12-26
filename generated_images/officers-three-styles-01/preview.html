@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dream Soldiers · Офицеры в трёх стилях</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#f6f1e8;background:#11191e;font:16px/1.45 system-ui,sans-serif;--panel:radial-gradient(ellipse at 50% 35%,#576b77,#2e414e 75%,#24333c);--gold:#ffcc83}body.light{--panel:#e1e4e6}main,nav{max-width:1180px;margin:auto;padding-inline:clamp(12px,3vw,40px)}header{display:flex;align-items:end;justify-content:space-between;margin:32px 0 22px;gap:12px;flex-wrap:wrap}small,b{font:700 12px/1.4 ui-monospace,monospace;letter-spacing:1.55px;color:var(--gold)}h1,h2,p{margin:0}h1{font-size:clamp(26px,4vw,46px);line-height:1.18;margin-top:8px;letter-spacing:-.04em}button,select{cursor:pointer;background:#23323c;color:inherit;font:inherit;font-size:14px;padding:8px 12px;border:1px solid #485c65;border-radius:7px}button:hover,select:hover,a:focus-visible,button:focus-visible{outline:2px solid var(--gold)}nav{position:sticky;top:0;z-index:2;background:#11191ef5;padding-block:12px;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;border-block:1px solid #38474e}nav div{display:flex;gap:5px;flex-wrap:wrap}button[aria-pressed=true]{color:#1c2429;background:var(--gold);border-color:var(--gold)}section{scroll-margin:105px;border-bottom:1px solid #38474e;padding:22px 0 28px}article{display:flex;gap:14px;align-items:center;margin-bottom:15px}article b{border:1px solid #705f46;border-radius:4px;padding:7px 8px}article p{font-size:14px;color:#bdd0d9}h2{font-size:23px;line-height:1.2;margin-bottom:3px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}a{color:inherit;text-decoration:none}.plate{border-radius:8px;overflow:hidden;background:#1e2b33;display:block}.plate:hover{box-shadow:0 0 0 2px var(--gold)}img{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:contain;background:var(--panel)}.plate img{padding:3% 2% 0}.plate span{display:block;padding:10px 0;font-weight:600;text-align:center;font-size:clamp(12px,1.3vw,16px)}[hidden]{display:none!important}.solo #rows{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(245px,44%),1fr));gap:16px}.solo .grid{grid-template-columns:1fr}.solo article b{display:none}.solo h2{font-size:18px}.solo article{min-height:70px;margin:0}.solo section{padding:5px 0}.solo article p{font-size:12px}dialog{border:none;background:#17242d;color:white;padding:0;border-radius:10px;overflow:hidden;max-width:97vw;max-height:98dvh}dialog::backdrop{background:#05090deb}dialog img{width:min(95vw,55dvh);height:min(142vw,82.5dvh)}dialog footer{display:flex;align-items:center;justify-content:space-around;gap:6px;padding:8px 5px}dialog a{text-align:center;font-size:14px}dialog button{padding:8px 12px;font-size:19px}.close{position:absolute;right:9px;top:9px}main>footer{padding:24px 0 40px;color:var(--gold);font-size:14px}main>footer a:hover{text-decoration:underline}@media(max-width:680px){nav{padding-block:7px}nav button,nav select{font-size:12px;padding:7px}.grid{gap:5px}.plate span{font-size:clamp(10px,2.4vw,12px)}section{scroll-margin:112px}.solo #rows{gap:8px}.solo h2{font-size:15px}}
+</style></head><body>
+<main><header><div><small>DREAM SOLDIERS &nbsp; / &nbsp; 01–10</small><h1>Офицеры в трёх стилях</h1></div><button id="bg" aria-pressed="false">Светлый фон</button></header></main>
+<nav><div><button data-mode="0" aria-pressed="true">Все</button><button data-mode="1" aria-pressed="false">Основной</button><button data-mode="2" aria-pressed="false">Альтернативный</button><button data-mode="3" aria-pressed="false">Западный</button></div>
+<select id="pick" aria-label="Перейти к героине"><option value="">К героине…</option><option value="p0">Хелена Брандт</option><option value="p1">Камила Роша</option><option value="p2">Со Еджин</option><option value="p3">Ясмин Дарзи</option><option value="p4">Талия Окойе</option><option value="p5">Айрис Каллахан</option><option value="p6">Палома Вега</option><option value="p7">Аника Рао</option><option value="p8">Одетт Морель</option><option value="p9">Рэйна Мацуда</option></select></nav>
+<main><div id="rows">
+<section id="p0"><article><b>01</b><div><h2>Хелена Брандт</h2><p>Полковник · Командир полка</p></div></article><div class="grid">
+<a class="plate" data-style="1" href="main/helena-brandt.png"><img width="1024" height="1536" src="main/helena-brandt.png" loading="lazy" alt="Хелена Брандт · Основной"><span>Основной</span></a>
+<a class="plate" data-style="2" href="alternate/helena-brandt.png"><img width="1024" height="1536" src="alternate/helena-brandt.png" loading="lazy" alt="Хелена Брандт · Альтернативный"><span>Альтернативный</span></a>
+<a class="plate" data-style="3" href="western/helena-brandt.png"><img width="1024" height="1536" src="western/helena-brandt.png" loading="lazy" alt="Хелена Брандт · Западный"><span>Западный</span></a>
+</div></section>
+<section id="p1"><article><b>02</b><div><h2>Камила Роша</h2><p>Капитан · Воздушная разведка</p></div></article><div class="grid">
+<a class="plate" data-style="1" href="main/camila-rocha.png"><img width="1024" height="1536" src="main/camila-rocha.png" loading="lazy" alt="Камила Роша · Основной"><span>Основной</span></a>
+<a class="plate" data-style="2" href="alternate/camila-rocha.png"><img width="1024" height="1536" src="alternate/camila-rocha.png" loading="lazy" alt="Камила Роша · Альтернативный"><span>Альтернативный</span></a>
+<a class="plate" data-style="3" href="western/camila-rocha.png"><img width="1024" height="1536" src="western/camila-rocha.png" loading="lazy" alt="Камила Роша · Западный"><span>Западный</span></a>
+</div></section>
+<section id="p2"><article><b>03</b><div><h2>Со Еджин</h2><p>Майор · Радиосвязь</p></div></article><div class="grid">
+<a class="plate" data-style="1" href="main/seo-yejin.png"><img width="1024" height="1536" src="main/seo-yejin.png" loading="lazy" alt="Со Еджин · Основной"><span>Основной</span></a>
+<a class="plate" data-style="2" href="alternate/seo-yejin.png"><img width="1024" height="1536" src="alternate/seo-yejin.png" loading="lazy" alt="Со Еджин · Альтернативный"><span>Альтернативный</span></a>
+<a class="plate" data-style="3" href="western/seo-yejin.png"><img width="1024" height="1536" src="western/seo-yejin.png" loading="lazy" alt="Со Еджин · Западный"><span>Западный</span></a>
+</div></section>
+<section id="p3"><article><b>04</b><div><h2>Ясмин Дарзи</h2><p>Капитан · Полевая медицина</p></div></article><div class="grid">
+<a class="plate" data-style="1" href="main/yasmin-darzi.png"><img width="1024" height="1536" src="main/yasmin-darzi.png" loading="lazy" alt="Ясмин Дарзи · Основной"><span>Основной</span></a>
+<a class="plate" data-style="2" href="alternate/yasmin-darzi.png"><img width="1024" height="1536" src="alternate/yasmin-darzi.png" loading="lazy" alt="Ясмин Дарзи · Альтернативный"><span>Альтернативный</span></a>
+<a class="plate" data-style="3" href="western/yasmin-darzi.png"><img width="1024" height="1536" src="western/yasmin-darzi.png" loading="lazy" alt="Ясмин Дарзи · Западный"><span>Западный</span></a>
+</div></section>
+<section id="p4"><article><b>05</b><div><h2>Талия Окойе</h2><p>Подполковник · Бронетанковые войска</p></div></article><div class="grid">
+<a class="plate" data-style="1" href="main/talia-okoye.png"><img width="1024" height="1536" src="main/talia-okoye.png" loading="lazy" alt="Талия Окойе · Основной"><span>Основной</span></a>
+<a class="plate" data-style="2" href="alternate/talia-okoye.png"><img width="1024" height="1536" src="alternate/talia-okoye.png" loading="lazy" alt="Талия Окойе · Альтернативный"><span>Альтернативный</span></a>
+<a class="plate" data-style="3" href="western/talia-okoye.png"><img width="1024" height="1536" src="western/talia-okoye.png" loading="lazy" alt="Талия Окойе · Западный"><span>Западный</span></a>
+</div></section>
+<section id="p5"><article><b>06</b><div><h2>Айрис Каллахан</h2><p>Лейтенант · Сапёрный взвод</p></div></article><div class="grid">
+<a class="plate" data-style="1" href="main/iris-callahan.png"><img width="1024" height="1536" src="main/iris-callahan.png" loading="lazy" alt="Айрис Каллахан · Основной"><span>Основной</span></a>
+<a class="plate" data-style="2" href="alternate/iris-callahan.png"><img width="1024" height="1536" src="alternate/iris-callahan.png" loading="lazy" alt="Айрис Каллахан · Альтернативный"><span>Альтернативный</span></a>
+<a class="plate" data-style="3" href="western/iris-callahan.png"><img width="1024" height="1536" src="western/iris-callahan.png" loading="lazy" alt="Айрис Каллахан · Западный"><span>Западный</span></a>
+</div></section>
+<section id="p6"><article><b>07</b><div><h2>Палома Вега</h2><p>Капитан · Береговая охрана</p></div></article><div class="grid">
+<a class="plate" data-style="1" href="main/paloma-vega.png"><img width="1024" height="1536" src="main/paloma-vega.png" loading="lazy" alt="Палома Вега · Основной"><span>Основной</span></a>
+<a class="plate" data-style="2" href="alternate/paloma-vega.png"><img width="1024" height="1536" src="alternate/paloma-vega.png" loading="lazy" alt="Палома Вега · Альтернативный"><span>Альтернативный</span></a>
+<a class="plate" data-style="3" href="western/paloma-vega.png"><img width="1024" height="1536" src="western/paloma-vega.png" loading="lazy" alt="Палома Вега · Западный"><span>Западный</span></a>
+</div></section>
+<section id="p7"><article><b>08</b><div><h2>Аника Рао</h2><p>Майор · Артиллерия</p></div></article><div class="grid">
+<a class="plate" data-style="1" href="main/anika-rao.png"><img width="1024" height="1536" src="main/anika-rao.png" loading="lazy" alt="Аника Рао · Основной"><span>Основной</span></a>
+<a class="plate" data-style="2" href="alternate/anika-rao.png"><img width="1024" height="1536" src="alternate/anika-rao.png" loading="lazy" alt="Аника Рао · Альтернативный"><span>Альтернативный</span></a>
+<a class="plate" data-style="3" href="western/anika-rao.png"><img width="1024" height="1536" src="western/anika-rao.png" loading="lazy" alt="Аника Рао · Западный"><span>Западный</span></a>
+</div></section>
+<section id="p8"><article><b>09</b><div><h2>Одетт Морель</h2><p>Капитан · Горные стрелки</p></div></article><div class="grid">
+<a class="plate" data-style="1" href="main/odette-morel.png"><img width="1024" height="1536" src="main/odette-morel.png" loading="lazy" alt="Одетт Морель · Основной"><span>Основной</span></a>
+<a class="plate" data-style="2" href="alternate/odette-morel.png"><img width="1024" height="1536" src="alternate/odette-morel.png" loading="lazy" alt="Одетт Морель · Альтернативный"><span>Альтернативный</span></a>
+<a class="plate" data-style="3" href="western/odette-morel.png"><img width="1024" height="1536" src="western/odette-morel.png" loading="lazy" alt="Одетт Морель · Западный"><span>Западный</span></a>
+</div></section>
+<section id="p9"><article><b>10</b><div><h2>Рэйна Мацуда</h2><p>Лейтенант · Военная разведка</p></div></article><div class="grid">
+<a class="plate" data-style="1" href="main/reina-matsuda.png"><img width="1024" height="1536" src="main/reina-matsuda.png" loading="lazy" alt="Рэйна Мацуда · Основной"><span>Основной</span></a>
+<a class="plate" data-style="2" href="alternate/reina-matsuda.png"><img width="1024" height="1536" src="alternate/reina-matsuda.png" loading="lazy" alt="Рэйна Мацуда · Альтернативный"><span>Альтернативный</span></a>
+<a class="plate" data-style="3" href="western/reina-matsuda.png"><img width="1024" height="1536" src="western/reina-matsuda.png" loading="lazy" alt="Рэйна Мацуда · Западный"><span>Западный</span></a>
+</div></section>
+</div><footer>Запросы ImageGen &nbsp; <a href="main/imagegen-settings.json">Основной</a> &nbsp; · &nbsp; <a href="alternate/imagegen-settings.json">Альтернативный</a> &nbsp; · &nbsp; <a href="western/imagegen-settings.json">Западный</a></footer></main>
+<dialog id="zoom"><button class="close" aria-label="Закрыть">×</button><img alt=""><footer><button id="prev" aria-label="Предыдущий портрет">‹</button><a id="open" target="_blank" rel="noopener"></a><button id="next" aria-label="Следующий портрет">›</button></footer></dialog>
+<script>
+const $=s=>document.querySelector(s), cards=[...document.querySelectorAll('.plate')], modes=[...document.querySelectorAll('[data-mode]')], modal=$('#zoom')
+$('#bg').onclick=e=>e.target.setAttribute('aria-pressed',document.body.classList.toggle('light'))
+$('#pick').onchange=e=>{if(e.target.value)document.getElementById(e.target.value).scrollIntoView();e.target.selectedIndex=0}
+modes.forEach(m=>m.onclick=()=>{const v=+m.dataset.mode;modes.forEach(b=>b.setAttribute('aria-pressed',b===m));cards.forEach(c=>c.hidden=!!v&&+c.dataset.style!==v);document.body.classList.toggle('solo',!!v);window.scrollTo(0,0)})
+let pos=0,active=[]
+function show(i){pos=(i+active.length)%active.length;const el=active[pos],src=el.getAttribute('href'),label=el.querySelector('img').alt;$('#zoom img').src=src;$('#zoom img').alt=label;$('#open').href=src;$('#open').textContent=label+' ↗'}
+cards.forEach(c=>c.onclick=e=>{if(e.ctrlKey||e.metaKey||e.shiftKey||!modal.showModal)return;e.preventDefault();active=cards.filter(a=>!a.hidden);show(active.indexOf(c));modal.showModal()})
+$('.close').onclick=()=>modal.close()
+$('#prev').onclick=()=>show(pos-1);$('#next').onclick=()=>show(pos+1)
+modal.onkeydown=e=>{if(e.key==='ArrowRight')show(pos+1);if(e.key==='ArrowLeft')show(pos-1)}
+</script></body></html>

@@ -1,0 +1,135 @@
+{
+  "tool": "ImageGen",
+  "images": [
+    {
+      "name": "Helena Brandt",
+      "ru": "Хелена Брандт",
+      "rank": "Полковник",
+      "role": "Командир полка",
+      "prompt": "Original character creation. Image 1 ONLY defines anime drawing technique, image 2 ONLY the scale and styling of a field officer uniform. Make a completely different adult face and hairstyle from both. Dream Soldiers. ONE isolated large adult female commissioned officer for a strategy game dialogue addressing her commander the viewer. Helena Brandt, regimental colonel, age 39. Tall, strong hourglass figure, pale cool skin, chiselled cheekbones, ice blue eyes, a small diagonal scar through her left brow. Striking chin-length white silver blunt bob with an asymmetric side fringe. Black officer peaked cap with narrow red band and gold oak leaves, tiny red gemstone studs. Oxblood, black and antique gold. Single gold aiguillette at her left shoulder and a slim black leather dispatch folio with a brass clasp. Structured wine-red officer tunic, gold-edged black lapels, black tank and charcoal trousers. A controlled sly half-smile, chin high, square shoulders at a slight angle, left arm tucks the folio to her hip. Her right hand (image LEFT) gives a confident playful military salute at the right brow, wrist straight, fingers together, elbow out. Her regulation jacket worn fully open, sleeves rolled, small gold rank pins, fitted opaque low scoop crop tank, visible bare abdomen and low-slung full length cargo trousers with utility belt. Refined Japanese anime as in the pilot reference: delicate fine ink, luminous eyes, small nose, luminous fine locks, warm skin gradients under crisp cel shadows, beautiful fabric textures. Adult, athletic curvy figure, feminine charm and playful direct eye contact. A single polished 2D game illustration. Natural adult anatomy, exactly two arms, correctly articulated fingers. No other people, letters, text, frame, interface, scenery, background colour, ground plane, border, outer glow or cast shadow. True transparent alpha PNG, tall 2:3 1024 x 1536. Frame close from just above hair or hat to mid thighs with legs extending beyond bottom. Keep hat, hair, hands, elbows and props inside sides and top with narrow safety margin.",
+      "transparent_background": true,
+      "output": "helena-brandt.png",
+      "referenced_image_paths": [
+        "../../pilot-dialogue-anime-glamour/riley.png",
+        "../../field-uniform-dialogue-experiment/nika-vale.png"
+      ]
+    },
+    {
+      "name": "Camila Rocha",
+      "ru": "Камила Роша",
+      "rank": "Капитан",
+      "role": "Воздушная разведка",
+      "prompt": "Original character creation. Image 1 ONLY defines anime drawing technique, image 2 ONLY the scale and styling of a field officer uniform. Make a completely different adult face and hairstyle from both. Dream Soldiers. ONE isolated large adult female commissioned officer for a strategy game dialogue addressing her commander the viewer. Camila Rocha, aerial reconnaissance captain, 31. Brazilian woman, sun-kissed caramel skin, hazel almond eyes, round cheeks, dimples, short mass of honey-copper curls piled high with a crimson headband. Bright turquoise drop earrings, white silk flying scarf swept out to viewer right. Scarlet, ivory and cocoa. A compact vintage silver reconnaissance camera on a short strap. Red cropped leather flying jacket, cream rib knit crop tank and cocoa cargo trousers. Winking, radiant open smile, hip shifted left, left hand holds camera by her hip. Her right hand (image LEFT) gives a confident playful military salute at the right brow, wrist straight, fingers together, elbow out. Her regulation jacket worn fully open, sleeves rolled, small gold rank pins, fitted opaque low scoop crop tank, visible bare abdomen and low-slung full length cargo trousers with utility belt. Refined Japanese anime as in the pilot reference: delicate fine ink, luminous eyes, small nose, luminous fine locks, warm skin gradients under crisp cel shadows, beautiful fabric textures. Adult, athletic curvy figure, feminine charm and playful direct eye contact. A single polished 2D game illustration. Natural adult anatomy, exactly two arms, correctly articulated fingers. No other people, letters, text, frame, interface, scenery, background colour, ground plane, border, outer glow or cast shadow. True transparent alpha PNG, tall 2:3 1024 x 1536. Frame close from just above hair or hat to mid thighs with legs extending beyond bottom. Keep hat, hair, hands, elbows and props inside sides and top with narrow safety margin.",
+      "transparent_background": true,
+      "output": "camila-rocha.png",
+      "referenced_image_paths": [
+        "../../pilot-dialogue-anime-glamour/riley.png",
+        "../../field-uniform-dialogue-experiment/nika-vale.png"
+      ]
+    },
+    {
+      "name": "Seo Yejin",
+      "ru": "Со Еджин",
+      "rank": "Майор",
+      "role": "Радиосвязь",
+      "prompt": "Original character creation. Image 1 ONLY defines anime drawing technique, image 2 ONLY the scale and styling of a field officer uniform. Make a completely different adult face and hairstyle from both. Dream Soldiers. ONE isolated large adult female commissioned officer for a strategy game dialogue addressing her commander the viewer. Seo Yejin, signals major, 34. Korean woman, elegant long face with defined cheekbones, pale peach complexion, beauty mark beside the lips, vivid dark brown eyes, very long straight blue-black hair in a sleek high looped ponytail with a scarlet hairpin, neat blunt bangs. A single modern red ear receiver with thin black boom microphone and a pack radio with aerial at belt. Midnight navy, bright red, satin silver. Navy field jacket with scarlet facings and silver fasteners, red athletic cropped tank and navy fatigues. One eyebrow raised and a knowing closed-lip smile, torso turned slightly towards viewer left, left hand steadying the belt radio. Her right hand (image LEFT) gives a confident playful military salute at the right brow, wrist straight, fingers together, elbow out. Her regulation jacket worn fully open, sleeves rolled, small gold rank pins, fitted opaque low scoop crop tank, visible bare abdomen and low-slung full length cargo trousers with utility belt. Refined Japanese anime as in the pilot reference: delicate fine ink, luminous eyes, small nose, luminous fine locks, warm skin gradients under crisp cel shadows, beautiful fabric textures. Adult, athletic curvy figure, feminine charm and playful direct eye contact. A single polished 2D game illustration. Natural adult anatomy, exactly two arms, correctly articulated fingers. No other people, letters, text, frame, interface, scenery, background colour, ground plane, border, outer glow or cast shadow. True transparent alpha PNG, tall 2:3 1024 x 1536. Frame close from just above hair or hat to mid thighs with legs extending beyond bottom. Keep hat, hair, hands, elbows and props inside sides and top with narrow safety margin.",
+      "transparent_background": true,
+      "output": "seo-yejin.png",
+      "referenced_image_paths": [
+        "../../pilot-dialogue-anime-glamour/riley.png",
+        "../../field-uniform-dialogue-experiment/nika-vale.png"
+      ]
+    },
+    {
+      "name": "Yasmin Darzi",
+      "ru": "Ясмин Дарзи",
+      "rank": "Капитан",
+      "role": "Полевая медицина",
+      "prompt": "Original character creation. Image 1 ONLY defines anime drawing technique, image 2 ONLY the scale and styling of a field officer uniform. Make a completely different adult face and hairstyle from both. Dream Soldiers. ONE isolated large adult female commissioned officer for a strategy game dialogue addressing her commander the viewer. Yasmin Darzi, medical corps captain, 32. Persian, light olive skin, kind green eyes, strong nose, full dark brows, very dark auburn hair in a soft messy low bun with curled temple strands, fine gold round glasses, a little cream side cap with crimson piping. Ivory, scarlet and sage green, small cream medical satchel with a green heart and pulse emblem at the hip. Cream field jacket with red shoulder tabs, sage tank and olive cargo trousers. A gentle mischievous smile, relaxed head tilt, her left hand lightly resting on the satchel flap. Her right hand (image LEFT) gives a confident playful military salute at the right brow, wrist straight, fingers together, elbow out. Her regulation jacket worn fully open, sleeves rolled, small gold rank pins, fitted opaque low scoop crop tank, visible bare abdomen and low-slung full length cargo trousers with utility belt. Refined Japanese anime as in the pilot reference: delicate fine ink, luminous eyes, small nose, luminous fine locks, warm skin gradients under crisp cel shadows, beautiful fabric textures. Adult, athletic curvy figure, feminine charm and playful direct eye contact. A single polished 2D game illustration. Natural adult anatomy, exactly two arms, correctly articulated fingers. No other people, letters, text, frame, interface, scenery, background colour, ground plane, border, outer glow or cast shadow. True transparent alpha PNG, tall 2:3 1024 x 1536. Frame close from just above hair or hat to mid thighs with legs extending beyond bottom. Keep hat, hair, hands, elbows and props inside sides and top with narrow safety margin.",
+      "transparent_background": true,
+      "output": "yasmin-darzi.png",
+      "referenced_image_paths": [
+        "../../pilot-dialogue-anime-glamour/riley.png",
+        "../../field-uniform-dialogue-experiment/nika-vale.png"
+      ]
+    },
+    {
+      "name": "Talia Okoye",
+      "ru": "Талия Окойе",
+      "rank": "Подполковник",
+      "role": "Бронетанковые войска",
+      "prompt": "Original character creation. Image 1 ONLY defines anime drawing technique, image 2 ONLY the scale and styling of a field officer uniform. Make a completely different adult face and hairstyle from both. Dream Soldiers. ONE isolated large adult female commissioned officer for a strategy game dialogue addressing her commander the viewer. Talia Okoye, armoured battalion commander, 36. Very dark brown skin, powerful athletic build, broad nose, full lips, amber eyes, sculpted cheekbones. Platinum blonde buzzcut with a dark shaved line at the temple, scarlet padded tanker headset with black round earcups pushed back on crown, gold ear cuffs, heavy black field binoculars at her waist. Scarlet, graphite and brass. Short red tanker jacket with charcoal shoulder patches, charcoal tank and black reinforced cargo trousers. Proud wide toothy grin with a wink, hip cocked, one hand steadies binoculars. Her right hand (image LEFT) gives a confident playful military salute at the right brow, wrist straight, fingers together, elbow out. Her regulation jacket worn fully open, sleeves rolled, small gold rank pins, fitted opaque low scoop crop tank, visible bare abdomen and low-slung full length cargo trousers with utility belt. Refined Japanese anime as in the pilot reference: delicate fine ink, luminous eyes, small nose, luminous fine locks, warm skin gradients under crisp cel shadows, beautiful fabric textures. Adult, athletic curvy figure, feminine charm and playful direct eye contact. A single polished 2D game illustration. Natural adult anatomy, exactly two arms, correctly articulated fingers. No other people, letters, text, frame, interface, scenery, background colour, ground plane, border, outer glow or cast shadow. True transparent alpha PNG, tall 2:3 1024 x 1536. Frame close from just above hair or hat to mid thighs with legs extending beyond bottom. Keep hat, hair, hands, elbows and props inside sides and top with narrow safety margin.",
+      "transparent_background": true,
+      "output": "talia-okoye.png",
+      "referenced_image_paths": [
+        "../../pilot-dialogue-anime-glamour/riley.png",
+        "../../field-uniform-dialogue-experiment/nika-vale.png"
+      ]
+    },
+    {
+      "name": "Iris Callahan",
+      "ru": "Айрис Каллахан",
+      "rank": "Лейтенант",
+      "role": "Сапёрный взвод",
+      "prompt": "Original character creation. Image 1 ONLY defines anime drawing technique, image 2 ONLY the scale and styling of a field officer uniform. Make a completely different adult face and hairstyle from both. Dream Soldiers. ONE isolated large adult female commissioned officer for a strategy game dialogue addressing her commander the viewer. Iris Callahan, combat engineer lieutenant, 29. Fair skin, many cinnamon freckles, brilliant green eyes, square chin, vivid copper hair in a shaggy wavy shoulder-length wolf cut. Crimson beret at a jaunty angle, leather tool pouch with yellow handles, short rolled cream blueprint. Rust red, dark khaki and ochre. Cropped russet canvas work jacket with red epaulettes, charcoal rib tank and khaki trousers. Nose crinkled in an open laugh, one knee forward, blueprint tucked under left arm. Her right hand (image LEFT) gives a confident playful military salute at the right brow, wrist straight, fingers together, elbow out. Her regulation jacket worn fully open, sleeves rolled, small gold rank pins, fitted opaque low scoop crop tank, visible bare abdomen and low-slung full length cargo trousers with utility belt. Refined Japanese anime as in the pilot reference: delicate fine ink, luminous eyes, small nose, luminous fine locks, warm skin gradients under crisp cel shadows, beautiful fabric textures. Adult, athletic curvy figure, feminine charm and playful direct eye contact. A single polished 2D game illustration. Natural adult anatomy, exactly two arms, correctly articulated fingers. No other people, letters, text, frame, interface, scenery, background colour, ground plane, border, outer glow or cast shadow. True transparent alpha PNG, tall 2:3 1024 x 1536. Frame close from just above hair or hat to mid thighs with legs extending beyond bottom. Keep hat, hair, hands, elbows and props inside sides and top with narrow safety margin.",
+      "transparent_background": true,
+      "output": "iris-callahan.png",
+      "referenced_image_paths": [
+        "../../pilot-dialogue-anime-glamour/riley.png",
+        "../../field-uniform-dialogue-experiment/nika-vale.png"
+      ]
+    },
+    {
+      "name": "Paloma Vega",
+      "ru": "Палома Вега",
+      "rank": "Капитан",
+      "role": "Береговая охрана",
+      "prompt": "Original character creation. Image 1 ONLY defines anime drawing technique, image 2 ONLY the scale and styling of a field officer uniform. Make a completely different adult face and hairstyle from both. Dream Soldiers. ONE isolated large adult female commissioned officer for a strategy game dialogue addressing her commander the viewer. Paloma Vega, coastal patrol captain, 35. Warm brown skin, deep ocean grey eyes, expressive long lashes and a dimple on one cheek. Long glossy black waves falling over one shoulder with a single silver streak. White naval peaked cap with dark visor and gold anchor, small scarlet knotted silk scarf, polished brass spyglass in hand. Navy, white, scarlet and brass. Crisp white unbuttoned naval officer coat with gold cuff bands, dark blue tank, midnight trousers. A cocky wink and smile, shoulder tipped back, left hand carries the collapsed spyglass low. Her right hand (image LEFT) gives a confident playful military salute at the right brow, wrist straight, fingers together, elbow out. Her regulation jacket worn fully open, sleeves rolled, small gold rank pins, fitted opaque low scoop crop tank, visible bare abdomen and low-slung full length cargo trousers with utility belt. Refined Japanese anime as in the pilot reference: delicate fine ink, luminous eyes, small nose, luminous fine locks, warm skin gradients under crisp cel shadows, beautiful fabric textures. Adult, athletic curvy figure, feminine charm and playful direct eye contact. A single polished 2D game illustration. Natural adult anatomy, exactly two arms, correctly articulated fingers. No other people, letters, text, frame, interface, scenery, background colour, ground plane, border, outer glow or cast shadow. True transparent alpha PNG, tall 2:3 1024 x 1536. Frame close from just above hair or hat to mid thighs with legs extending beyond bottom. Keep hat, hair, hands, elbows and props inside sides and top with narrow safety margin.",
+      "transparent_background": true,
+      "output": "paloma-vega.png",
+      "referenced_image_paths": [
+        "../../pilot-dialogue-anime-glamour/riley.png",
+        "../../field-uniform-dialogue-experiment/nika-vale.png"
+      ]
+    },
+    {
+      "name": "Anika Rao",
+      "ru": "Аника Рао",
+      "rank": "Майор",
+      "role": "Артиллерия",
+      "prompt": "Original character creation. Image 1 ONLY defines anime drawing technique, image 2 ONLY the scale and styling of a field officer uniform. Make a completely different adult face and hairstyle from both. Dream Soldiers. ONE isolated large adult female commissioned officer for a strategy game dialogue addressing her commander the viewer. Anika Rao, artillery major, 37. South Indian woman with rich brown skin, amber brown eyes, aquiline nose, an elegant thin gold nose hoop, long thick black fishtail braid over her left shoulder woven with scarlet cord. Compact black ear defenders around neck, brass stopwatch on a chain. Deep red, gunmetal and gold. Heavy cropped charcoal twill jacket with red lining and gold rank tabs, crimson fitted crop tank and dark slate trousers. Calm and teasing smile, three-quarter angle, her left hand holds a brass stopwatch near waist. Her right hand (image LEFT) gives a confident playful military salute at the right brow, wrist straight, fingers together, elbow out. Her regulation jacket worn fully open, sleeves rolled, small gold rank pins, fitted opaque low scoop crop tank, visible bare abdomen and low-slung full length cargo trousers with utility belt. Refined Japanese anime as in the pilot reference: delicate fine ink, luminous eyes, small nose, luminous fine locks, warm skin gradients under crisp cel shadows, beautiful fabric textures. Adult, athletic curvy figure, feminine charm and playful direct eye contact. A single polished 2D game illustration. Natural adult anatomy, exactly two arms, correctly articulated fingers. No other people, letters, text, frame, interface, scenery, background colour, ground plane, border, outer glow or cast shadow. True transparent alpha PNG, tall 2:3 1024 x 1536. Frame close from just above hair or hat to mid thighs with legs extending beyond bottom. Keep hat, hair, hands, elbows and props inside sides and top with narrow safety margin.",
+      "transparent_background": true,
+      "output": "anika-rao.png",
+      "referenced_image_paths": [
+        "../../pilot-dialogue-anime-glamour/riley.png",
+        "../../field-uniform-dialogue-experiment/nika-vale.png"
+      ]
+    },
+    {
+      "name": "Odette Morel",
+      "ru": "Одетт Морель",
+      "rank": "Капитан",
+      "role": "Горные стрелки",
+      "prompt": "Original character creation. Image 1 ONLY defines anime drawing technique, image 2 ONLY the scale and styling of a field officer uniform. Make a completely different adult face and hairstyle from both. Dream Soldiers. ONE isolated large adult female commissioned officer for a strategy game dialogue addressing her commander the viewer. Odette Morel, mountain infantry captain, 33. Pale rosy skin and grey blue eyes, pronounced cupid's bow, short tousled ash-blonde pixie with dark roots. Wine-red alpine side cap with one short white feather. Small coil of climbing rope and silver carabiner attached at belt. Ivory, glacier blue and burgundy. Burgundy mountain jacket with a fluffy cream collar, light ice-blue tank, slate cargo pants. Bright open smile with one eyebrow lifted, free hand hooks a belt loop, hips angled right. Her right hand (image LEFT) gives a confident playful military salute at the right brow, wrist straight, fingers together, elbow out. Her regulation jacket worn fully open, sleeves rolled, small gold rank pins, fitted opaque low scoop crop tank, visible bare abdomen and low-slung full length cargo trousers with utility belt. Refined Japanese anime as in the pilot reference: delicate fine ink, luminous eyes, small nose, luminous fine locks, warm skin gradients under crisp cel shadows, beautiful fabric textures. Adult, athletic curvy figure, feminine charm and playful direct eye contact. A single polished 2D game illustration. Natural adult anatomy, exactly two arms, correctly articulated fingers. No other people, letters, text, frame, interface, scenery, background colour, ground plane, border, outer glow or cast shadow. True transparent alpha PNG, tall 2:3 1024 x 1536. Frame close from just above hair or hat to mid thighs with legs extending beyond bottom. Keep hat, hair, hands, elbows and props inside sides and top with narrow safety margin.",
+      "transparent_background": true,
+      "output": "odette-morel.png",
+      "referenced_image_paths": [
+        "../../pilot-dialogue-anime-glamour/riley.png",
+        "../../field-uniform-dialogue-experiment/nika-vale.png"
+      ]
+    },
+    {
+      "name": "Reina Matsuda",
+      "ru": "Рэйна Мацуда",
+      "rank": "Лейтенант",
+      "role": "Военная разведка",
+      "prompt": "Original character creation. Image 1 ONLY defines anime drawing technique, image 2 ONLY the scale and styling of a field officer uniform. Make a completely different adult face and hairstyle from both. Dream Soldiers. ONE isolated large adult female commissioned officer for a strategy game dialogue addressing her commander the viewer. Reina Matsuda, intelligence lieutenant, 30. Japanese woman, light golden skin, sharp catlike dark violet eyes, short sculptural plum bob with longer angled bangs, crimson tips, gold hair comb at the temple. Single black teardrop earring, wine-red gloves and a slim black document wallet with a red wax seal. Black cherry, scarlet and pale gold. Tailored black cherry cropped jacket with scarlet turnbacks, red fitted tank and black trousers. Head tilted slightly left, closed-mouth sly smile, her free hand carries the wallet at waist. Her right hand (image LEFT) gives a confident playful military salute at the right brow, wrist straight, fingers together, elbow out. Her regulation jacket worn fully open, sleeves rolled, small gold rank pins, fitted opaque low scoop crop tank, visible bare abdomen and low-slung full length cargo trousers with utility belt. Refined Japanese anime as in the pilot reference: delicate fine ink, luminous eyes, small nose, luminous fine locks, warm skin gradients under crisp cel shadows, beautiful fabric textures. Adult, athletic curvy figure, feminine charm and playful direct eye contact. A single polished 2D game illustration. Natural adult anatomy, exactly two arms, correctly articulated fingers. No other people, letters, text, frame, interface, scenery, background colour, ground plane, border, outer glow or cast shadow. True transparent alpha PNG, tall 2:3 1024 x 1536. Frame close from just above hair or hat to mid thighs with legs extending beyond bottom. Keep hat, hair, hands, elbows and props inside sides and top with narrow safety margin.",
+      "transparent_background": true,
+      "output": "reina-matsuda.png",
+      "referenced_image_paths": [
+        "../../pilot-dialogue-anime-glamour/riley.png",
+        "../../field-uniform-dialogue-experiment/nika-vale.png"
+      ]
+    }
+  ]
+}

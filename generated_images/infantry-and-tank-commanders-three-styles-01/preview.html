@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dream Soldiers · Пехота и командиры танков</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#f6f1e8;background:#11191e;font:16px/1.45 system-ui,sans-serif;--panel:radial-gradient(ellipse at 50% 35%,#576b77,#2e414e 75%,#24333c);--gold:#ffcc83}body.light{--panel:#e1e4e6}main,nav{max-width:1180px;margin:auto;padding-inline:clamp(12px,3vw,40px)}header{display:flex;align-items:end;justify-content:space-between;margin:32px 0 22px;gap:12px;flex-wrap:wrap}small,b{font:700 12px/1.4 ui-monospace,monospace;letter-spacing:1.55px;color:var(--gold)}h1,h2,p{margin:0}h1{font-size:clamp(26px,4vw,46px);line-height:1.18;margin-top:8px;letter-spacing:-.04em}button,select{cursor:pointer;background:#23323c;color:inherit;font:inherit;font-size:14px;padding:8px 12px;border:1px solid #485c65;border-radius:7px}button:hover,select:hover,a:focus-visible,button:focus-visible{outline:2px solid var(--gold)}nav{position:sticky;top:0;z-index:2;background:#11191ef5;padding-block:12px;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;border-block:1px solid #38474e}nav div{display:flex;gap:5px;flex-wrap:wrap}button[aria-pressed=true]{color:#1c2429;background:var(--gold);border-color:var(--gold)}section{scroll-margin:105px;border-bottom:1px solid #38474e;padding:22px 0 28px}article{display:flex;gap:14px;align-items:center;margin-bottom:15px}article b{border:1px solid #705f46;border-radius:4px;padding:7px 8px}article p{font-size:14px;color:#bdd0d9}h2{font-size:23px;line-height:1.2;margin-bottom:3px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}a{color:inherit;text-decoration:none}.plate{border-radius:8px;overflow:hidden;background:#1e2b33;display:block}.plate:hover{box-shadow:0 0 0 2px var(--gold)}img{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:contain;background:var(--panel)}.plate img{padding:3% 2% 0}.plate span{display:block;padding:10px 0;font-weight:600;text-align:center;font-size:clamp(12px,1.3vw,16px)}[hidden]{display:none!important}.solo #rows{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(245px,44%),1fr));gap:16px}.solo .grid{grid-template-columns:1fr}.solo article b{display:none}.solo h2{font-size:18px}.solo article{min-height:70px;margin:0}.solo section{padding:5px 0}.solo article p{font-size:12px}dialog{border:none;background:#17242d;color:white;padding:0;border-radius:10px;overflow:hidden;max-width:97vw;max-height:98dvh}dialog::backdrop{background:#05090deb}dialog img{width:min(95vw,55dvh);height:min(142vw,82.5dvh)}dialog footer{display:flex;align-items:center;justify-content:space-around;gap:6px;padding:8px 5px}dialog a{text-align:center;font-size:14px}dialog button{padding:8px 12px;font-size:19px}.close{position:absolute;right:9px;top:9px}main>footer{padding:24px 0 40px;color:var(--gold);font-size:14px}main>footer a:hover{text-decoration:underline}@media(max-width:680px){nav{padding-block:7px}nav button,nav select{font-size:12px;padding:7px}.grid{gap:5px}.plate span{font-size:clamp(10px,2.4vw,12px)}section{scroll-margin:112px}.solo #rows{gap:8px}.solo h2{font-size:15px}}
+@media(max-width:680px){section{scroll-margin:150px}nav{justify-content:start}nav div{width:100%}nav button{flex:1;padding:7px 4px}nav select{max-width:49%;flex:1}}html{scroll-padding-top:8px}</style></head><body>
+<main><header><div><small>DREAM SOLDIERS &nbsp; / &nbsp; 20 ГЕРОИНЬ &nbsp; / &nbsp; 3 СТИЛЯ</small><h1>Пехота и командиры танков</h1></div><button id="bg" aria-pressed="false">Светлый фон</button></header></main>
+<nav><div><button data-mode="0" aria-pressed="true">Три стиля</button><button data-mode="1" aria-pressed="false">Основной</button><button data-mode="2" aria-pressed="false">Альтернативный</button><button data-mode="3" aria-pressed="false">Западный</button></div>
+<select id="unit" aria-label="Род войск"><option value="">Все героини</option><option value="infantry">Пехота</option><option value="tank">Командиры танков</option></select><select id="pick" aria-label="Перейти к героине"><option value="">К героине…</option><option value="p0">Ливия Ферри</option><option value="p1">Ава Кейта</option><option value="p2">Нао Исида</option><option value="p3">Сольвейг Даль</option><option value="p4">Захра Нури</option><option value="p5">Катя Волна</option><option value="p6">Сиенна Пак</option><option value="p7">Лус Кальдерон</option><option value="p8">Шанис Блейк</option><option value="p9">Элиз Вотран</option><option value="p10">Марта Келлер</option><option value="p11">Дани Соуза</option><option value="p12">Мин Чивон</option><option value="p13">Роксан Пети</option><option value="p14">Сальма Абади</option><option value="p15">Кира Флинн</option><option value="p16">Надин Менса</option><option value="p17">Вика Орлова</option><option value="p18">Айла Демир</option><option value="p19">Маки Эндо</option></select></nav>
+<main><div id="rows">
+<section id="p0" data-unit="infantry"><article><b>01</b><div><h2>Ливия Ферри</h2><p>Сержант пехоты</p></div></article><div class="grid">
+<a class="plate" data-style="1" href="main/livia-ferri.png"><img width="1024" height="1536" src="main/livia-ferri.png" loading="lazy" alt="Ливия Ферри · Основной"><span>Основной</span></a>
+<a class="plate" data-style="2" href="alternate/livia-ferri.png"><img width="1024" height="1536" src="alternate/livia-ferri.png" loading="lazy" alt="Ливия Ферри · Альтернативный"><span>Альтернативный</span></a>
+<a class="plate" data-style="3" href="western/livia-ferri.png"><img width="1024" height="1536" src="western/livia-ferri.png" loading="lazy" alt="Ливия Ферри · Западный"><span>Западный</span></a>
+</div></section>
+<section id="p1" data-unit="infantry"><article><b>02</b><div><h2>Ава Кейта</h2><p>Сержант пехоты</p></div></article><div class="grid">
+<a class="plate" data-style="1" href="main/awa-keita.png"><img width="1024" height="1536" src="main/awa-keita.png" loading="lazy" alt="Ава Кейта · Основной"><span>Основной</span></a>
+<a class="plate" data-style="2" href="alternate/awa-keita.png"><img width="1024" height="1536" src="alternate/awa-keita.png" loading="lazy" alt="Ава Кейта · Альтернативный"><span>Альтернативный</span></a>
+<a class="plate" data-style="3" href="western/awa-keita.png"><img width="1024" height="1536" src="western/awa-keita.png" loading="lazy" alt="Ава Кейта · Западный"><span>Западный</span></a>
+</div></section>
+<section id="p2" data-unit="infantry"><article><b>03</b><div><h2>Нао Исида</h2><p>Сержант пехоты</p></div></article><div class="grid">
+<a class="plate" data-style="1" href="main/nao-ishida.png"><img width="1024" height="1536" src="main/nao-ishida.png" loading="lazy" alt="Нао Исида · Основной"><span>Основной</span></a>
+<a class="plate" data-style="2" href="alternate/nao-ishida.png"><img width="1024" height="1536" src="alternate/nao-ishida.png" loading="lazy" alt="Нао Исида · Альтернативный"><span>Альтернативный</span></a>
+<a class="plate" data-style="3" href="western/nao-ishida.png"><img width="1024" height="1536" src="western/nao-ishida.png" loading="lazy" alt="Нао Исида · Западный"><span>Западный</span></a>
+</div></section>
+<section id="p3" data-unit="infantry"><article><b>04</b><div><h2>Сольвейг Даль</h2><p>Сержант пехоты</p></div></article><div class="grid">
+<a class="plate" data-style="1" href="main/solveig-dahl.png"><img width="1024" height="1536" src="main/solveig-dahl.png" loading="lazy" alt="Сольвейг Даль · Основной"><span>Основной</span></a>
+<a class="plate" data-style="2" href="alternate/solveig-dahl.png"><img width="1024" height="1536" src="alternate/solveig-dahl.png" loading="lazy" alt="Сольвейг Даль · Альтернативный"><span>Альтернативный</span></a>
+<a class="plate" data-style="3" href="western/solveig-dahl.png"><img width="1024" height="1536" src="western/solveig-dahl.png" loading="lazy" alt="Сольвейг Даль · Западный"><span>Западный</span></a>
+</div></section>
+<section id="p4" data-unit="infantry"><article><b>05</b><div><h2>Захра Нури</h2><p>Сержант пехоты</p></div></article><div class="grid">
+<a class="plate" data-style="1" href="main/zahra-nouri.png"><img width="1024" height="1536" src="main/zahra-nouri.png" loading="lazy" alt="Захра Нури · Основной"><span>Основной</span></a>
+<a class="plate" data-style="2" href="alternate/zahra-nouri.png"><img width="1024" height="1536" src="alternate/zahra-nouri.png" loading="lazy" alt="Захра Нури · Альтернативный"><span>Альтернативный</span></a>
+<a class="plate" data-style="3" href="western/zahra-nouri.png"><img width="1024" height="1536" src="western/zahra-nouri.png" loading="lazy" alt="Захра Нури · Западный"><span>Западный</span></a>
+</div></section>
+<section id="p5" data-unit="infantry"><article><b>06</b><div><h2>Катя Волна</h2><p>Сержант пехоты</p></div></article><div class="grid">
+<a class="plate" data-style="1" href="main/katia-volna.png"><img width="1024" height="1536" src="main/katia-volna.png" loading="lazy" alt="Катя Волна · Основной"><span>Основной</span></a>
+<a class="plate" data-style="2" href="alternate/katia-volna.png"><img width="1024" height="1536" src="alternate/katia-volna.png" loading="lazy" alt="Катя Волна · Альтернативный"><span>Альтернативный</span></a>
+<a class="plate" data-style="3" href="western/katia-volna.png"><img width="1024" height="1536" src="western/katia-volna.png" loading="lazy" alt="Катя Волна · Западный"><span>Западный</span></a>
+</div></section>
+<section id="p6" data-unit="infantry"><article><b>07</b><div><h2>Сиенна Пак</h2><p>Сержант пехоты</p></div></article><div class="grid">
+<a class="plate" data-style="1" href="main/sienna-park.png"><img width="1024" height="1536" src="main/sienna-park.png" loading="lazy" alt="Сиенна Пак · Основной"><span>Основной</span></a>
+<a class="plate" data-style="2" href="alternate/sienna-park.png"><img width="1024" height="1536" src="alternate/sienna-park.png" loading="lazy" alt="Сиенна Пак · Альтернативный"><span>Альтернативный</span></a>
+<a class="plate" data-style="3" href="western/sienna-park.png"><img width="1024" height="1536" src="western/sienna-park.png" loading="lazy" alt="Сиенна Пак · Западный"><span>Западный</span></a>
+</div></section>
+<section id="p7" data-unit="infantry"><article><b>08</b><div><h2>Лус Кальдерон</h2><p>Сержант пехоты</p></div></article><div class="grid">
+<a class="plate" data-style="1" href="main/luz-calderon.png"><img width="1024" height="1536" src="main/luz-calderon.png" loading="lazy" alt="Лус Кальдерон · Основной"><span>Основной</span></a>
+<a class="plate" data-style="2" href="alternate/luz-calderon.png"><img width="1024" height="1536" src="alternate/luz-calderon.png" loading="lazy" alt="Лус Кальдерон · Альтернативный"><span>Альтернативный</span></a>
+<a class="plate" data-style="3" href="western/luz-calderon.png"><img width="1024" height="1536" src="western/luz-calderon.png" loading="lazy" alt="Лус Кальдерон · Западный"><span>Западный</span></a>
+</div></section>
+<section id="p8" data-unit="infantry"><article><b>09</b><div><h2>Шанис Блейк</h2><p>Сержант пехоты</p></div></article><div class="grid">
+<a class="plate" data-style="1" href="main/shanice-blake.png"><img width="1024" height="1536" src="main/shanice-blake.png" loading="lazy" alt="Шанис Блейк · Основной"><span>Основной</span></a>
+<a class="plate" data-style="2" href="alternate/shanice-blake.png"><img width="1024" height="1536" src="alternate/shanice-blake.png" loading="lazy" alt="Шанис Блейк · Альтернативный"><span>Альтернативный</span></a>
+<a class="plate" data-style="3" href="western/shanice-blake.png"><img width="1024" height="1536" src="western/shanice-blake.png" loading="lazy" alt="Шанис Блейк · Западный"><span>Западный</span></a>
+</div></section>
+<section id="p9" data-unit="infantry"><article><b>10</b><div><h2>Элиз Вотран</h2><p>Сержант пехоты</p></div></article><div class="grid">
+<a class="plate" data-style="1" href="main/elise-vautrin.png"><img width="1024" height="1536" src="main/elise-vautrin.png" loading="lazy" alt="Элиз Вотран · Основной"><span>Основной</span></a>
+<a class="plate" data-style="2" href="alternate/elise-vautrin.png"><img width="1024" height="1536" src="alternate/elise-vautrin.png" loading="lazy" alt="Элиз Вотран · Альтернативный"><span>Альтернативный</span></a>
+<a class="plate" data-style="3" href="western/elise-vautrin.png"><img width="1024" height="1536" src="western/elise-vautrin.png" loading="lazy" alt="Элиз Вотран · Западный"><span>Западный</span></a>
+</div></section>
+<section id="p10" data-unit="tank"><article><b>11</b><div><h2>Марта Келлер</h2><p>Командир танка</p></div></article><div class="grid">
+<a class="plate" data-style="1" href="main/marta-keller.png"><img width="1024" height="1536" src="main/marta-keller.png" loading="lazy" alt="Марта Келлер · Основной"><span>Основной</span></a>
+<a class="plate" data-style="2" href="alternate/marta-keller.png"><img width="1024" height="1536" src="alternate/marta-keller.png" loading="lazy" alt="Марта Келлер · Альтернативный"><span>Альтернативный</span></a>
+<a class="plate" data-style="3" href="western/marta-keller.png"><img width="1024" height="1536" src="western/marta-keller.png" loading="lazy" alt="Марта Келлер · Западный"><span>Западный</span></a>
+</div></section>
+<section id="p11" data-unit="tank"><article><b>12</b><div><h2>Дани Соуза</h2><p>Командир танка</p></div></article><div class="grid">
+<a class="plate" data-style="1" href="main/dani-souza.png"><img width="1024" height="1536" src="main/dani-souza.png" loading="lazy" alt="Дани Соуза · Основной"><span>Основной</span></a>
+<a class="plate" data-style="2" href="alternate/dani-souza.png"><img width="1024" height="1536" src="alternate/dani-souza.png" loading="lazy" alt="Дани Соуза · Альтернативный"><span>Альтернативный</span></a>
+<a class="plate" data-style="3" href="western/dani-souza.png"><img width="1024" height="1536" src="western/dani-souza.png" loading="lazy" alt="Дани Соуза · Западный"><span>Западный</span></a>
+</div></section>
+<section id="p12" data-unit="tank"><article><b>13</b><div><h2>Мин Чивон</h2><p>Командир танка</p></div></article><div class="grid">
+<a class="plate" data-style="1" href="main/min-jiwan.png"><img width="1024" height="1536" src="main/min-jiwan.png" loading="lazy" alt="Мин Чивон · Основной"><span>Основной</span></a>
+<a class="plate" data-style="2" href="alternate/min-jiwan.png"><img width="1024" height="1536" src="alternate/min-jiwan.png" loading="lazy" alt="Мин Чивон · Альтернативный"><span>Альтернативный</span></a>
+<a class="plate" data-style="3" href="western/min-jiwan.png"><img width="1024" height="1536" src="western/min-jiwan.png" loading="lazy" alt="Мин Чивон · Западный"><span>Западный</span></a>
+</div></section>
+<section id="p13" data-unit="tank"><article><b>14</b><div><h2>Роксан Пети</h2><p>Командир танка</p></div></article><div class="grid">
+<a class="plate" data-style="1" href="main/roxane-petit.png"><img width="1024" height="1536" src="main/roxane-petit.png" loading="lazy" alt="Роксан Пети · Основной"><span>Основной</span></a>
+<a class="plate" data-style="2" href="alternate/roxane-petit.png"><img width="1024" height="1536" src="alternate/roxane-petit.png" loading="lazy" alt="Роксан Пети · Альтернативный"><span>Альтернативный</span></a>
+<a class="plate" data-style="3" href="western/roxane-petit.png"><img width="1024" height="1536" src="western/roxane-petit.png" loading="lazy" alt="Роксан Пети · Западный"><span>Западный</span></a>
+</div></section>
+<section id="p14" data-unit="tank"><article><b>15</b><div><h2>Сальма Абади</h2><p>Командир танка</p></div></article><div class="grid">
+<a class="plate" data-style="1" href="main/salma-abadi.png"><img width="1024" height="1536" src="main/salma-abadi.png" loading="lazy" alt="Сальма Абади · Основной"><span>Основной</span></a>
+<a class="plate" data-style="2" href="alternate/salma-abadi.png"><img width="1024" height="1536" src="alternate/salma-abadi.png" loading="lazy" alt="Сальма Абади · Альтернативный"><span>Альтернативный</span></a>
+<a class="plate" data-style="3" href="western/salma-abadi.png"><img width="1024" height="1536" src="western/salma-abadi.png" loading="lazy" alt="Сальма Абади · Западный"><span>Западный</span></a>
+</div></section>
+<section id="p15" data-unit="tank"><article><b>16</b><div><h2>Кира Флинн</h2><p>Командир танка</p></div></article><div class="grid">
+<a class="plate" data-style="1" href="main/keira-flynn.png"><img width="1024" height="1536" src="main/keira-flynn.png" loading="lazy" alt="Кира Флинн · Основной"><span>Основной</span></a>
+<a class="plate" data-style="2" href="alternate/keira-flynn.png"><img width="1024" height="1536" src="alternate/keira-flynn.png" loading="lazy" alt="Кира Флинн · Альтернативный"><span>Альтернативный</span></a>
+<a class="plate" data-style="3" href="western/keira-flynn.png"><img width="1024" height="1536" src="western/keira-flynn.png" loading="lazy" alt="Кира Флинн · Западный"><span>Западный</span></a>
+</div></section>
+<section id="p16" data-unit="tank"><article><b>17</b><div><h2>Надин Менса</h2><p>Командир танка</p></div></article><div class="grid">
+<a class="plate" data-style="1" href="main/nadine-mensah.png"><img width="1024" height="1536" src="main/nadine-mensah.png" loading="lazy" alt="Надин Менса · Основной"><span>Основной</span></a>
+<a class="plate" data-style="2" href="alternate/nadine-mensah.png"><img width="1024" height="1536" src="alternate/nadine-mensah.png" loading="lazy" alt="Надин Менса · Альтернативный"><span>Альтернативный</span></a>
+<a class="plate" data-style="3" href="western/nadine-mensah.png"><img width="1024" height="1536" src="western/nadine-mensah.png" loading="lazy" alt="Надин Менса · Западный"><span>Западный</span></a>
+</div></section>
+<section id="p17" data-unit="tank"><article><b>18</b><div><h2>Вика Орлова</h2><p>Командир танка</p></div></article><div class="grid">
+<a class="plate" data-style="1" href="main/vika-orlova.png"><img width="1024" height="1536" src="main/vika-orlova.png" loading="lazy" alt="Вика Орлова · Основной"><span>Основной</span></a>
+<a class="plate" data-style="2" href="alternate/vika-orlova.png"><img width="1024" height="1536" src="alternate/vika-orlova.png" loading="lazy" alt="Вика Орлова · Альтернативный"><span>Альтернативный</span></a>
+<a class="plate" data-style="3" href="western/vika-orlova.png"><img width="1024" height="1536" src="western/vika-orlova.png" loading="lazy" alt="Вика Орлова · Западный"><span>Западный</span></a>
+</div></section>
+<section id="p18" data-unit="tank"><article><b>19</b><div><h2>Айла Демир</h2><p>Командир танка</p></div></article><div class="grid">
+<a class="plate" data-style="1" href="main/ayla-demir.png"><img width="1024" height="1536" src="main/ayla-demir.png" loading="lazy" alt="Айла Демир · Основной"><span>Основной</span></a>
+<a class="plate" data-style="2" href="alternate/ayla-demir.png"><img width="1024" height="1536" src="alternate/ayla-demir.png" loading="lazy" alt="Айла Демир · Альтернативный"><span>Альтернативный</span></a>
+<a class="plate" data-style="3" href="western/ayla-demir.png"><img width="1024" height="1536" src="western/ayla-demir.png" loading="lazy" alt="Айла Демир · Западный"><span>Западный</span></a>
+</div></section>
+<section id="p19" data-unit="tank"><article><b>20</b><div><h2>Маки Эндо</h2><p>Командир танка</p></div></article><div class="grid">
+<a class="plate" data-style="1" href="main/maki-endo.png"><img width="1024" height="1536" src="main/maki-endo.png" loading="lazy" alt="Маки Эндо · Основной"><span>Основной</span></a>
+<a class="plate" data-style="2" href="alternate/maki-endo.png"><img width="1024" height="1536" src="alternate/maki-endo.png" loading="lazy" alt="Маки Эндо · Альтернативный"><span>Альтернативный</span></a>
+<a class="plate" data-style="3" href="western/maki-endo.png"><img width="1024" height="1536" src="western/maki-endo.png" loading="lazy" alt="Маки Эндо · Западный"><span>Западный</span></a>
+</div></section>
+</div><footer>Запросы ImageGen &nbsp; <a href="main/imagegen-settings.json">Основной</a> &nbsp; · &nbsp; <a href="alternate/imagegen-settings.json">Альтернативный</a> &nbsp; · &nbsp; <a href="western/imagegen-settings.json">Западный</a></footer></main>
+<dialog id="zoom"><button class="close" aria-label="Закрыть">×</button><img alt=""><footer><button id="prev" aria-label="Предыдущий портрет">‹</button><a id="open" target="_blank" rel="noopener"></a><button id="next" aria-label="Следующий портрет">›</button></footer></dialog>
+<script>
+const $=s=>document.querySelector(s), cards=[...document.querySelectorAll('.plate')], modes=[...document.querySelectorAll('[data-mode]')], modal=$('#zoom')
+$('#bg').onclick=e=>e.target.setAttribute('aria-pressed',document.body.classList.toggle('light'))
+const unit=$('#unit')
+function filterUnit(){
+ document.querySelectorAll('section').forEach((el,i)=>{
+  el.hidden=!!unit.value&&unit.value!==el.dataset.unit
+  const opt=$('#pick').options[i+1]
+  opt.disabled=opt.hidden=el.hidden
+ })
+ window.scrollTo(0,0)
+}
+unit.onchange=filterUnit
+if(['#tank','#infantry'].includes(location.hash))unit.value=location.hash.slice(1)
+filterUnit()
+$('#pick').onchange=e=>{if(e.target.value)document.getElementById(e.target.value).scrollIntoView();e.target.selectedIndex=0}
+modes.forEach(m=>m.onclick=()=>{const v=+m.dataset.mode;modes.forEach(b=>b.setAttribute('aria-pressed',b===m));cards.forEach(c=>c.hidden=!!v&&+c.dataset.style!==v);document.body.classList.toggle('solo',!!v);window.scrollTo(0,0)})
+let pos=0,active=[]
+function show(i){pos=(i+active.length)%active.length;const el=active[pos],src=el.getAttribute('href'),label=el.querySelector('img').alt;$('#zoom img').src=src;$('#zoom img').alt=label;$('#open').href=src;$('#open').textContent=label+' ↗'}
+cards.forEach(c=>c.onclick=e=>{if(e.ctrlKey||e.metaKey||e.shiftKey||!modal.showModal)return;e.preventDefault();active=cards.filter(a=>!a.hidden&&!a.closest("section").hidden);show(active.indexOf(c));modal.showModal()})
+$('.close').onclick=()=>modal.close()
+$('#prev').onclick=()=>show(pos-1);$('#next').onclick=()=>show(pos+1)
+modal.onkeydown=e=>{if(e.key==='ArrowRight')show(pos+1);if(e.key==='ArrowLeft')show(pos-1)}
+</script></body></html>
