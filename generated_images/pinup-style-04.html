@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Портреты · Dream Soldiers</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--ink:#f2f6fc;--accent:#ffd18b;--muted:#a1b4c8;--line:#354258;--tile:radial-gradient(ellipse at 40% 24%,#d1ac89,#7b595a 63%,#413345);background:#0b1421;color:var(--ink);font:16px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+body,figure,h1,h2{margin:0}
+main{width:min(95%,1620px);margin:auto;padding:28px 0}
+.light{--tile:#e5e9ef}
+header,footer,.row,.bar,nav,dialog header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font-size:clamp(28px,3vw,44px);line-height:1.13;letter-spacing:-.03em}
+h2{font-size:clamp(18px,2vw,25px);letter-spacing:-.02em}
+.eyebrow{letter-spacing:.14em;font-size:12px;font-weight:800;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.eyebrow:before{content:'';display:inline-block;width:25px;height:10px;background:repeating-linear-gradient(90deg,#eb624c 0 5px,transparent 5px 8px);transform:skew(-22deg);margin-right:8px}
+nav{margin:20px auto}
+a{color:inherit;text-underline-offset:4px}
+button{color:inherit;line-height:1.3;cursor:pointer;background:none;border:0;padding:9px 14px;font-family:inherit;font-size:14px;font-weight:600}
+a:hover,button:hover{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.switch{border:1px solid var(--line);border-radius:8px;display:inline-flex;padding:3px;gap:2px}
+.switch [aria-pressed=true]{border-radius:5px;background:var(--accent);color:#101929}
+#light{border:1px solid var(--line);border-radius:8px;padding:12px}
+#light:before{content:"";display:inline-block;background:var(--tile);border:1px solid #8797aa;border-radius:50%;width:11px;height:11px;margin-right:8px;vertical-align:-1px}
+footer{border-top:1px solid var(--line);margin-top:22px;padding-top:16px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 14px;margin-top:12px}
+figure{min-width:0}
+figure a{display:block;position:relative;overflow:hidden;border-radius:9px;background:var(--tile);box-shadow:inset 0 0 0 1px #ffffff18;cursor:zoom-in}
+figure a:hover{outline:2px solid var(--accent)}
+img{display:block;width:100%;aspect-ratio:2/3;object-fit:contain}
+figcaption{padding:9px 0 0;font-weight:650;font-size:17px}
+small,footer{color:var(--muted);font-size:14px}
+small{display:block;font-weight:400;margin-top:3px}
+footer a,dialog a{color:var(--accent)}
+.overview{font-weight:550;font-size:14px;color:var(--accent);margin-left:auto}
+#choice{flex-wrap:wrap;justify-content:center}
+#choice button{font-size:13px;padding:8px 10px}
+dialog{padding:0 12px 10px;border:1px solid var(--line);border-radius:12px;background:#0e1929;color:var(--ink);max-width:98vw;max-height:98dvh}
+dialog::backdrop{background:#030911ea}
+body:has(dialog[open]){overflow:hidden}
+dialog header{padding:8px 0;font-weight:650;justify-content:center;gap:6px}
+dialog img{width:auto;height:auto;max-height:77dvh;max-width:92vw;aspect-ratio:auto;margin:auto;background:var(--tile);border-radius:6px}
+dialog .bar{margin-top:9px;font-size:14px;gap:10px;justify-content:center}
+dialog header button{font-size:23px;line-height:1;padding:8px}
+[hidden]{display:none!important}
+@media(max-width:980px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 10px}.switch{width:100%}.switch button{flex:auto;padding:8px 6px;font-size:12px}figcaption{font-size:14px}small{font-size:13px}nav{gap:8px}#light{padding:8px;font-size:13px}dialog img{max-height:61dvh}#choice button{font-size:12px;padding:6px}#view button{padding:9px 3px}dialog header{font-size:14px}dialog{padding:0 6px 6px}dialog header button{padding:4px}}
+
+.blue{--tile:radial-gradient(ellipse at 40% 24%,#98b7c6,#46627c 63%,#243449)}
+.light .blue{--tile:#e5e9ef}
+#gallery{padding-top:18px;border-top:1px solid var(--line);gap:24px 18px}
+#gallery.compare{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.pair figcaption{font-size:14px;color:var(--muted);text-align:center}
+.pair h2{grid-column:span 2;font-size:19px}
+.pair h2 small{display:inline;padding-left:9px}
+figcaption{line-height:1.2}
+figcaption span{color:var(--muted);font-weight:500;display:inline-block;font-size:14px;margin-left:10px}
+figcaption:before{content:'';display:inline-block;width:4px;height:14px;background:#ff866e;vertical-align:-1px;transform:skew(-14deg);margin-right:8px}
+.blue figcaption:before{background:#75bded}
+.pair figcaption:before{display:none}
+@media(max-width:980px){#gallery.compare{grid-template-columns:1fr}figcaption span{display:block;margin:4px 0 0 12px}}
+@media(max-width:700px){#gallery{gap:20px 10px}.overview{margin-left:0}figcaption span{font-size:12px}#choose button{padding:9px 3px}}
+
+select{color:inherit;background:#18263b;border:1px solid var(--line);border-radius:8px;font:inherit;font-size:15px;padding:10px 24px 10px 12px;max-width:100%}
+#count{font-size:15px;color:var(--muted);font-variant-numeric:tabular-nums}
+#gallery figure{position:relative}
+#gallery figure a{background:var(--tile);border-radius:10px}
+#gallery img{padding:1% 1% 0}
+#gallery figcaption span{display:block;font-size:14px;margin:5px 0 0 12px}
+#gallery{grid-template-columns:repeat(4,minmax(0,1fr))}
+nav{gap:10px}
+#filters{flex-wrap:wrap}
+dialog .bar{justify-content:space-between}
+#detail{color:var(--muted)}
+@media(max-width:980px){#gallery{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){#gallery{grid-template-columns:repeat(2,minmax(0,1fr))}#gallery figcaption span{font-size:12px}#count{font-size:13px}#filters button{padding:7px 4px}select{font-size:14px}dialog .bar{justify-content:center}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div><div class="eyebrow">Dream Soldiers &nbsp; / &nbsp; Стиль 04</div><h1>Пинап · 12 героинь</h1></div>
+<span id="count" aria-live="polite"></span></header>
+<nav>
+<div class="switch" id="filters" role="group" aria-label="Серия"><button>Все</button><button>Лето</button><button>До боя</button><button>Сдача</button><button>Повреждения</button></div>
+<select id="whoFilter" aria-label="Героиня"><option value="-1">Все героини</option></select>
+<button id="light" aria-pressed="false">Светлый фон</button>
+</nav>
+<div id="gallery" class="grid"></div>
+<footer><span>62 PNG · 1024 × 1536 · прозрачный фон</span>
+<a href="summer-semi-realistic-01/overview.jpg">Лето ↗</a><a href="semi-realistic-pinup-01/overview.jpg">До боя ↗</a><a href="surrender-semi-realistic-01/overview.jpg">Сдача ↗</a></footer>
+</main>
+<dialog aria-label="Просмотр портретов">
+<header><button id="prev" aria-label="Предыдущий портрет">←</button><span id="who" aria-live="polite"></span><button id="next" aria-label="Следующий портрет">→</button><button id="close" aria-label="Закрыть">×</button></header>
+<img id="shot" alt="">
+<div class="bar"><span id="detail"></span><a id="open" target="_blank" rel="noopener">Открыть PNG ↗</a></div>
+</dialog>
+<script>
+const cast=[{"name":"Ника Вейл","role":"лейтенант","path":"dialogue/nika-vale.png","team":"red"},{"name":"Далия Райес","role":"сержант","path":"dialogue/dalia-reyes.png","team":"red"},{"name":"Альма Риттер","role":"командир батальона","path":"officers/01-alma-ritter.png","team":"red"},{"name":"Юна Кан","role":"начальник связи","path":"officers/02-yuna-kang.png","team":"blue"},{"name":"Имани Белл","role":"воздушная разведка","path":"officers/03-imani-bell.png","team":"red"},{"name":"Инес Наварро","role":"штабной картограф","path":"officers/04-ines-navarro.png","team":"blue"},{"name":"Самира Зейн","role":"полевой госпиталь","path":"officers/05-samira-zayn.png","team":"red"},{"name":"Лена Фосс","role":"стрелок","path":"infantry/01-lena-voss.png","team":"blue"},{"name":"Майя Риос","role":"разведчица","path":"infantry/02-maya-rios.png","team":"red"},{"name":"Астрид Нюберг","role":"противотанковая пехота","path":"infantry/03-astrid-nyberg.png","team":"blue"},{"name":"Рина Мори","role":"сапёр","path":"infantry/04-rina-mori.png","team":"red"},{"name":"Нала Диоп","role":"командир отделения","path":"infantry/05-nahla-diop.png","team":"blue"}];
+const pictures=[[0,1,"Летний пинап","summer-semi-realistic-01/dialogue/nika-vale.png"],[1,1,"Летний пинап","summer-semi-realistic-01/dialogue/dalia-reyes.png"],[2,1,"Летний пинап","summer-semi-realistic-01/officers/01-alma-ritter.png"],[3,1,"Летний пинап","summer-semi-realistic-01/officers/02-yuna-kang.png"],[4,1,"Летний пинап","summer-semi-realistic-01/officers/03-imani-bell.png"],[5,1,"Летний пинап","summer-semi-realistic-01/officers/04-ines-navarro.png"],[6,1,"Летний пинап","summer-semi-realistic-01/officers/05-samira-zayn.png"],[7,1,"Летний пинап","summer-semi-realistic-01/infantry/01-lena-voss.png"],[8,1,"Летний пинап","summer-semi-realistic-01/infantry/02-maya-rios.png"],[9,1,"Летний пинап","summer-semi-realistic-01/infantry/03-astrid-nyberg.png"],[10,1,"Летний пинап","summer-semi-realistic-01/infantry/04-rina-mori.png"],[11,1,"Летний пинап","summer-semi-realistic-01/infantry/05-nahla-diop.png"],[0,2,"Полевая форма","semi-realistic-pinup-01/dialogue/nika-vale.png"],[1,2,"Полевая форма","semi-realistic-pinup-01/dialogue/dalia-reyes.png"],[2,2,"Полевая форма","semi-realistic-pinup-01/officers/01-alma-ritter.png"],[3,2,"Полевая форма","semi-realistic-pinup-01/officers/02-yuna-kang.png"],[4,2,"Полевая форма","semi-realistic-pinup-01/officers/03-imani-bell.png"],[5,2,"Полевая форма","semi-realistic-pinup-01/officers/04-ines-navarro.png"],[6,2,"Полевая форма","semi-realistic-pinup-01/officers/05-samira-zayn.png"],[7,2,"Полевая форма","semi-realistic-pinup-01/infantry/01-lena-voss.png"],[8,2,"Полевая форма","semi-realistic-pinup-01/infantry/02-maya-rios.png"],[9,2,"Полевая форма","semi-realistic-pinup-01/infantry/03-astrid-nyberg.png"],[10,2,"Полевая форма","semi-realistic-pinup-01/infantry/04-rina-mori.png"],[11,2,"Полевая форма","semi-realistic-pinup-01/infantry/05-nahla-diop.png"],[0,2,"После парада","semi-realistic-pinup-01/reimagined/nika-vale.png"],[1,2,"На привале","semi-realistic-pinup-01/reimagined/dalia-reyes.png"],[2,3,"Сдача · стоя","surrender-semi-realistic-01/standing/officers/01-alma-ritter.png"],[2,3,"Сдача · на коленях","surrender-semi-realistic-01/kneeling/officers/01-alma-ritter.png"],[2,3,"Сдача · на четвереньках","surrender-semi-realistic-01/hands-and-knees/officers/01-alma-ritter.png"],[3,3,"Сдача · стоя","surrender-semi-realistic-01/standing/officers/02-yuna-kang.png"],[3,3,"Сдача · на коленях","surrender-semi-realistic-01/kneeling/officers/02-yuna-kang.png"],[3,3,"Сдача · на четвереньках","surrender-semi-realistic-01/hands-and-knees/officers/02-yuna-kang.png"],[4,3,"Сдача · стоя","surrender-semi-realistic-01/standing/officers/03-imani-bell.png"],[4,3,"Сдача · на коленях","surrender-semi-realistic-01/kneeling/officers/03-imani-bell.png"],[4,3,"Сдача · на четвереньках","surrender-semi-realistic-01/hands-and-knees/officers/03-imani-bell.png"],[5,3,"Сдача · стоя","surrender-semi-realistic-01/standing/officers/04-ines-navarro.png"],[5,3,"Сдача · на коленях","surrender-semi-realistic-01/kneeling/officers/04-ines-navarro.png"],[5,3,"Сдача · на четвереньках","surrender-semi-realistic-01/hands-and-knees/officers/04-ines-navarro.png"],[6,3,"Сдача · стоя","surrender-semi-realistic-01/standing/officers/05-samira-zayn.png"],[6,3,"Сдача · на коленях","surrender-semi-realistic-01/kneeling/officers/05-samira-zayn.png"],[6,3,"Сдача · на четвереньках","surrender-semi-realistic-01/hands-and-knees/officers/05-samira-zayn.png"],[7,3,"Сдача · стоя","surrender-semi-realistic-01/standing/infantry/01-lena-voss.png"],[7,3,"Сдача · на коленях","surrender-semi-realistic-01/kneeling/infantry/01-lena-voss.png"],[7,3,"Сдача · на четвереньках","surrender-semi-realistic-01/hands-and-knees/infantry/01-lena-voss.png"],[8,3,"Сдача · стоя","surrender-semi-realistic-01/standing/infantry/02-maya-rios.png"],[8,3,"Сдача · на коленях","surrender-semi-realistic-01/kneeling/infantry/02-maya-rios.png"],[8,3,"Сдача · на четвереньках","surrender-semi-realistic-01/hands-and-knees/infantry/02-maya-rios.png"],[9,3,"Сдача · стоя","surrender-semi-realistic-01/standing/infantry/03-astrid-nyberg.png"],[9,3,"Сдача · на коленях","surrender-semi-realistic-01/kneeling/infantry/03-astrid-nyberg.png"],[9,3,"Сдача · на четвереньках","surrender-semi-realistic-01/hands-and-knees/infantry/03-astrid-nyberg.png"],[10,3,"Сдача · стоя","surrender-semi-realistic-01/standing/infantry/04-rina-mori.png"],[10,3,"Сдача · на коленях","surrender-semi-realistic-01/kneeling/infantry/04-rina-mori.png"],[10,3,"Сдача · на четвереньках","surrender-semi-realistic-01/hands-and-knees/infantry/04-rina-mori.png"],[11,3,"Сдача · стоя","surrender-semi-realistic-01/standing/infantry/05-nahla-diop.png"],[11,3,"Сдача · на коленях","surrender-semi-realistic-01/kneeling/infantry/05-nahla-diop.png"],[11,3,"Сдача · на четвереньках","surrender-semi-realistic-01/hands-and-knees/infantry/05-nahla-diop.png"],[5,4,"Повреждённая форма · стоя","surrender-semi-realistic-01/variants/ines-navarro/standing.png"],[5,4,"Повреждённая форма · на коленях","surrender-semi-realistic-01/variants/ines-navarro/kneeling.png"],[9,4,"Повреждённая форма · стоя","surrender-semi-realistic-01/variants/astrid-nyberg/standing.png"],[9,4,"Повреждённая форма · на коленях","surrender-semi-realistic-01/variants/astrid-nyberg/kneeling.png"],[7,4,"Повреждённая форма · стоя","surrender-semi-realistic-01/variants/lena-voss/standing.png"],[7,4,"Повреждённая форма · на коленях","surrender-semi-realistic-01/variants/lena-voss/kneeling.png"]];
+const el=id=>document.getElementById(id);
+const select=el('whoFilter'), gallery=el('gallery'), modal=document.querySelector('dialog'), filters=el('filters');
+let category=0, shown=[], index=0;
+cast.forEach(({name},i)=>select.add(new Option(name,String(i))));
+function render(){
+  const wanted=Number(select.value);
+  const match=([c])=>wanted===-1||wanted===c;
+  const possible=pictures.filter(match);
+  if(category&&!possible.some(p=>p[1]===category))category=0;
+  Array.from(filters.children).forEach((b,i)=>{
+    b.disabled=i>0&&!possible.some(p=>p[1]===i);
+    b.hidden=b.disabled;
+    b.setAttribute('aria-pressed',String(i===category));
+  });
+  shown=possible.filter(p=>!category||p[1]===category);
+  gallery.replaceChildren();
+  el('count').textContent='Показано '+shown.length+' из '+pictures.length;
+  shown.forEach(([i,group,caption,src],n)=>{
+    const hero=cast[i];
+    const card=document.createElement('figure');card.className=hero.team;
+    const a=document.createElement('a');a.href=src;
+    const img=new Image();img.loading='lazy';img.decoding='async';img.alt=hero.name+' · '+caption;img.src=src;
+    a.onclick=e=>{if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();show(n)};
+    a.append(img);
+    const title=document.createElement('figcaption');title.textContent=hero.name;
+    const label=document.createElement('span');label.textContent=caption;title.append(label);
+    card.append(a,title);gallery.append(card);
+  });
+}
+function show(n){
+  index=(n+shown.length)%shown.length;
+  const [i,group,label,src]=shown[index];
+  el('shot').src=el('open').href=src;
+  el('shot').alt=cast[i].name+' · '+label;
+  el('shot').className=cast[i].team;
+  el('who').textContent=cast[i].name+'  ·  '+(index+1)+' / '+shown.length;
+  el('detail').textContent=label;
+  if(!modal.open)modal.showModal();
+}
+Array.from(filters.children).forEach((b,i)=>b.onclick=()=>{category=i;render()});
+select.onchange=render;
+el('prev').onclick=()=>show(index-1);
+el('next').onclick=()=>show(index+1);
+el('close').onclick=()=>modal.close();
+el('light').onclick=()=>{
+  const light=document.body.classList.toggle('light');
+  el('light').textContent=light?'Тёмный фон':'Светлый фон';
+  el('light').setAttribute('aria-pressed',String(light));
+};
+modal.onclick=e=>{if(e.target===modal)modal.close()};
+modal.onkeydown=e=>{
+  if(e.key==='ArrowRight')show(index+1);
+  if(e.key==='ArrowLeft')show(index-1);
+};
+render();
+</script>
+</body></html>

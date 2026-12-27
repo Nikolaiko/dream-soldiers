@@ -1,2 +1,17 @@
 /Video/
 /Videos/
+
+# Архивы
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+*.bz2
+*.xz
+*.zst
+*.tgz
+*.tbz
+*.tbz2
+*.txz
+*.tzst
