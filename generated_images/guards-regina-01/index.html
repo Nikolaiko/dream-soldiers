@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="ru" data-series="regina" data-style="pair" data-background="studio">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Стражи · Dream Soldiers</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--ink:#f2f4f8;--sub:#aeb8c7;--line:#354052;--accent:#ffc667;--paper:#0e141e;--card:#1b2432;--studio:radial-gradient(ellipse at 50% 30%,#c6af92,#87796f 53%,#44434e 100%);--canvas:var(--studio);--mint:#99dee1}
+:root[data-series="amy"]{--accent:var(--mint);--studio:radial-gradient(ellipse at 50% 30%,#bacfd4,#68858f 58%,#344955)}
+:root[data-background="slate"]{--canvas:#2b3343}
+:root[data-background="light"]{--canvas:#e0e4eb}
+:root[data-background="grid"]{--canvas:repeating-conic-gradient(#888e98 0 25%,#abb0b9 0 50%) 0 0/24px 24px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+button,a{color:inherit;font:inherit;cursor:pointer}
+a{color:var(--sub);text-underline-offset:4px}button{background:none;border:0;padding:0}
+:is(button,a):focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+a:hover,.expand:hover{color:var(--accent)}
+h1,h2,p{margin:0}p{color:var(--sub)}
+main{width:min(1440px,93%);margin:0 auto}
+.mast,header,.tools,.styles,figure,footer,.title,.modal-nav,.swatches,.nav-buttons,.meta{display:flex;align-items:center}
+.mast,header,.tools,footer,.title,.modal-nav{justify-content:space-between}
+.mast{color:var(--sub);border-bottom:1px solid var(--line);padding:21px 0 17px;font-size:12px;font-weight:650;letter-spacing:.13em;text-transform:uppercase}
+.brand{color:var(--ink);display:flex;align-items:center;gap:12px;font-weight:880;font-size:14px;font-style:italic;letter-spacing:.08em}
+.brand:before{content:"";height:16px;width:7px;transform:skewX(-25deg);background:var(--accent);box-shadow:10px 0 var(--accent),20px 0 var(--accent);margin:0 20px 0 3px}
+header{margin:30px 0 24px;gap:16px;flex-wrap:wrap;align-items:flex-end}
+h1{font-size:clamp(35px,4.2vw,62px);font-weight:770;line-height:1.04;letter-spacing:-.043em}
+header p{font-size:15px;margin-top:10px}
+.styles{border:1px solid var(--line);padding:4px;gap:3px;border-radius:10px;background:#141d2a}
+.styles button{padding:10px 16px;font-weight:620;font-size:14px;border-radius:6px;color:#cad2df;white-space:nowrap}
+.styles button:hover{background:#293647}
+.styles [aria-pressed=true],.styles [aria-pressed=true]:hover{background:var(--accent);color:var(--paper)}
+.tools,.modal-nav{gap:16px}.tools{margin:0 0 16px;border-top:1px solid var(--line);padding-top:16px}
+.tools,.swatches,footer{font-size:14px;color:var(--sub)}.swatches{gap:5px}.swatches span{margin-right:5px}
+.swatches button{width:32px;height:32px;border:2px solid transparent;border-radius:50%;display:grid;place-items:center}
+.swatches button:hover{border-color:var(--sub)}.swatches button[aria-pressed=true]{border-color:var(--accent)}
+.swatches button:before{content:"";display:block;width:22px;height:22px;border-radius:50%;background:var(--studio);box-shadow:0 0 0 1px #ffffff18 inset}
+button[data-bg=slate]:before{background:#2b3343}button[data-bg=light]:before{background:#e0e4eb}
+button[data-bg=grid]:before{background:repeating-conic-gradient(#888e98 0 25%,#c0c6d1 0 50%) 0 0/10px 10px}
+#roster{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+article{border:1px solid var(--line);background:var(--card);border-radius:11px;overflow:hidden}
+.title{padding:15px 18px;gap:8px;min-height:84px}
+.meta{gap:14px}.num{font:650 16px/1.3 ui-monospace,Menlo,monospace;color:var(--accent);padding-right:14px;border-right:1px solid #536071}
+h2{font-size:clamp(19px,1.56vw,25px);letter-spacing:-.02em;line-height:1.16;font-weight:710}
+.title p{font-size:14px;margin-top:3px}
+.expand,.nav-buttons button{width:36px;height:36px;flex:none;display:grid;place-items:center;color:#cad4e1;border:1px solid var(--line);border-radius:7px;background:#283344}
+.expand svg,.nav-buttons svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.8}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line)}
+figure{margin:0;flex-direction:column;background:#151d28}
+.pic{display:block;width:100%;line-height:0;background:var(--canvas)}
+.pic img{object-fit:contain;object-position:center bottom;display:block;width:100%;height:auto;aspect-ratio:2/3;padding:2% 2% 0}
+.pic:hover{box-shadow:inset 0 0 0 2px var(--accent)}
+figcaption{width:100%;font-size:13px;font-weight:560}
+figcaption a{display:flex;justify-content:space-between;align-items:center;text-decoration:none;padding:11px 15px;color:#d7dfeb}
+figcaption i{font-weight:400;color:var(--sub);font-style:normal;font-size:12px}
+figcaption a:hover i{color:inherit}
+footer{padding:24px 0 40px;flex-wrap:wrap;gap:12px}
+html:not([data-style="pair"]) #roster{grid-template-columns:repeat(auto-fit,minmax(min(100%,295px),1fr))}
+html:not([data-style="pair"]) .pair{display:block}
+[data-style="03"] .pinup,[data-style="04"] .western{display:none}
+body:has(dialog[open]){overflow:hidden}
+dialog{background:var(--card);border:1px solid #47566d;border-radius:12px;padding:0;color:inherit;width:min(96vw,calc((96dvh - 163px) * 1.33333),1320px);max-width:96vw;max-height:96dvh}
+html:not([data-style="pair"]) dialog{width:min(96vw,max(360px,calc((96dvh - 163px) * .667)),775px)}
+dialog::backdrop{background:#040911ed}
+dialog .title{padding:12px 14px;min-height:70px}
+dialog .pic img{max-height:calc(96dvh - 163px)}
+.modal-nav{padding:9px 14px}.nav-buttons{gap:9px}
+.nav-buttons button:hover{color:var(--accent)}.nav-buttons button{font-size:21px}
+dialog .meta .num{font-size:13px;white-space:nowrap}
+@media(max-width:900px){#roster{grid-template-columns:1fr}header{margin:20px 0}.title{min-height:74px}.mast{font-size:10px}}
+@media(max-width:580px){.mast{padding:16px 0}.brand{font-size:12px}.mast>span:last-child{font-size:0}.mast>span:last-child:after{content:"ДИАЛОГИ";font-size:10px}header p{font-size:13px}.styles{width:100%;gap:0}.styles button{flex:1;padding:10px 4px;font-size:13px}.tools,.swatches{font-size:13px}.title{padding:12px;min-height:72px}.title p{font-size:13px}.meta{gap:10px}.num{font-size:14px;padding-right:10px}.swatches{gap:1px}figcaption a{justify-content:center;padding:11px 3px;font-size:12px}figcaption i{display:none}figcaption a:after{content:"↗";padding-left:6px}dialog .swatches span{display:none}.modal-nav{padding:9px}.tools{padding-top:10px;margin-bottom:10px}footer{font-size:13px}}
+@media(max-height:500px) and (orientation:landscape){dialog .title{min-height:0;padding:6px 12px}.modal-nav{padding:5px 12px}dialog figcaption,dialog .title p{display:none}dialog{min-width:330px}dialog .pic img{max-height:calc(96dvh - 100px)}}
+</style>
+</head>
+<body>
+<main>
+<div class="mast"><span class="brand">Dream Soldiers</span><span>Портреты для диалогов</span></div>
+<header><div><h1>Стражи</h1><p>По мотивам образа Реджины · 10 героинь · 20 портретов</p></div>
+<nav class="styles" aria-label="Стиль портретов">
+<button data-mode="pair" aria-pressed="true">Оба стиля</button>
+<button data-mode="03" aria-pressed="false">03 · Комикс</button>
+<button data-mode="04" aria-pressed="false">04 · Пинап</button>
+</nav></header>
+<div class="tools"><div class="swatches" role="group" aria-label="Фон портретов"><span>Фон</span><button data-bg="studio" aria-label="Студийный фон" title="Студийный фон" aria-pressed="true"></button><button data-bg="slate" aria-label="Тёмный фон" title="Тёмный фон" aria-pressed="false"></button><button data-bg="light" aria-label="Светлый фон" title="Светлый фон" aria-pressed="false"></button><button data-bg="grid" aria-label="Шахматный фон" title="Шахматный фон" aria-pressed="false"></button></div><a href="overview.jpg" target="_blank" rel="noopener">Общий лист ↗</a></div>
+<section id="roster" aria-label="Героини">
+<article>
+<div class="title"><div class="meta"><span class="num">01</span><div><h2>Хелена Фосс</h2><p>Капитан стражи</p></div></div>
+<button type="button" class="expand" aria-label="Увеличить портреты · Хелена Фосс"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 8V3H8M12 3H17V8M17 12V17H12M8 17H3V12"/></svg></button></div>
+<div class="pair">
+<figure class="western"><button type="button" class="pic" aria-label="Увеличить · Хелена Фосс · 03 · Западный комикс"><img width="1024" height="1536" src="03-western/01-helena-voss.png" alt="Хелена Фосс · 03 · Западный комикс" loading="eager"></button><figcaption><a href="03-western/01-helena-voss.png" target="_blank" rel="noopener" aria-label="Открыть PNG · Хелена Фосс · 03 · Западный комикс">03 · Западный комикс<i>PNG ↗</i></a></figcaption></figure>
+<figure class="pinup"><button type="button" class="pic" aria-label="Увеличить · Хелена Фосс · 04 · Пинап"><img width="1024" height="1536" src="04-pinup/01-helena-voss.png" alt="Хелена Фосс · 04 · Пинап" loading="eager"></button><figcaption><a href="04-pinup/01-helena-voss.png" target="_blank" rel="noopener" aria-label="Открыть PNG · Хелена Фосс · 04 · Пинап">04 · Пинап<i>PNG ↗</i></a></figcaption></figure>
+</div></article>
+<article>
+<div class="title"><div class="meta"><span class="num">02</span><div><h2>Инес Роша</h2><p>Охрана конвоев</p></div></div>
+<button type="button" class="expand" aria-label="Увеличить портреты · Инес Роша"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 8V3H8M12 3H17V8M17 12V17H12M8 17H3V12"/></svg></button></div>
+<div class="pair">
+<figure class="western"><button type="button" class="pic" aria-label="Увеличить · Инес Роша · 03 · Западный комикс"><img width="1024" height="1536" src="03-western/02-ines-rocha.png" alt="Инес Роша · 03 · Западный комикс" loading="eager"></button><figcaption><a href="03-western/02-ines-rocha.png" target="_blank" rel="noopener" aria-label="Открыть PNG · Инес Роша · 03 · Западный комикс">03 · Западный комикс<i>PNG ↗</i></a></figcaption></figure>
+<figure class="pinup"><button type="button" class="pic" aria-label="Увеличить · Инес Роша · 04 · Пинап"><img width="1024" height="1536" src="04-pinup/02-ines-rocha.png" alt="Инес Роша · 04 · Пинап" loading="eager"></button><figcaption><a href="04-pinup/02-ines-rocha.png" target="_blank" rel="noopener" aria-label="Открыть PNG · Инес Роша · 04 · Пинап">04 · Пинап<i>PNG ↗</i></a></figcaption></figure>
+</div></article>
+<article>
+<div class="title"><div class="meta"><span class="num">03</span><div><h2>Сана Мори</h2><p>Охрана хранилища</p></div></div>
+<button type="button" class="expand" aria-label="Увеличить портреты · Сана Мори"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 8V3H8M12 3H17V8M17 12V17H12M8 17H3V12"/></svg></button></div>
+<div class="pair">
+<figure class="western"><button type="button" class="pic" aria-label="Увеличить · Сана Мори · 03 · Западный комикс"><img width="1024" height="1536" src="03-western/03-sana-mori.png" alt="Сана Мори · 03 · Западный комикс" loading="lazy"></button><figcaption><a href="03-western/03-sana-mori.png" target="_blank" rel="noopener" aria-label="Открыть PNG · Сана Мори · 03 · Западный комикс">03 · Западный комикс<i>PNG ↗</i></a></figcaption></figure>
+<figure class="pinup"><button type="button" class="pic" aria-label="Увеличить · Сана Мори · 04 · Пинап"><img width="1024" height="1536" src="04-pinup/03-sana-mori.png" alt="Сана Мори · 04 · Пинап" loading="lazy"></button><figcaption><a href="04-pinup/03-sana-mori.png" target="_blank" rel="noopener" aria-label="Открыть PNG · Сана Мори · 04 · Пинап">04 · Пинап<i>PNG ↗</i></a></figcaption></figure>
+</div></article>
+<article>
+<div class="title"><div class="meta"><span class="num">04</span><div><h2>Рея Окафор</h2><p>Личная охрана</p></div></div>
+<button type="button" class="expand" aria-label="Увеличить портреты · Рея Окафор"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 8V3H8M12 3H17V8M17 12V17H12M8 17H3V12"/></svg></button></div>
+<div class="pair">
+<figure class="western"><button type="button" class="pic" aria-label="Увеличить · Рея Окафор · 03 · Западный комикс"><img width="1024" height="1536" src="03-western/04-rhea-okafor.png" alt="Рея Окафор · 03 · Западный комикс" loading="lazy"></button><figcaption><a href="03-western/04-rhea-okafor.png" target="_blank" rel="noopener" aria-label="Открыть PNG · Рея Окафор · 03 · Западный комикс">03 · Западный комикс<i>PNG ↗</i></a></figcaption></figure>
+<figure class="pinup"><button type="button" class="pic" aria-label="Увеличить · Рея Окафор · 04 · Пинап"><img width="1024" height="1536" src="04-pinup/04-rhea-okafor.png" alt="Рея Окафор · 04 · Пинап" loading="lazy"></button><figcaption><a href="04-pinup/04-rhea-okafor.png" target="_blank" rel="noopener" aria-label="Открыть PNG · Рея Окафор · 04 · Пинап">04 · Пинап<i>PNG ↗</i></a></figcaption></figure>
+</div></article>
+<article>
+<div class="title"><div class="meta"><span class="num">05</span><div><h2>Дарси Керр</h2><p>Высотный патруль</p></div></div>
+<button type="button" class="expand" aria-label="Увеличить портреты · Дарси Керр"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 8V3H8M12 3H17V8M17 12V17H12M8 17H3V12"/></svg></button></div>
+<div class="pair">
+<figure class="western"><button type="button" class="pic" aria-label="Увеличить · Дарси Керр · 03 · Западный комикс"><img width="1024" height="1536" src="03-western/05-darcy-kerr.png" alt="Дарси Керр · 03 · Западный комикс" loading="lazy"></button><figcaption><a href="03-western/05-darcy-kerr.png" target="_blank" rel="noopener" aria-label="Открыть PNG · Дарси Керр · 03 · Западный комикс">03 · Западный комикс<i>PNG ↗</i></a></figcaption></figure>
+<figure class="pinup"><button type="button" class="pic" aria-label="Увеличить · Дарси Керр · 04 · Пинап"><img width="1024" height="1536" src="04-pinup/05-darcy-kerr.png" alt="Дарси Керр · 04 · Пинап" loading="lazy"></button><figcaption><a href="04-pinup/05-darcy-kerr.png" target="_blank" rel="noopener" aria-label="Открыть PNG · Дарси Керр · 04 · Пинап">04 · Пинап<i>PNG ↗</i></a></figcaption></figure>
+</div></article>
+<article>
+<div class="title"><div class="meta"><span class="num">06</span><div><h2>Мирелла Конти</h2><p>Охрана приёмов</p></div></div>
+<button type="button" class="expand" aria-label="Увеличить портреты · Мирелла Конти"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 8V3H8M12 3H17V8M17 12V17H12M8 17H3V12"/></svg></button></div>
+<div class="pair">
+<figure class="western"><button type="button" class="pic" aria-label="Увеличить · Мирелла Конти · 03 · Западный комикс"><img width="1024" height="1536" src="03-western/06-mirella-conti.png" alt="Мирелла Конти · 03 · Западный комикс" loading="lazy"></button><figcaption><a href="03-western/06-mirella-conti.png" target="_blank" rel="noopener" aria-label="Открыть PNG · Мирелла Конти · 03 · Западный комикс">03 · Западный комикс<i>PNG ↗</i></a></figcaption></figure>
+<figure class="pinup"><button type="button" class="pic" aria-label="Увеличить · Мирелла Конти · 04 · Пинап"><img width="1024" height="1536" src="04-pinup/06-mirella-conti.png" alt="Мирелла Конти · 04 · Пинап" loading="lazy"></button><figcaption><a href="04-pinup/06-mirella-conti.png" target="_blank" rel="noopener" aria-label="Открыть PNG · Мирелла Конти · 04 · Пинап">04 · Пинап<i>PNG ↗</i></a></figcaption></figure>
+</div></article>
+<article>
+<div class="title"><div class="meta"><span class="num">07</span><div><h2>Нахла Фарис</h2><p>Охрана караванов</p></div></div>
+<button type="button" class="expand" aria-label="Увеличить портреты · Нахла Фарис"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 8V3H8M12 3H17V8M17 12V17H12M8 17H3V12"/></svg></button></div>
+<div class="pair">
+<figure class="western"><button type="button" class="pic" aria-label="Увеличить · Нахла Фарис · 03 · Западный комикс"><img width="1024" height="1536" src="03-western/07-nahla-faris.png" alt="Нахла Фарис · 03 · Западный комикс" loading="lazy"></button><figcaption><a href="03-western/07-nahla-faris.png" target="_blank" rel="noopener" aria-label="Открыть PNG · Нахла Фарис · 03 · Западный комикс">03 · Западный комикс<i>PNG ↗</i></a></figcaption></figure>
+<figure class="pinup"><button type="button" class="pic" aria-label="Увеличить · Нахла Фарис · 04 · Пинап"><img width="1024" height="1536" src="04-pinup/07-nahla-faris.png" alt="Нахла Фарис · 04 · Пинап" loading="lazy"></button><figcaption><a href="04-pinup/07-nahla-faris.png" target="_blank" rel="noopener" aria-label="Открыть PNG · Нахла Фарис · 04 · Пинап">04 · Пинап<i>PNG ↗</i></a></figcaption></figure>
+</div></article>
+<article>
+<div class="title"><div class="meta"><span class="num">08</span><div><h2>Астрид Линд</h2><p>Периметр базы</p></div></div>
+<button type="button" class="expand" aria-label="Увеличить портреты · Астрид Линд"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 8V3H8M12 3H17V8M17 12V17H12M8 17H3V12"/></svg></button></div>
+<div class="pair">
+<figure class="western"><button type="button" class="pic" aria-label="Увеличить · Астрид Линд · 03 · Западный комикс"><img width="1024" height="1536" src="03-western/08-astrid-lind.png" alt="Астрид Линд · 03 · Западный комикс" loading="lazy"></button><figcaption><a href="03-western/08-astrid-lind.png" target="_blank" rel="noopener" aria-label="Открыть PNG · Астрид Линд · 03 · Западный комикс">03 · Западный комикс<i>PNG ↗</i></a></figcaption></figure>
+<figure class="pinup"><button type="button" class="pic" aria-label="Увеличить · Астрид Линд · 04 · Пинап"><img width="1024" height="1536" src="04-pinup/08-astrid-lind.png" alt="Астрид Линд · 04 · Пинап" loading="lazy"></button><figcaption><a href="04-pinup/08-astrid-lind.png" target="_blank" rel="noopener" aria-label="Открыть PNG · Астрид Линд · 04 · Пинап">04 · Пинап<i>PNG ↗</i></a></figcaption></figure>
+</div></article>
+<article>
+<div class="title"><div class="meta"><span class="num">09</span><div><h2>Палома Рей</h2><p>Портовая охрана</p></div></div>
+<button type="button" class="expand" aria-label="Увеличить портреты · Палома Рей"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 8V3H8M12 3H17V8M17 12V17H12M8 17H3V12"/></svg></button></div>
+<div class="pair">
+<figure class="western"><button type="button" class="pic" aria-label="Увеличить · Палома Рей · 03 · Западный комикс"><img width="1024" height="1536" src="03-western/09-paloma-rey.png" alt="Палома Рей · 03 · Западный комикс" loading="lazy"></button><figcaption><a href="03-western/09-paloma-rey.png" target="_blank" rel="noopener" aria-label="Открыть PNG · Палома Рей · 03 · Западный комикс">03 · Западный комикс<i>PNG ↗</i></a></figcaption></figure>
+<figure class="pinup"><button type="button" class="pic" aria-label="Увеличить · Палома Рей · 04 · Пинап"><img width="1024" height="1536" src="04-pinup/09-paloma-rey.png" alt="Палома Рей · 04 · Пинап" loading="lazy"></button><figcaption><a href="04-pinup/09-paloma-rey.png" target="_blank" rel="noopener" aria-label="Открыть PNG · Палома Рей · 04 · Пинап">04 · Пинап<i>PNG ↗</i></a></figcaption></figure>
+</div></article>
+<article>
+<div class="title"><div class="meta"><span class="num">10</span><div><h2>Вика Орлова</h2><p>Начальник смены</p></div></div>
+<button type="button" class="expand" aria-label="Увеличить портреты · Вика Орлова"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 8V3H8M12 3H17V8M17 12V17H12M8 17H3V12"/></svg></button></div>
+<div class="pair">
+<figure class="western"><button type="button" class="pic" aria-label="Увеличить · Вика Орлова · 03 · Западный комикс"><img width="1024" height="1536" src="03-western/10-vika-orlova.png" alt="Вика Орлова · 03 · Западный комикс" loading="lazy"></button><figcaption><a href="03-western/10-vika-orlova.png" target="_blank" rel="noopener" aria-label="Открыть PNG · Вика Орлова · 03 · Западный комикс">03 · Западный комикс<i>PNG ↗</i></a></figcaption></figure>
+<figure class="pinup"><button type="button" class="pic" aria-label="Увеличить · Вика Орлова · 04 · Пинап"><img width="1024" height="1536" src="04-pinup/10-vika-orlova.png" alt="Вика Орлова · 04 · Пинап" loading="lazy"></button><figcaption><a href="04-pinup/10-vika-orlova.png" target="_blank" rel="noopener" aria-label="Открыть PNG · Вика Орлова · 04 · Пинап">04 · Пинап<i>PNG ↗</i></a></figcaption></figure>
+</div></article>
+</section>
+<footer><span>PNG с прозрачным фоном · 1024 × 1536</span><a href="imagegen-settings.json">Промпты и референсы ↗</a></footer>
+</main>
+<dialog aria-labelledby="modalName">
+<div class="title"><div class="meta"><span class="num"></span><div><h2 id="modalName"></h2><p></p></div></div><div class="nav-buttons"><button id="close" aria-label="Закрыть" autofocus><svg viewBox="0 0 20 20"><path d="M4 4L16 16M4 16L16 4"/></svg></button></div></div>
+<div id="viewer"></div>
+<div class="modal-nav"><div class="swatches" role="group" aria-label="Фон портретов"><span>Фон</span><button data-bg="studio" aria-label="Студийный фон" title="Студийный фон" aria-pressed="true"></button><button data-bg="slate" aria-label="Тёмный фон" title="Тёмный фон" aria-pressed="false"></button><button data-bg="light" aria-label="Светлый фон" title="Светлый фон" aria-pressed="false"></button><button data-bg="grid" aria-label="Шахматный фон" title="Шахматный фон" aria-pressed="false"></button></div><div class="nav-buttons">
+<button id="prev" aria-label="Предыдущая героиня">←</button><button id="next" aria-label="Следующая героиня">→</button>
+</div></div>
+</dialog>
+<script>
+const root = document.documentElement
+const viewer = document.querySelector('dialog')
+const cards = [...document.querySelectorAll('article')]
+let current = 0
+function selectGroup(selector, key, attr) {
+  const buttons = document.querySelectorAll(selector)
+  for (const button of buttons) button.addEventListener('click', () => {
+    root.dataset[attr] = button.dataset[key]
+    for (const other of buttons) other.setAttribute('aria-pressed', other.dataset[key] === root.dataset[attr])
+  })
+}
+selectGroup('[data-mode]', 'mode', 'style')
+selectGroup('[data-bg]', 'bg', 'background')
+function show(index) {
+  current = (index + cards.length) % cards.length
+  const card = cards[current]
+  viewer.querySelector('.num').textContent = card.querySelector('.num').textContent + ' / 10'
+  viewer.querySelector('h2').textContent = card.querySelector('h2').textContent
+  viewer.querySelector('p').textContent = card.querySelector('p').textContent
+  const pair = card.querySelector('.pair').cloneNode(true)
+  for (const button of pair.querySelectorAll('.pic')) {
+    const link = document.createElement('a')
+    link.className = 'pic'
+    link.href = button.parentNode.querySelector('a').href
+    link.target = '_blank'
+    link.rel = 'noopener'
+    link.title = 'Открыть PNG в полном размере'
+    const image = button.querySelector('img')
+    image.loading = 'eager'
+    link.append(image)
+    button.replaceWith(link)
+  }
+  viewer.querySelector('#viewer').replaceChildren(pair)
+  if (!viewer.open) viewer.showModal()
+}
+cards.forEach((card,index) => card.querySelectorAll('button').forEach(button => button.onclick = () => show(index)))
+viewer.querySelector('#prev').onclick = () => show(current - 1)
+viewer.querySelector('#next').onclick = () => show(current + 1)
+viewer.querySelector('#close').onclick = () => viewer.close()
+viewer.addEventListener('click', e => {
+  if (e.target !== viewer) return
+  const box = viewer.getBoundingClientRect()
+  if (e.clientX < box.left || e.clientX > box.right || e.clientY < box.top || e.clientY > box.bottom) viewer.close()
+})
+viewer.addEventListener('keydown', e => {
+  if (e.key === 'ArrowLeft') show(current - 1)
+  if (e.key === 'ArrowRight') show(current + 1)
+})
+</script>
+</body>
+</html>
